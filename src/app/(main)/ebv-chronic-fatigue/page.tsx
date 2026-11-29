@@ -25,12 +25,12 @@ const ebvFaq = [
   {
     question: "Can dry fasting reactivate EBV?",
     answer:
-      "The dry fast itself is the safest period for viral suppression, not a trigger for reactivation. EBV reactivation risk is highest in the refeed window, the days immediately after breaking the fast, when mTOR switches back on, autophagy shuts off, circulating T-cells have not yet returned from the bone marrow, cortisol is still elevated, and T3 remains depressed. All five of those conditions favor herpesvirus reactivation simultaneously. The protocol addresses this with a bridge strategy and a natural antiviral stack (L-lysine from water day 1, monolaurin and olive leaf with the first meal) that is in place before food returns, with valacyclovir joining on refeed day 3 at the earliest.",
+      "The dry fast itself is the safest period for viral suppression, not a trigger for reactivation. EBV reactivation risk is highest in the refeed window, the days immediately after breaking the fast, when mTOR switches back on, autophagy shuts off, circulating T-cells have not yet returned from the bone marrow, cortisol is still elevated, and T3 remains depressed. All five of those conditions favor herpesvirus reactivation simultaneously. The protocol addresses this with a bridge strategy and L-lysine, back on water day 1 for everyone, in place before food returns. For the chronically ill, valacyclovir is the core antiviral: it joins on refeed day 3 at the earliest, never during a fast, and for most people with chronic illness or long Covid keeps running between fasts. Monolaurin and olive leaf from the first meal are the much weaker fallback for anyone who cannot get valacyclovir or will not take it. A mild flare during the fast itself is not a reason to stop the fast; the response comes in the refeed.",
   },
   {
     question: "What are signs of EBV reactivation?",
     answer:
-      "Classic signs of EBV reactivation include a sudden return of heavy fatigue that feels different from tiredness (more flu-like, with a wired-but-exhausted quality), swollen lymph nodes, low-grade fever, and a sore throat that has no obvious infectious cause. In the refeed window specifically, any of these appearing alongside new nerve-territory pain or a sudden return of pre-protocol brain fog and post-exertional malaise should be treated as potential reactivation. Bloodwork (EBV early antigen IgG, viral capsid IgM) can confirm it. The protocol calls for escalating antiviral coverage immediately at the first signs rather than waiting for confirmation.",
+      "Classic signs of EBV reactivation include a sudden return of heavy fatigue that feels different from tiredness (more flu-like, with a wired-but-exhausted quality), swollen lymph nodes, low-grade fever, and a sore throat that has no obvious infectious cause. In the refeed window specifically, any of these appearing alongside new nerve-territory pain or a sudden return of pre-protocol brain fog and post-exertional malaise should be treated as potential reactivation. Bloodwork (EBV early antigen IgG, viral capsid IgM) can confirm it if you have lab access. The protocol calls for escalating antiviral coverage immediately at the first signs in the refeed rather than waiting for confirmation: the valacyclovir amount goes up, set per case, once the course is running (never during a fast, refeed day 3 at the earliest).",
   },
 ];
 
@@ -61,7 +61,7 @@ export default function EbvChronicFatiguePage() {
           "The dry fast is the safest period for viral suppression: autophagy, ketones, mTOR shutdown, and NK cell activity all work against EBV replication simultaneously.",
           "The danger window is not the fast. It is the first 24 to 72 hours of the refeed, when every one of those defences collapses at once while the immune system is still rebuilding.",
           "An unprotected refeed can leave you more broadly infected than before you started, because EBV particles cleared from their original reservoirs can seed new nerve tissue while surveillance is absent.",
-          "The bridge strategy (dry fast to water fast to protected refeed) puts the natural antiviral stack in place before food returns, with valacyclovir joining on refeed day 3 at the earliest, guarding the consolidation window while mTOR switches back on.",
+          "The bridge strategy (dry fast to water fast to protected refeed) puts L-lysine in place before food returns, with valacyclovir, the core antiviral for the chronically ill, joining on refeed day 3 at the earliest (never during a fast), guarding the consolidation window while mTOR switches back on.",
         ]}
       />
 
@@ -229,14 +229,21 @@ export default function EbvChronicFatiguePage() {
 
       <p>
         On top of the water fast bridge, the protocol builds an antiviral stack
-        in two stages. The natural layer is in place before the first calorie
-        returns: L-lysine from water day 1, monolaurin and olive leaf with the
-        first meal, agents that block viral replication through different
-        mechanisms, including disruption of the lipid envelope that EBV and
-        other herpesviruses depend on to enter new cells. Valacyclovir, the
-        standing prescription backbone, joins on refeed day 3 at the earliest,
-        after two days of eating with heavy rehydration, and then runs daily
-        through the months between fasts. An immune-rebuilding thymic
+        in two stages. L-lysine is in place before the first calorie returns:
+        it comes back on water day 1, for everyone, and tilts the arginine
+        balance away from viral replication. Valacyclovir, the core
+        prescription antiviral for the chronically ill, joins on refeed day 3
+        at the earliest, never during a fast, after two days of eating with
+        heavy rehydration, and runs to refeed day 10 at the least. For most
+        people with chronic illness or long Covid it then keeps running daily
+        between fasts, in my experience for some up to a year, and it stops
+        before every fast. On a course that long, kidney and liver numbers
+        are checked every few months, because it is cleared through the
+        kidneys. If valacyclovir cannot be obtained, or you truly will not
+        take it, monolaurin and olive leaf stand in from the first meal: they
+        disrupt the lipid envelope that EBV and other herpesviruses depend on
+        to enter new cells, but they are the much weaker alternative, not an
+        equal one. An immune-rebuilding thymic
         peptide, to speed the return of T-cell function, is a special case I
         set with people individually, never before refeed day 8. T3 itself is
         deliberately held until at least a month after the fast, so through
@@ -273,13 +280,18 @@ export default function EbvChronicFatiguePage() {
           Even with the full bridge strategy in place, reactivation can break
           through, especially in the first one or two cycles when total viral
           load is highest. Catch it early. The earliest signs are subtle and
-          almost always missed if you do not know what to look for.
+          almost always missed if you do not know what to look for. These are
+          refeed signals: a mild flare during the fast itself is not a reason
+          to stop the fast, because stopping breaks the whole cycle of
+          healing, and the response comes in the refeed.
         </p>
         <div className="question-item">
           <span className="question-label">Tingling, burning, or itching at a previous outbreak site</span>
           This is the prodromal signal: a viral particle has reached a nerve
-          ending and replication has started. Escalate antivirals immediately.
-          Do not wait for a lesion to appear.
+          ending and replication has started. Escalate antivirals immediately:
+          the valacyclovir amount goes up, set per case (from refeed day 3 at
+          the earliest, never during a fast). Do not wait for a lesion to
+          appear.
         </div>
         <div className="question-item">
           <span className="question-label">Sudden return of pre-protocol fatigue, brain fog, or post-exertional malaise</span>
@@ -292,7 +304,7 @@ export default function EbvChronicFatiguePage() {
           <span className="question-label">Lymph node swelling, low-grade fever, or sore throat without infection</span>
           This is the classic EBV reactivation pattern. Escalate antiviral
           coverage. Bloodwork (EBV early antigen IgG, viral capsid IgM) can
-          confirm reactivation if symptoms persist.
+          confirm reactivation if symptoms persist and you have lab access.
         </div>
         <div className="question-item">
           <span className="question-label">New pain in nerve territories that were not previously affected</span>

@@ -144,8 +144,10 @@ export default function MindfulnessPage() {
             add-on, set with me, never before refeed day 8) can be useful at
             the right stage of recovery
             to support metabolic flexibility.
-            Ketone salts are another legitimate tool for bridging the gap between
-            fat and carbohydrate fuel. Use only ketone salts. Ketone esters,
+            Ketone salts are a last resort, optional and very experimental:
+            only for someone really struggling to adapt to carbohydrates after
+            every other insulin-sensitivity helper has been tried. Use only
+            ketone salts. Ketone esters,
             including products like Ketone-IQ, are hard on the liver and
             disrupt the body&apos;s own energy regulation. They are not worth it.
             Salts only.
@@ -205,8 +207,9 @@ export default function MindfulnessPage() {
         <div className="pillar-item" style={{ borderLeftColor: "#8e44ad" }}>
           <h3>Use the Tools</h3>
           <p>
-            Ketone salts are a legitimate tool for bridging fat and
-            carbohydrate fuel, and the optional extras sit on the{" "}
+            Ketone salts are a last resort for someone who cannot adapt to
+            carbohydrates, never a first tool, and the optional extras sit on
+            the{" "}
             <Link href="/between-fasts">Between Fasts</Link> page. Know what
             you are using and why you are using it. These are not shortcuts.
             They are accelerants for a system that is already moving in the

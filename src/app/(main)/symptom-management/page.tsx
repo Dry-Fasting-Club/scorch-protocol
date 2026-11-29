@@ -28,22 +28,16 @@ const herxDecisionTree = `graph TD
   BP -->|No| Urine{"3. No urine<br/>for 24 hours?"}
 
   Urine -->|Yes| Stop
-  Urine -->|No| Temp{"4. Core temp below 35°C?"}
-
-  Temp -->|Yes| Stop
-  Temp -->|No| Neuro{"5. Fainting or near-fainting,<br/>confusion, blurred vision?"}
+  Urine -->|No| Neuro{"4. Fainting or severe dizziness,<br/>confusion, blurred vision,<br/>severe chest pain, new swelling<br/>of the legs or face, or strong<br/>kidney pain that walking and<br/>massage do not ease?"}
 
   Neuro -->|Yes| Stop
-  Neuro -->|No| Weight{"6. Weight down more than<br/>5 to 7% in 24 hours?"}
+  Neuro -->|No| Waking{"5. No urine at all on waking?"}
 
-  Weight -->|Yes| Stop
-  Weight -->|No| Fever{"7. Fever around 38.0°C (100.4°F),<br/>or no urine at all on waking?"}
-
-  Fever -->|Yes| Assess["STOP AND ASSESS<br/>Read the trend of temperature,<br/>blood pressure and heart rate,<br/>then decide. 37.5°C is the<br/>normal acidotic fire."]
-  Fever -->|No| Feel{"8. How bad does it feel?"}
+  Waking -->|Yes| Assess["STOP AND ASSESS<br/>Read the trend of blood pressure,<br/>heart rate and urine,<br/>then decide."]
+  Waking -->|No| Feel{"6. How bad does it feel?"}
 
   Feel -->|"Really bad, or excruciating pain"| Break["BREAK THE FAST<br/>Vitals fine is not enough on its own.<br/>Water first, then kompot."]
-  Feel -->|"Rough but bearable"| Herx["HERXHEIMER REACTION<br/>(keep going)<br/><br/>• Flu-like aches and chills<br/>• Skin reactions / itching<br/>• Energy crash + brain fog<br/>• Mood shifts / emotional release<br/><br/>Action: walk, massage, move the whole system.<br/>Keep tracking HR, temperature, BP and urination."]
+  Feel -->|"Rough but bearable"| Herx["HERXHEIMER REACTION<br/>(keep going)<br/><br/>• Flu-like aches and chills<br/>• Skin reactions / itching<br/>• Energy crash + brain fog<br/>• Mood shifts / emotional release<br/><br/>Action: walk, massage, move the whole system.<br/>Keep tracking HR, BP, urination, weight and temperature.<br/>Weight, temperature and a mild viral flare<br/>are not stop signs on their own."]
 
   style Stop fill:#7f1d1d,stroke:#ef4444,stroke-width:4px,color:#fca5a5
   style Assess fill:#713f12,stroke:#eab308,stroke-width:2px,color:#fde047
@@ -57,8 +51,8 @@ export default function SymptomManagementPage() {
       <h1>Symptom Management Guide</h1>
       <KeyTakeaways points={[
         "Feeling worse during the fast is usually a Herxheimer reaction (die-off and detox), and the response is to go on walks, do massages and move the whole system, not to lie still and grit it out.",
-        "If it starts to feel really bad, or the pain is excruciating, break the fast, even with clean vitals. As long as heart rate, temperature, blood pressure and urination look fine and the discomfort is bearable, you can continue.",
-        "Break the fast, no judgement call, if your resting heart rate stays above 120 bpm or falls under 40, your systolic blood pressure stays under 80 or goes over 180 or drops more than 30 mmHg when you stand, you faint or nearly faint, you become confused or your vision blurs, you lose more than 5 to 7 percent of your weight in 24 hours, your core temperature falls below 35°C, or you have had no urine for 24 hours; severe chest pain means stop and get help. A fever around 38.0°C (100.4°F), waking with no urine at all, new swelling of the legs or face, or strong kidney pain that does not ease with walking and belly massage means stop and assess; 37.5°C is the normal acidotic fire.",
+        "If it starts to feel really bad, or the pain is excruciating, break the fast, even with clean vitals. As long as heart rate, blood pressure and urination look fine and the discomfort is bearable, you can continue.",
+        "Break the fast, no judgement call, if your resting heart rate stays above 120 bpm or falls under 40, your systolic blood pressure stays under 80 or goes over 180 or drops more than 30 mmHg when you stand, you have had no urine for 24 hours, or you faint or get severely dizzy, become confused, your vision blurs, or you have new swelling of the legs or face or strong kidney pain that does not ease with walking and belly massage; severe chest pain means stop and get help. Waking with no urine at all means stop and assess. Weight and temperature are tracked but are not stop rules (37.5°C is the normal acidotic fire), and a mild viral flare is not a reason to stop.",
         "Insomnia that does not respond to magnesium, GABA, or melatonin is usually MCAS-driven histamine overload; the sleep section of the MCAS page covers what to do.",
         "Each of the Big 6 (fatigue, fungal issues, kidney, liver, blood sugar, muscle wasting) has a page that covers it; the list below points you there.",
       ]} />
@@ -73,9 +67,12 @@ export default function SymptomManagementPage() {
         <div className="question-item">
           <span className="question-label">Are you losing muscle too fast?</span>
           If <strong>YES</strong>{" "}
-          <span className="action-arrow">&rarr;</span> Muscle wasting is the
-          job hGH does in this protocol; when it enters, and why it waits, is
-          on the <Link href="/hgh-therapy#timing">hGH Therapy</Link> page.
+          <span className="action-arrow">&rarr;</span> Extreme muscle loss is
+          one of the signs hGH is for: the optional accelerator in
+          regeneration, hard to obtain and so not required, though in my
+          experience it almost always helps when used correctly. When it
+          enters, and why it waits, is on the{" "}
+          <Link href="/hgh-therapy#timing">hGH Therapy</Link> page.
         </div>
         <div className="question-item">
           <span className="question-label">
@@ -94,7 +91,8 @@ export default function SymptomManagementPage() {
           </span>
           If <strong>YES</strong>{" "}
           <span className="action-arrow">&rarr;</span> The antifungal layer,
-          and how it runs beside the fast, is on the{" "}
+          and where it runs in the refeed (never on the fasting days), is on
+          the{" "}
           <Link href="/viral-reactivation">Viral Reactivation</Link> page.
         </div>
         <div className="question-item">
@@ -114,7 +112,8 @@ export default function SymptomManagementPage() {
           If <strong>YES</strong>{" "}
           <span className="action-arrow">&rarr;</span> Liver pain, fatty liver
           and gallstones are in the <Link href="/faq/liver">liver FAQ</Link>;
-          TUDCA, my standing liver support, starts weeks before the fast on the{" "}
+          TUDCA, my liver support when the enzymes are high or there is a
+          heavy medication history, starts weeks before the fast on the{" "}
           <Link href="/preparation">Preparation</Link> page.
         </div>
         <div className="question-item">
@@ -157,7 +156,9 @@ export default function SymptomManagementPage() {
           </Link>{" "}
           to learn why an enzyme called 11β-HSD2 sometimes fails to reset after
           extended fasting and how the refeed resets it, first with carbs and
-          low-dose aspirin, then with T3 once the T3 phase begins.
+          low-dose aspirin (only ever with a large meal, never on an empty
+          stomach, so it starts once full meals are back), then with T3 once
+          the T3 phase begins.
         </div>
       </div>
 
@@ -168,14 +169,15 @@ export default function SymptomManagementPage() {
         are true warning signs that require breaking the fast immediately.
         Knowing the difference is the single most important on-the-fly skill
         in the protocol, and my rule for it has two halves. First, the vitals:
-        if any hard stop below is met, you stop, no debate, and two readings
-        (a fever around 38.0&deg;C, no urine at all on waking) mean stop and
-        assess. Second, how it feels: when you are feeling worse, go on walks,
-        do massages,
+        if any hard stop below is met, you stop, no debate, and one reading
+        (no urine at all on waking) means stop and assess. Weight and
+        temperature are tracked but are not stop rules, and a mild viral
+        flare is not a reason to stop. Second, how it feels: when you are
+        feeling worse, go on walks, do massages,
         move the whole system (the protocol has a few hacks for this, see{" "}
         <Link href="/tips-and-tricks">Tips and Tricks</Link>). As long as heart
-        rate, temperature, blood pressure and urination look fine and the pain
-        is not excruciating, you can continue. If it starts to feel really bad,
+        rate, blood pressure and urination look fine and the pain is not
+        excruciating, you can continue. If it starts to feel really bad,
         you break the fast, clean vitals or not. Use this triage chart before
         reaching for the phone or the food.
       </p>
@@ -183,7 +185,7 @@ export default function SymptomManagementPage() {
       <div style={{ margin: "1.5rem 0" }}>
         <MermaidCharts charts={[herxDecisionTree]} />
         <p style={{ fontSize: "0.9rem", color: "#888", marginTop: "0.5rem", fontStyle: "italic", textAlign: "center" }}>
-          Vitals come first: if a hard stop is met, break the fast; a fever around 38.0&deg;C, or no urine on waking, means stop and assess. If every check passes, how bad it feels decides the rest. Really bad, or excruciating pain, means break the fast. Rough but bearable means walk, massage, move, and keep tracking.
+          Vitals come first: if a hard stop is met, break the fast; no urine on waking means stop and assess. Weight and temperature are tracked, not stop rules. If every check passes, how bad it feels decides the rest. Really bad, or excruciating pain, means break the fast. Rough but bearable means walk, massage, move, and keep tracking.
         </p>
       </div>
 
@@ -199,26 +201,29 @@ export default function SymptomManagementPage() {
             with no urine at all is a red flag to stop and assess. Twelve hours
             is not a rule: a full night&rsquo;s sleep can run that long.
           </li>
-          <li>
-            A fever around 38.0&deg;C (100.4&deg;F) means stop and assess, not
-            an automatic end: read the trend of temperature, blood pressure and
-            heart rate, then decide. 37.5&deg;C is the normal acidotic fire.
-          </li>
-          <li>A core temperature below 35&deg;C: stop.</li>
-          <li>Fainting or near-fainting, confusion or blurred vision: stop.</li>
+          <li>Fainting or severe dizziness, confusion or blurred vision: stop.</li>
           <li>
             A sustained blood-pressure drop (systolic staying under 80), a
             systolic reading over 180, or a standing drop of more than 30 mmHg:
             stop.
           </li>
-          <li>Weight loss over 5 to 7 percent in 24 hours: stop.</li>
           <li>Severe chest pain: stop and get help.</li>
-          <li>New swelling of the legs or face: stop and assess.</li>
+          <li>New swelling of the legs or face: stop.</li>
           <li>
             Strong kidney pain that does not ease with walking and belly
-            massage: stop and assess.
+            massage: stop.
           </li>
         </ul>
+        <p>
+          Weight and temperature are tracked every day but are not stop rules.
+          A large drop on the scale can be water weight, and a temperature
+          reading alone is not a reason to stop while you feel fine
+          (37.5&deg;C is the normal acidotic fire). A mild viral flare during
+          the fast is not a reason to stop either: stopping breaks the whole
+          cycle of healing, and viral reactivation is dealt with in the
+          refeed, which is where the focus goes. A flare that feels really bad
+          is handled like anything else that feels really bad: break the fast.
+        </p>
         <p>
           On a T3 course the heart-rate line is lower: a resting heart rate
           sustained above 100 bpm means stop increasing, hold or lower the

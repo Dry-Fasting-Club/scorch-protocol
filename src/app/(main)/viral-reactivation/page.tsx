@@ -36,7 +36,7 @@ const reactivationCascade = `graph TD
   V4 --> Choice
   V5 --> Choice
 
-  Choice -->|YES: lysine and monolaurin, valacyclovir from refeed day 3, ivermectin| Safe["Window closed safely<br/>Gains locked in"]
+  Choice -->|YES: L-lysine from water day 1, valacyclovir from refeed day 3 at the earliest, never in a fast, ivermectin per case| Safe["Window closed safely<br/>Gains locked in"]
   Choice -->|NO: unprotected refeed| Bad["Virus reactivates AND EXPANDS<br/>Seeds new ganglia and tissue<br/>Patient ends MORE broadly infected<br/>than starting baseline"]
 
   style Defenses fill:#14532d,stroke:#22c55e,stroke-width:2px,color:#86efac
@@ -48,11 +48,11 @@ const reactivationCascade = `graph TD
 const pathogenStack = `graph TB
   Core["CORE SCORCH PROTOCOL<br/>The fasting cycles; T3 and hGH case by case"]
 
-  Core -.->|runs alongside the cycles| AV["ANTIVIRAL LAYER<br/>Natural stack from water day 1 and the first meal<br/>Valacyclovir from refeed day 3<br/><br/>STANDING: Valacyclovir (backbone)<br/>SUPPORTIVE: Ivermectin (also antiparasitic)<br/>NATURAL: Lysine, Monolaurin,<br/>Olive Leaf, Elderberry"]
+  Core -.->|runs alongside the cycles| AV["ANTIVIRAL LAYER<br/>L-lysine from water day 1, everyone<br/>Valacyclovir from refeed day 3 at the earliest, never in a fast<br/><br/>CORE, CHRONICALLY ILL: Valacyclovir<br/>(for most, kept running between fasts)<br/>PER CASE: Ivermectin, refeed day 2 to about 16<br/>FALLBACK, MUCH WEAKER: Monolaurin, Olive Leaf<br/>OPTIONAL: Elderberry"]
 
   Core -.->|runs alongside the cycles| AF["ANTIFUNGAL LAYER<br/>If fungal-focused patient<br/><br/>PRIMARY: Fluconazole<br/>REJECTED: Itraconazole (too strong)<br/>REJECTED: Natural antifungals (too weak)"]
 
-  Core -.->|runs alongside the cycles| AP["ANTIPARASITIC LAYER<br/>Default in most cases<br/><br/>PRIMARY: Ivermectin (double duty)<br/>SYNERGY: Ivermectin + Dry Fasting<br/>REJECTED: Natural antiparasitics (too weak)"]
+  Core -.->|runs alongside the cycles| AP["ANTIPARASITIC LAYER<br/>Per case<br/><br/>PRIMARY: Ivermectin (double duty)<br/>SYNERGY: Ivermectin + Dry Fasting<br/>REJECTED: Natural antiparasitics (too weak)"]
 
   Core -.->|runs alongside the cycles| IR["IMMUNE REBUILD LAYER<br/>Distinct from pathogen kill<br/><br/>PER CASE, NEVER BEFORE<br/>REFEED DAY 8: Thymalin<br/>(Tα1 retired: in my experience<br/>it can hypersensitize immune cells)"]
 
@@ -71,11 +71,11 @@ export default function ViralReactivationPage() {
         "The dry fast is actually the safest period for your immune system: autophagy, ketones, mTOR suppression, and NK cell activity all work against viral replication.",
         "The danger window is the refeed, not the fast. In the first 24 to 72 hours after breaking the fast, the four defenses come down and five vulnerabilities open at once.",
         "An unprotected refeed can leave you more broadly infected than when you started, because cleared viral reservoirs get re-seeded in new nerve tissue.",
-        "The bridge strategy (dry fast to water fast to protected refeed) puts the natural antiviral stack in place before food: L-lysine from water day 1, monolaurin and olive leaf with the first meal. Valacyclovir joins on refeed day 3 at the earliest and then runs daily for months. T3 is deliberately held until at least a month after the fast, so antivirals, not T3, are what guard the consolidation window (what I used to call the vulnerability window).",
-        "Stop and escalate antivirals immediately if you feel tingling at a previous outbreak site, new nerve-territory pain, or a sudden return of pre-protocol fatigue.",
-        "If that tingling arrives while you are still fasting, dry or water, the response is different: convert to water with sodium kept low, take L-lysine at once, break the fast once you are rehydrated, and bring valacyclovir in on the standing rule (refeed day 3 at the earliest), because it is renally cleared and a fasting body, even a water-fasting one, cannot clear it.",
-        "Reactivation has five windows, not one: fast days 1 to 3, the first refeed week (the consolidation window's first seven days), the T3 ramp, the T3 taper and the trough after it, and the hGH wean. The same prodrome checklist runs at every one, each window has its own rule, and you keep logging your readings whether or not you feel anything.",
-        "From the first T3 taper step to a week after the last T3 dose, everyone runs the full antiviral stack: L-lysine, monolaurin and valacyclovir (never during a fast). I have seen the T3 ramp trigger HSV in many cases, while the published cell work points at the hormone drop, so both ends of the course are covered.",
+        "The bridge strategy (dry fast to water fast to protected refeed) puts L-lysine in place before food: it comes back on water day 1, for everyone. For the chronically ill, valacyclovir is core: it joins on refeed day 3 at the earliest (never during a fast), runs to day 10 at the least, and for most people with chronic illness or long Covid keeps running between fasts, in my experience for some up to a year. Monolaurin and olive leaf are the much weaker fallback for anyone who cannot get valacyclovir or will not take it. T3 is deliberately held until at least a month after the fast, so antivirals, not T3, are what guard the consolidation window (what I used to call the vulnerability window).",
+        "In the refeed, escalate antivirals immediately if you feel tingling at a previous outbreak site, new nerve-territory pain, or a sudden return of pre-protocol fatigue: the valacyclovir amount goes up, set per case.",
+        "If that tingling arrives while you are still fasting, dry or water, a mild flare is not a reason to stop: stopping breaks the whole cycle of healing, and viral reactivation is dealt with in the refeed. Valacyclovir still never goes into a fasting body (refeed day 3 at the earliest), because it is renally cleared and a fasting body, even a water-fasting one, cannot clear it. A flare that feels really bad is handled like anything else that feels really bad in a fast: break it.",
+        "Reactivation has five windows, not one: fast days 1 to 3, the first refeed week (the consolidation window's first seven days), the T3 ramp, the T3 taper and the trough after it, and the hGH wean. The same prodrome checklist runs at every one and you keep logging your readings whether or not you feel anything, but inside the fast a mild flare is noted, not acted on: the action comes in the refeed.",
+        "The antiviral stack runs through the T3 taper: L-lysine and valacyclovir (never during a fast, refeed day 3 at the earliest). For the chronically ill, valacyclovir is already running between fasts and simply continues; anyone who stopped it after the refeed restarts it at the first taper step and runs it until a week after the last T3 dose, longer if waking temperature has not settled back to baseline. I have seen the T3 ramp trigger HSV in many cases, while the published cell work points at the hormone drop, so both ends of the course are covered.",
       ]} />
       <p>
         <strong>
@@ -110,7 +110,7 @@ export default function ViralReactivationPage() {
       <div style={{ margin: "2rem 0" }}>
         <MermaidCharts charts={[reactivationCascade]} />
         <p style={{ fontSize: "0.9rem", color: "#888", marginTop: "0.5rem", fontStyle: "italic", textAlign: "center" }}>
-          The full reactivation cascade. The fasted state is safe. The refeed window is where everything can come apart if the natural antiviral stack is not in place before the first calorie returns and valacyclovir does not follow on refeed day 3.
+          The full reactivation cascade. The fasted state is safe. The refeed window is where everything can come apart if L-lysine is not in place before the first calorie returns and, for the chronically ill, valacyclovir does not follow on refeed day 3 (never earlier, never during a fast).
         </p>
       </div>
 
@@ -338,10 +338,11 @@ export default function ViralReactivationPage() {
           does not do is clear the way for prescription antivirals. Water
           fasting still purges water through the kidneys, so the body stays
           systemically dehydrated even on the water days, and electrolytes
-          help without fixing it. Valacyclovir waits for the refeed: day 3 at
-          the earliest, after two days of eating with heavy rehydration. (T3
-          is not part of this bridge either. It is held back until after Day
-          7 of the refeed.)
+          (not recommended in general on the water days) would not fix it.
+          Valacyclovir waits for the refeed: day 3 at the earliest, after two
+          days of eating with heavy rehydration. (T3 is not part of this
+          bridge either. It is held back until at least a month after the
+          fast ends.)
         </div>
         <div className="question-item">
           <span className="question-label">Gives the immune system several days to start redistributing back to circulation</span>
@@ -366,14 +367,20 @@ export default function ViralReactivationPage() {
         above. So you build your defensive walls in stages and keep them
         standing through the whole refeed, not just on day one. The first
         wall is antiviral pressure, and it goes up in two steps: L-lysine
-        from water day 1, monolaurin and olive leaf with the first meal, then
-        valacyclovir as the standing backbone (never during a fast, dry or
-        water; earliest refeed day 3), held through the calorie ramp, into
-        maintenance and through the months between fasts. Ivermectin
-        runs alongside it as a supportive antiviral (it calms the nervous
-        system and inflammation and may mildly inhibit viral entry) and,
-        more importantly, as the primary antiparasitic, working in synergy
-        with the fast itself. The second wall, immune rebuilding with a
+        from water day 1, for everyone, then, for the chronically ill,
+        valacyclovir as the core antiviral (never during a fast, dry or
+        water; earliest refeed day 3), run to refeed day 10 at the least and,
+        for most people with chronic illness or long Covid, held through the
+        calorie climb and the months between fasts, in my experience for some
+        up to a year. It stops before every fast. If valacyclovir cannot be
+        obtained, or you truly will not take it, monolaurin and olive leaf
+        stand in from the first meal: the much weaker alternative, not an
+        equal one. For a parasite or a stubborn viral picture, ivermectin
+        runs beside the valacyclovir, per case, from refeed day 2 to about
+        day 16: a supportive antiviral (it calms the nervous system and
+        inflammation and may mildly inhibit viral entry) and, more
+        importantly, the antiparasitic, working in synergy with the fast
+        itself. The second wall, immune rebuilding with a
         thymic peptide (Thymalin), is a special case I set with people
         individually, never a general recommendation and never before refeed
         day 8 (Thymus Alpha-1 has been retired from the protocol, see the
@@ -399,8 +406,8 @@ export default function ViralReactivationPage() {
         </thead>
         <tbody>
           <tr>
-            <td><strong>L-Lysine</strong></td>
-            <td>Refeed Day 1, continued through the refeed</td>
+            <td><strong>L-Lysine (everyone)</strong></td>
+            <td>Water day 1, continued through the refeed and between fasts</td>
             <td>
               Competes with arginine for the amino acid transporter herpes
               viruses depend on. Griffith et al. (1987, <em>Dermatologica</em>)
@@ -411,20 +418,24 @@ export default function ViralReactivationPage() {
             </td>
           </tr>
           <tr>
-            <td><strong>Monolaurin</strong></td>
-            <td>Refeed Day 1, continued through the refeed</td>
+            <td><strong>Monolaurin, with olive leaf (fallback only)</strong></td>
+            <td>
+              From the first meal, only for anyone who cannot get
+              valacyclovir or will not take it
+            </td>
             <td>
               Disrupts the lipid envelope of all herpesviruses (HSV-1, HSV-2,
               VZV, EBV, CMV, HHV-6, HHV-7, HHV-8). A virus with a damaged
               envelope cannot enter new cells. This is the &ldquo;containment
-              wall&rdquo; component.
+              wall&rdquo; component, but with olive leaf it is the much weaker
+              alternative to valacyclovir, not an equal one.
             </td>
           </tr>
           <tr>
-            <td><strong>Ivermectin (supportive antiviral + antiparasitic)</strong></td>
+            <td><strong>Ivermectin (supportive antiviral + antiparasitic, per case)</strong></td>
             <td>
-              Started at the water fast bridge, continued through the entire
-              refeed
+              Only for a parasite or stubborn viral picture: refeed day 2 to
+              about day 16, never on the water days
             </td>
             <td>
               Blocks importin α/β nuclear transport, which herpesviruses
@@ -443,51 +454,54 @@ export default function ViralReactivationPage() {
               >
                 [2]
               </a>
-              ). Ivermectin runs in the second seat here, alongside the
-              standing valacyclovir course (from refeed day 3 at the earliest), chosen for its gentler gut
+              ). Where it is used, ivermectin runs in the second seat here,
+              alongside the valacyclovir course (from refeed day 3 at the
+              earliest, never during a fast), chosen for its gentler gut
               profile and its double duty as an antiparasitic. Treat
               it as a supportive antiviral (it calms the nervous system and
               inflammation and may mildly inhibit viral entry) rather than a
               standalone virus-killer. The combination of ivermectin and dry
               fasting clears most parasitic load, with supportive antiviral
-              coverage riding along on top. Coverage does not stop at the 24
-              to 72 hour dead zone: it runs across the full
-              refeed, bridging the gap until T3 begins, at least a month
-              after the fast.
+              coverage riding along on top. Where used, it runs from refeed
+              day 2 to about day 16.
             </td>
           </tr>
           <tr>
             <td>
-              <strong>Acyclovir or Valacyclovir (standing antiviral backbone)</strong>
+              <strong>Acyclovir or Valacyclovir (core antiviral for the chronically ill)</strong>
             </td>
             <td>
               Off for the whole fast, dry and water (a water fast still
-              leaves the body dehydrated); standing course starts refeed day
-              3 at the earliest, after two days of eating with heavy
-              rehydration, and is held through the calorie ramp, into
-              maintenance and through the months between fasts. On hand
-              <em>before</em> the fast ends.
+              leaves the body dehydrated); the course starts refeed day 3 at
+              the earliest, never earlier, after two days of eating with heavy
+              rehydration, and runs to refeed day 10 at the least. For most
+              people with chronic illness or long Covid it is then held
+              through the calorie climb and the months between fasts, in my
+              experience for some up to a year, and it stops before every
+              fast. On hand <em>before</em> the fast ends.
             </td>
             <td>
               Inhibits viral DNA polymerase. Covers HSV-1, HSV-2, VZV
               completely; partial coverage of EBV and CMV. This is now the
-              standing backbone of the antiviral layer: from refeed day 3 at
-              the earliest, run daily to lower the burden of reactivated EBV,
-              HSV and shingles through the months of refeeding and
-              regeneration. A
-              prodrome loading dose, the tingling, itching, or burning at a
-              previous outbreak site that signals an oncoming HSV
-              reactivation, is layered on top of that standing course as an
-              escalation, not a substitute for it, only once the course is
-              running, and can abort the outbreak before lesions form.
-              Ivermectin runs
-              alongside the standing course in the second seat, for its
+              core of the antiviral layer for the chronically ill: from refeed
+              day 3 at the earliest, run daily to lower the burden of
+              reactivated EBV, HSV and shingles through the months of
+              refeeding and regeneration. The healthy person on a shorter
+              fast does not need it. At a prodrome, the tingling, itching, or
+              burning at a previous outbreak site that signals an oncoming HSV
+              reactivation, the amount goes up, set per case, as an
+              escalation on top of the course, not a substitute for it, only
+              once the course is running, and it can abort the outbreak before
+              lesions form. On a course of months, kidney and liver numbers
+              are checked every few months: it is cleared through the
+              kidneys, so that is the check that matters. Where ivermectin is
+              used, it runs alongside the course in the second seat, for its
               antiparasitic and supportive antiviral role.
             </td>
           </tr>
           <tr>
             <td><strong>Methylene blue (mitochondrial support)</strong></td>
-            <td>First 7 days of the refeed</td>
+            <td>Per case, refeed days 1 to 7</td>
             <td>
               Acts as an alternative electron carrier for the mitochondria.
               Coming out of the fast the cell is loaded with NADH from
@@ -558,8 +572,9 @@ export default function ViralReactivationPage() {
         </tbody>
       </table>
       <p style={{ fontSize: "0.9rem", opacity: 0.75, fontStyle: "italic", marginTop: "1rem" }}>
-        Doses for this stack, including the valacyclovir standing course
-        (never during a fast) and its prodrome escalation, are intentionally
+        Doses for this stack, including the valacyclovir course (never
+        during a fast, refeed day 3 at the earliest) and its prodrome
+        escalation, are intentionally
         not published on this
         page. They are highly patient-specific (dependent on weight, prior
         viral load, baseline immune status, comorbidities, and current
@@ -632,10 +647,11 @@ export default function ViralReactivationPage() {
         especially in cycle 1 or 2 when baseline viral load is highest. Catch
         it early. The earliest signs are the most subtle and almost always
         missed if you don&rsquo;t know what you&rsquo;re looking for. The signs
-        below are scoped to the refeed window, when the standing antiviral
-        course is running or about to start. A prodrome that arrives during the
-        fast itself, dry or water, is a different call, and it is covered
-        directly after them.
+        below are scoped to the refeed window, when the antiviral course is
+        running or about to start, and that is where the focus goes. A
+        prodrome that arrives during the fast itself, dry or water, is a
+        different call (a mild flare there is not a reason to stop), and it
+        is covered directly after them.
       </p>
 
       <div className="guiding-questions box-danger">
@@ -644,12 +660,12 @@ export default function ViralReactivationPage() {
           <span className="question-label">Tingling, burning, or itching at a previous outbreak site</span>
           The prodrome: a viral particle has reached a nerve ending and
           replication has started. This is the moment to escalate antivirals,
-          not after the lesion appears. A loading dose of valacyclovir,
-          layered on top of the standing course once that course is running,
-          can abort an outbreak entirely at the prodrome. On refeed day 1 or
-          2, before the course has started, it is your decision: if you feel
-          rehydrated you can start early, knowing why the drug is not advised
-          while water fasting.
+          not after the lesion appears. Raising the valacyclovir amount, set
+          per case and layered on top of the course once that course is
+          running, can abort an outbreak entirely at the prodrome. On refeed
+          day 1 or 2, before the course has started, the start does not move:
+          valacyclovir waits for refeed day 3 at the earliest, and L-lysine
+          holds the line until then.
         </div>
         <div className="question-item">
           <span className="question-label">Sudden return of pre-protocol fatigue, brain fog, or post-exertional malaise</span>
@@ -662,10 +678,11 @@ export default function ViralReactivationPage() {
         <div className="question-item">
           <span className="question-label">Lymph node swelling, low-grade fever, sore throat without infection</span>
           Classic EBV/CMV reactivation pattern. Pull bloodwork (EBV early
-          antigen IgG, viral capsid IgM) to confirm. Reinforce the standing
-          valacyclovir course (running by this point, or due to start on
-          refeed day 3), even though coverage of EBV is partial. Combined with
-          L-lysine and monolaurin, it provides meaningful pressure. T3 is not
+          antigen IgG, viral capsid IgM) to confirm if you have lab access.
+          Reinforce the valacyclovir course (running by this point, or due to
+          start on refeed day 3, never earlier), even though coverage of EBV
+          is partial. Combined with L-lysine, it provides meaningful
+          pressure. T3 is not
           part of this window: it starts only at least a month after the
           fast.
         </div>
@@ -674,81 +691,84 @@ export default function ViralReactivationPage() {
           This is the most concerning sign. It suggests the virus has spread
           beyond its original ganglion to new nerve tissue, exactly the
           worst-case scenario described above. Stop the refeed advancement,
-          maximise antiviral coverage, and reinforce the ivermectin support
-          already running alongside the standing valacyclovir course (never
-          during a fast).
+          maximise antiviral coverage, and, where ivermectin is part of your
+          case, reinforce it beside the valacyclovir course (never during a
+          fast, refeed day 3 at the earliest).
         </div>
       </div>
 
       <h2 id="prodrome-in-fast">If a Prodrome Hits During the Fast Itself</h2>
       <p>
-        Everything above assumes the standing antiviral course is running or
-        about to start. During the fast it is not, and it cannot be:
-        valacyclovir never goes in during a fast, dry or water, for the
-        renal reason set out under <a href="#bridge">the bridge strategy</a>,
-        and pushing it in risks a kidney injury on top of the outbreak you
-        were trying to stop. This is the same boundary that holds the
-        standing course back until refeed day 3, and it does not bend
-        because a tingle showed up early.
+        Everything above assumes the antiviral course is running or about to
+        start. During the fast it is not, and it cannot be: valacyclovir never
+        goes in during a fast, dry or water, for the renal reason set out
+        under <a href="#bridge">the bridge strategy</a>, and pushing it in
+        risks a kidney injury on top of the outbreak you were trying to stop.
+        This is the same boundary that holds the course back until refeed day
+        3, and it does not bend because a tingle showed up early.
       </p>
       <p>
-        So the answer is not to push a rescue dose into a dehydrated body, and
-        it is not to grit your teeth and finish the fast. In my clinical
-        judgement, a prodrome during the fast is the signal that ends the
-        fast, in a set order.
+        So the answer is not to push a rescue dose into a dehydrated body.
+        It is not to end the fast either. In my experience a mild flare during
+        the fast is not a reason to stop: stopping breaks the whole cycle of
+        healing, and the fasted state is still the most hostile ground the
+        virus will meet, for the reasons at the top of this page. Viral
+        reactivation is dealt with in the refeed, and that is where the focus
+        goes. A flare that feels really bad is handled like anything else that
+        feels really bad in a fast: move first (a walk, a belly massage), and
+        break the fast if it stays really bad or the pain is excruciating. This
+        replaces my older rule, which treated any prodrome inside the fast as
+        the signal to end it.
       </p>
 
       <div className="guiding-questions box-danger">
-        <h3>Prodrome During the Fast: The Sequence</h3>
+        <h3>A Flare During the Fast: What Happens Now</h3>
         <div className="question-item">
-          <span className="question-label">1. Convert to water, sodium kept low</span>
-          If you are in the dry phase, this is the first move. It is not a
-          refeed: water comes back, food does not, so ketosis holds, mTOR
-          stays suppressed, and autophagy keeps working while the organs start
-          to rehydrate. Electrolytes are not recommended in general; if you
-          take them, keep the sodium low (magnesium and potassium first),
-          unless you have POTS. If
-          the prodrome arrives on the water days, you are already at this step.
+          <span className="question-label">1. A mild flare: finish the fast</span>
+          Note it in your log (what it was and when it started) and carry on.
+          The fast keeps going to its planned end, and after the five-day dry
+          fast that still means the water bridge. The flare signs are watched
+          and acted on in the refeed, not inside the fast.
         </div>
         <div className="question-item">
-          <span className="question-label">2. L-lysine at once</span>
-          L-lysine goes in the moment water does. It is gentle enough for a
-          fasting gut, it does not carry valacyclovir&rsquo;s renal problem,
-          and it starts tilting the arginine ratio away from replication
-          immediately.
+          <span className="question-label">2. L-lysine the moment water returns</span>
+          L-lysine comes back on water day 1, for everyone, as it always
+          would. It is gentle enough for a fasting gut, it does not carry
+          valacyclovir&rsquo;s renal problem, and it starts tilting the
+          arginine ratio away from replication immediately.
         </div>
         <div className="question-item">
-          <span className="question-label">3. Break the fast once you are rehydrated, and how long that takes depends on how deep the dry fast was</span>
-          A prodrome caught early in the dry phase rehydrates relatively
-          quickly, and the fast can be broken soon after. A prodrome deep
-          into a long dry fast is a different body: the deficit is larger, it
-          is not water alone, and it calls for a substantially longer stretch
-          of aggressive rehydration, with any electrolytes kept low in
-          sodium, before the first calories. The specific length, and where the line between a
-          shallow and a deep dry fast sits for you, are per-case calls and are
-          deliberately not published here. Do not estimate them. Ask me for
-          the modified protocol, and keep rehydrating while you wait for
-          the answer, because rehydrating is the part that is safe to start
-          without one.
+          <span className="question-label">3. A flare that feels really bad: break the fast, and how you come out depends on how deep the dry fast was</span>
+          A dry fast broken early rehydrates relatively quickly, and food can
+          follow soon after. A dry fast broken deep into a long fast is a
+          different body: the deficit is larger, it is not water alone, and it
+          calls for a substantially longer stretch of aggressive rehydration
+          before the first calories. Electrolytes are not recommended in
+          general; if you take them, keep the sodium low (magnesium and
+          potassium first), unless you have POTS. The specific length, and
+          where the line between a shallow and a deep dry fast sits for you,
+          are per-case calls and are deliberately not published here. Do not
+          estimate them. Ask me for the modified protocol, and keep
+          rehydrating while you wait for the answer, because rehydrating is
+          the part that is safe to start without one.
         </div>
         <div className="question-item">
-          <span className="question-label">4. Monolaurin and olive leaf with the first calories, valacyclovir on the standing rule</span>
-          When you break the fast, monolaurin and olive leaf come in with the
-          first calories. Valacyclovir then follows the same rule as a planned
-          refeed: day 3 at the earliest, after two days of eating with heavy
-          rehydration, with the prodrome loading dose layered on top once the
-          course is running. If the prodrome is still active on refeed day 1
-          or 2, starting early is your decision, made knowing why the drug
-          waits. Monolaurin before food is a different matter: because it is a
-          fat, adding it to a water fast converts it into what I call a
-          fat-water fast, a deliberate variant with its own rules, handled
-          case by case rather than published as a recipe.
+          <span className="question-label">4. In the refeed: valacyclovir on the standing rule, with the amount up</span>
+          Valacyclovir follows the same rule as a planned refeed: day 3 at the
+          earliest, never earlier, after two days of eating with heavy
+          rehydration, with the amount raised, set per case, once the course
+          is running. If you cannot get valacyclovir or will not take it,
+          monolaurin and olive leaf come in with the first calories as the
+          much weaker fallback. Monolaurin before food is a different matter:
+          because it is a fat, adding it to a water fast converts it into what
+          I call a fat-water fast, a deliberate variant with its own rules,
+          handled case by case rather than published as a recipe.
         </div>
         <div className="question-item">
           <span className="question-label">5. If it keeps happening, the fast itself is the wrong shape</span>
-          A prodrome that returns cycle after cycle is not telling you the
+          A flare that returns cycle after cycle is not telling you the
           rescue was too small. It is telling you the sequence is wrong for
-          your viral load. In that situation I invert the order: the cycle
+          your viral load. In that situation, per case, I invert the order: the cycle
           opens with a water-first lead-in, and the dry phase only begins
           once the fast&rsquo;s own protective mechanisms are established and
           the natural stack has had time to do its work. That lead-in has one
@@ -769,8 +789,8 @@ export default function ViralReactivationPage() {
       </p>
       <p>
         <em>
-          Medical caveat: converting a fast, rehydrating a deeply dry-fasted
-          body, and starting a prescription antiviral are decisions to make
+          Medical caveat: breaking a fast early, rehydrating a deeply
+          dry-fasted body, and starting a prescription antiviral are decisions to make
           with a physician who knows your renal function and your history.
         </em>
       </p>
@@ -779,8 +799,8 @@ export default function ViralReactivationPage() {
         your own shallow-to-deep line falls, how a fat-water fast is run, and
         how a water-first lead-in transitions into the dry fast) are
         the parts that move with the patient. Getting them wrong from a guess
-        is how a recoverable prodrome becomes a lost cycle. If a prodrome has
-        interrupted one of your fasts, or keeps interrupting them, that is the
+        is how a recoverable prodrome becomes a lost cycle. If a flare has
+        ended one of your fasts, or keeps showing up in them, that is the
         modified protocol to ask me for rather than assemble yourself.
       </p>
       <p>
@@ -836,7 +856,9 @@ export default function ViralReactivationPage() {
           reactivate and shed without any symptom you would notice. So keep
           logging your readings through every window, temperature above all,
           whether or not you feel anything. A low fever on the thermometer can
-          be the only sign you get.
+          be the only sign you get. Inside a fast the checklist is for your
+          log, not a stop signal: temperature is tracked but is not a reason
+          to stop, and a mild flare is carried into the refeed.
         </p>
       </div>
 
@@ -845,50 +867,63 @@ export default function ViralReactivationPage() {
         <div className="question-item">
           <span className="question-label">1. Fast days 1 to 3</span>
           The switch into the fasted state, before the defences described at
-          the top of this page are fully up. The rule: a prodrome here, or
-          anywhere in the fast, ends the fast in the order set out{" "}
-          <a href="#prodrome-in-fast">above</a>: convert to water with
-          sodium kept low, L-lysine at once, break the fast once you are
-          rehydrated, and valacyclovir on the standing rule. Valacyclovir
-          never goes into a fasting body.
+          the top of this page are fully up. The rule: a mild flare here, or
+          anywhere in the fast, is noted, not acted on, and it is not a reason
+          to stop, because stopping breaks the whole cycle of healing. Finish
+          the fast and carry it into the refeed, as set out{" "}
+          <a href="#prodrome-in-fast">above</a>. L-lysine comes back with the
+          water, and valacyclovir follows on the standing rule: it never goes
+          into a fasting body, refeed day 3 at the earliest. A flare that feels really bad is the one
+          exception, and it is handled like anything else that feels really
+          bad in a fast: break it.
         </div>
         <div className="question-item">
           <span className="question-label">2. The first refeed week (the consolidation window&rsquo;s first seven days)</span>
           The first days of eating, when the four defences come down and five
-          vulnerabilities open at once.
-          The rule: the natural stack from water day 1 and the first meal, the
-          standing valacyclovir course from refeed day 3, and a loading dose on
-          top at the first prodrome once that course is running (on refeed day
-          1 or 2, starting early is your decision). New nerve-territory pain
-          stops the refeed from advancing and takes coverage to its maximum.
+          vulnerabilities open at once. This is where the focus goes.
+          The rule: L-lysine from water day 1 for everyone, valacyclovir for
+          the chronically ill from refeed day 3 (never earlier, never during
+          a fast), and at the
+          first prodrome the amount goes up, set per case, once that course is
+          running. Monolaurin and olive leaf from the first meal only as the
+          fallback. New nerve-territory pain stops the refeed from advancing
+          and takes coverage to its maximum.
         </div>
         <div className="question-item">
           <span className="question-label">3. The T3 ramp</span>
           The start of the 30-day course, while the dose climbs. I have seen
           the ramp trigger HSV in many cases; that is my clinical experience,
-          not a published finding (see below). The rule: the standing course
-          is already running, a prodrome gets the loading dose on top, and the
-          dose takes no further step up until we have talked.
+          not a published finding (see below). The rule: for the chronically
+          ill the valacyclovir course (never during a fast, refeed day 3 at
+          the earliest) is already running between fasts;
+          anyone who has stopped it goes back on the full antiviral stack at
+          the first flare sign. A prodrome raises the valacyclovir amount, set
+          per case, and the T3 takes no further step up until we have talked.
         </div>
         <div className="question-item">
           <span className="question-label">4. The T3 taper and the trough after it</span>
           The dose stepping down, and the stretch after the last dose while
           your own thyroid restarts. This is the window the published work
-          points at. The rule, for everyone, whatever your viral history: the
-          full antiviral stack, L-lysine, monolaurin and valacyclovir (never
-          during a fast), runs
-          from the first taper step to a week after the last T3 dose, with the
-          loading dose on top at any prodrome. If you were on thyroid
-          medication before the course, your trough runs longer and harder, so
-          plan its coverage with me.
+          points at. The rule: the antiviral stack, L-lysine and valacyclovir
+          (never during a fast, refeed day 3 at the earliest), runs through
+          the taper. For the chronically
+          ill, valacyclovir is already running between fasts and simply
+          continues. Anyone who stopped it after the refeed restarts it at the
+          first taper step and runs it until a week after the last T3 dose,
+          and longer if waking temperature has not settled back to baseline.
+          At any prodrome the amount goes up, set per case. If you were on
+          thyroid medication before the course, your trough runs longer and
+          harder, so plan its coverage with me.
         </div>
         <div className="question-item">
           <span className="question-label">5. The hGH wean</span>
           Coming off hGH is a hormone drop of its own: your own production
           takes about a month to come back, which is why no fast runs in that
-          window. The rule: the standing course keeps running, the checklist
-          runs through the whole wean, and a prodrome gets the loading dose on
-          top and a message to me.
+          window. The rule: if you are on the valacyclovir course (never
+          during a fast, refeed day 3 at the earliest) it keeps running, the
+          checklist runs through the whole wean, flare signs put
+          you back on the full antiviral stack, and a prodrome raises the
+          amount, set per case, with a message to me.
         </div>
       </div>
 
@@ -944,7 +979,9 @@ export default function ViralReactivationPage() {
         </p>
         <p>
           The same watch then runs at the four other windows (fast days 1 to
-          3, the T3 ramp, the T3 taper and trough, and the hGH wean), each with
+          3, where a mild flare is noted and carried into the refeed rather
+          than ending the fast, the T3 ramp, the T3 taper and trough, and the
+          hGH wean), each with
           its own rule, as set out in{" "}
           <a href="#five-windows">Five Windows, One Watch</a>.
         </p>

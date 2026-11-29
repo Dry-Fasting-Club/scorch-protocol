@@ -69,7 +69,8 @@ export default function AboutPage() {
         and Long Covid, grounded in the physiology of{" "}
         <Link href="/dry-fasting">dry fasting</Link>,{" "}
         <Link href="/t3-therapy">T3 therapy</Link>, and{" "}
-        <Link href="/hgh-therapy">hGH</Link>. It is not a single miracle switch; it
+        <Link href="/hgh-therapy">regeneration</Link>, with hGH as an optional
+        accelerator. It is not a single miracle switch; it
         is a sequence with preparation, timing, and exit steps that matter. The
         outcomes I publish come from real people who ran it and reported back, laid
         out honestly on the <Link href="/success-rate-data">results page</Link>,

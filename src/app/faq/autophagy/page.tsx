@@ -49,7 +49,7 @@ const faqItems = [
   },
   {
     question: "How long do I need to fast to hit 'Maximum Cleaning'?",
-    answer: "While autophagy begins within 12-16 hours of dry fasting, the deep work on large protein aggregates and systemic edema usually requires reaching the 'Acidotic Crisis' (typically Day 3). At this point, the body's internal chemistry has shifted entirely and the osmotic pump is working at its highest intensity to scour the tissues. One of the most powerful yet safe ways to continue this is to transition to a water fast after hitting the acidotic crisis around day 3 of dry fasting.",
+    answer: "While autophagy begins within 12-16 hours of dry fasting, the deep work on large protein aggregates and systemic edema usually requires reaching the 'Acidotic Crisis' (typically Day 3). At this point, the body's internal chemistry has shifted entirely and the osmotic pump is working at its highest intensity to scour the tissues. In the Scorch Protocol the work is carried on by the water bridge, which comes only after the full five-day dry fast: five dry days, then five water days, so the fast keeps going while the organs rehydrate slowly.",
   },
 ];
 
@@ -304,11 +304,12 @@ export default function AutophagyPage() {
               <strong>&ldquo;Acidotic Crisis&rdquo;</strong> (typically Day 3).
               At this point, the body&rsquo;s internal chemistry has shifted
               entirely, and the &ldquo;osmotic pump&rdquo; is working at its
-              highest intensity to scour the tissues. In fact, one of the most
-              powerful yet safe ways to continue this is to continue in a water
-              fast after hitting the acidotic crisis around day 3 of dry
-              fasting. A (3 + 7) dry to water fast is something I am
-              considering adding to the protocol.
+              highest intensity to scour the tissues. In the Scorch Protocol
+              the work is carried on by the water bridge, which comes only after
+              the full five-day dry fast: five dry days, then five water days,
+              so the fast keeps going while the organs rehydrate slowly. A
+              shorter dry start into a long water fast is not part of the
+              protocol.
             </p>
           </div>
         </div>

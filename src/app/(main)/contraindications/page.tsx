@@ -22,9 +22,9 @@ export default function ContraindicationsPage() {
       <KeyTakeaways
         points={[
           "Deep dry fasting and T3 therapy are powerful and not safe for everyone. Some conditions are hard stops.",
-          "Do not attempt the fasting protocol if you are pregnant or breastfeeding, type 1 diabetic, underweight (BMI under 18), have active heart or kidney disease, an active infection, or are under 18. Active cancer rules out any multi-day dry fast.",
-          "Other situations (certain medications, type 2 diabetes, POTS, arrhythmia or osteoporosis history) are not automatic no's. They are get-the-prep-right-first situations, doable when you build in properly.",
-          "Every cancer history is a conversation with me first, and I publish no tiers by cancer type or years in remission. With any cancer history, no growth-promoting add-on starts before refeed day 14 and the calorie ramp runs a week slower.",
+          "Do not attempt the fasting protocol if you are pregnant or breastfeeding, type 1 diabetic, underweight (BMI under 18.5) or have an eating disorder, have active heart or kidney disease, an active infection, or are under 18. Active cancer rules out any multi-day dry fast.",
+          "Other situations (certain medications, type 2 diabetes, POTS, arrhythmia or osteoporosis history) are not automatic no's. They are plan-it-with-me-first situations, doable when you build in properly. POTS in particular is, in my experience, a reason to fast, not a reason to hold back.",
+          "Every cancer history is a conversation with me first. For fasting I publish no tiers by cancer type or years in remission; hGH is the exception: no hGH within five years of remission, and for breast, prostate and colon cancer that may be lifetime. With any cancer history, no growth-promoting add-on starts before refeed day 14 and the calorie ramp runs a week slower.",
           "A large number of people who came to me were assessed and advised not to attempt this. Careful screening is part of why the reported outcomes look the way they do.",
           "If you are unsure where you fall, do not guess. Run your numbers past me before you start.",
         ]}
@@ -70,9 +70,10 @@ export default function ContraindicationsPage() {
           Compromised kidneys cannot safely handle it.
         </div>
         <div className="question-item">
-          <span className="question-label">Underweight (BMI under 18), or an eating disorder, current or past</span>
+          <span className="question-label">Underweight (BMI under 18.5), or an eating disorder, current or past</span>
           There is no fat reserve to fast on, and the protocol can be a serious
-          trigger for disordered eating. This is not the tool for you.
+          trigger for disordered eating. This is not the tool for you. If you
+          are underweight, come to me, not into a fast.
         </div>
         <div className="question-item">
           <span className="question-label">An active acute infection or illness</span>
@@ -107,7 +108,8 @@ export default function ContraindicationsPage() {
           <span className="question-label">On diuretics, anticoagulants, insulin, or any medication that needs close titration</span>
           Fasting and refeeding shift fluid, electrolytes, and blood sugar fast.
           These drugs will likely need adjusting as you go, so do not touch the
-          doses blind. This is a case to plan out first, not improvise.
+          doses blind. Diuretics are weaned off with your prescriber before any
+          extended fast. This is a case to plan out first, not improvise.
         </div>
         <div className="question-item">
           <span className="question-label">Type 2 diabetes on medication</span>
@@ -117,10 +119,13 @@ export default function ContraindicationsPage() {
         </div>
         <div className="question-item">
           <span className="question-label">POTS or dysautonomia</span>
-          Not a reason to avoid fasting; in my experience it is still very
-          advisable. Fluid shifts and T3 can provoke unpredictable responses. Done
-          carelessly it is genuinely risky. Done with the supportive stack in
-          place and built gradually, it is doable. Get your baseline orthostatic
+          Not a reason to avoid fasting; in my experience it is a reason to
+          fast, because fasting helps rebalance aldosterone and the other
+          hormones that control water. Fluid shifts and T3 can provoke
+          unpredictable responses, so done carelessly it is genuinely risky.
+          Done with electrolytes in your kit (with POTS they belong there,
+          and the sodium is found by trial and error) and the same build-up
+          ladder everyone climbs, it is doable. Get your baseline orthostatic
           vitals before you begin.
         </div>
         <div className="question-item">
@@ -141,11 +146,14 @@ export default function ContraindicationsPage() {
         <div className="question-item">
           <span className="question-label">Any history of cancer</span>
           Every cancer history, whatever the type and however long ago, is a
-          conversation with me before anything is planned. I do not publish
-          tiers by cancer type or by years in remission; your history is read
-          case by case. Two rules hold for everyone with a cancer history: no
-          growth-promoting add-on (BPC-157, CJC-1295 and Ipamorelin,
-          retatrutide or hGH) before refeed day 14, and the calorie ramp runs
+          conversation with me before anything is planned. For fasting I do
+          not publish tiers by cancer type or by years in remission; your
+          history is read case by case. hGH is the exception: no hGH within
+          five years of remission, and for breast, prostate and colon cancer
+          that may be lifetime (see the{" "}
+          <Link href="/hgh-therapy">hGH page</Link>). Two rules hold for everyone with a cancer history: no
+          growth-promoting add-on (BPC-157, retatrutide or hGH) before
+          refeed day 14, and the calorie ramp runs
           a week slower. The reason is the refeed itself: in mice, the first
           day of eating after a fast is a burst of growth signalling, and
           blocking that signal is what took away the extra tumours a mutation

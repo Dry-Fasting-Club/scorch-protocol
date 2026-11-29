@@ -13,21 +13,21 @@ import { medicalWebPageLd } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Phase 1: Preparation",
   description:
-    "Phase 1: Baseline blood tests, supplement stacks, the two preparation paths (plant-based and ketogenic), and readiness checks required before beginning The Scorch Protocol.",
+    "Phase 1: Optional baseline blood tests, the preparation supplements, the two preparation paths (plant-based and ketogenic), and the readiness checks before beginning The Scorch Protocol.",
   alternates: { canonical: "https://scorchprotocol.com/preparation" },
 };
 
 export default function PreparationPage() {
   return (
     <>
-      <JsonLd data={medicalWebPageLd({ name: "Phase 1: Preparation", description: "Phase 1: Baseline blood tests, supplement stacks, the two preparation paths (plant-based and ketogenic), and readiness checks required before beginning The Scorch Protocol.", path: "/preparation", breadcrumbName: "Preparation" })} />
+      <JsonLd data={medicalWebPageLd({ name: "Phase 1: Preparation", description: "Phase 1: Optional baseline blood tests, the preparation supplements, the two preparation paths (plant-based and ketogenic), and the readiness checks before beginning The Scorch Protocol.", path: "/preparation", breadcrumbName: "Preparation" })} />
       <h1>Phase 1: Preparation</h1>
 
       <KeyTakeaways points={[
         "Preparation lowers the danger load before the push. The fewer alarms your body is already answering (a loaded gut, drugs to clear, a known deficiency), the further the fast can carry you. Why the order matters is on the healing cycle page.",
         "Baseline blood tests (thyroid, CBC, metabolic panel, Vitamin D, B12, iron, cortisol) are a good baseline but not required to start; symptoms and temperature are enough. Fix any known critical deficiency before fasting.",
         "The preparation diet is decided person to person: plant-based is the default (gold standard, highest healing ceiling); ketogenic is the exception, for gut cases (SIBO, heavy bloating, carbs not yet tolerated).",
-        "Eat light into the fast: oils, meat and anything hard to digest come out for the last one to two days, and the last day is juice only. Everyone also does a colon cleanse, set with me, from a few days of pulp-free juice at the gentle end to a week of higher-dose magnesium citrate (which also lowers the kidney-stone risk) at the strong end. No enemas, no colonics. A liver flush is case by case: for a long history on liver-intensive, fat-soluble medications, or gut motility that has truly failed; on few or no medications, skip it.",
+        "The preparation that matters starts a week before the fast; two to three weeks is the ideal, not the requirement. Eat light into the fast: oils, meat and anything hard to digest come out for the last one to two days, and the last day is juice only. Everyone also does a colon cleanse: magnesium citrate through the final week (which also lowers the kidney-stone risk), with how strong it runs set with me, and the nattokinase load runs through the same week. No enemas, no colonics. A liver flush is case by case: for a long history on liver-intensive, fat-soluble medications, or gut motility that has truly failed; on few or no medications, skip it.",
         "Fast first, always. T3 before the fast is only for the person who has struggled with fasting, pushed through, kept getting worse with signs of metabolic trouble, and needs a jump start.",
         "Do not change or stop prescription medications on your own; medication tapering is selective and worked out individually, so bring your list to me before you touch anything.",
       ]} />
@@ -57,9 +57,12 @@ export default function PreparationPage() {
           Is your waking body temperature (taken before getting out of bed)
           below 36.5&deg;C (97.7&deg;F)? Log it from now on. It is the dial the
           T3 course is dosed to after the fast, and a low reading is the main
-          sign you will come out of the fast needing that course. If it is very
-          low, bring the numbers to me before you plan the fast. (Please see
-          the body temp section on the T3 therapy page.)
+          sign you will come out of the fast needing that course. If it is
+          below 36.1&deg;C (97.0&deg;F), bring the numbers to me before you
+          plan the fast; below 35.6&deg;C (96.0&deg;F) there is no fast yet.
+          (Please see the body temp section on the T3 therapy page, and the
+          temperature bands on the{" "}
+          <Link href="/decision-tree#baselinetemp">decision tree</Link>.)
         </div>
         <div className="question-item">
           <span className="question-label">Liver Health:</span>
@@ -83,7 +86,8 @@ export default function PreparationPage() {
       <p>
         Labs are not required to start: symptoms and temperature are enough.
         They do make a good baseline, so if you can, get these tests done
-        before starting:
+        before starting. If you only get one, make it the kidney filtration
+        rate (eGFR) on the metabolic panel:
       </p>
       <table>
         <thead>
@@ -144,9 +148,10 @@ export default function PreparationPage() {
             <td>
               Your baseline before the rebuild. Years of low-carb fasting drive
               SHBG up, which can hide a low free testosterone under a
-              normal-looking total. Estradiol goes on the same panel because you
-              protect it, not crush it, when testosterone comes online later.
-              Retest after carbs return.
+              normal-looking total. Estradiol goes on the same panel because,
+              if testosterone is ever used (an experimental late-stage option
+              for men only, and the one place labs are required), you protect
+              estradiol, not crush it. Retest after carbs return.
             </td>
           </tr>
         </tbody>
@@ -177,6 +182,14 @@ export default function PreparationPage() {
           Ensure adequate intake from food (avocado, coconut water, fruit) before
           fasting. Low potassium during a dry fast can affect the heart.
         </div>
+        <div className="question-item">
+          <span className="question-label">Nattokinase (The Final Week):</span>
+          The nattokinase load runs through the final week before the fast:
+          highly recommended, not required. My reasoning: it thins the blood
+          and cleans it up a little, and a dry fast lowers blood volume, so
+          you want the blood as thin and clean as possible going in. Not with
+          blood thinners, a bleeding disorder or surgery ahead.
+        </div>
       </div>
 
       <h2>Step 3: Choose Your Preparation Path</h2>
@@ -188,11 +201,15 @@ export default function PreparationPage() {
         decided person to person, with me.
       </p>
       <p>
-        Both paths begin the same way. Starting at least <strong>3 weeks
-        out</strong>, remove alcohol, caffeine, nicotine, and ultra-processed
-        food completely. This clears the caffeine-withdrawal headache and the
-        dopamine crash out of the way now, so they do not land on top of you
-        during the fast itself. From there the two paths diverge.
+        Both paths begin the same way. The preparation that matters starts{" "}
+        <strong>a week before the fast at the latest</strong>; two to three
+        weeks is the ideal, not the requirement, so start earlier if you can.
+        Remove alcohol, caffeine, nicotine, and ultra-processed food
+        completely, with caffeine tapered down rather than quit cold, and
+        begin any medication taper with me. This clears the
+        caffeine-withdrawal headache and the dopamine crash out of the way
+        now, so they do not land on top of you during the fast itself. From
+        there the two paths diverge.
       </p>
       <div className="core-pillars">
         <div
@@ -215,33 +232,37 @@ export default function PreparationPage() {
           </p>
           <ul>
             <li>
-              <strong>2 weeks to 5 days out:</strong> Strict whole-food
-              plant-based, with no added salt, oil, or sugar. Stripping these out
+              <strong>Ideally from 2 weeks out, and from 5 days out at the
+              latest:</strong> Strict whole-food plant-based, with no added
+              salt, oil, or sugar. Stripping these out
               sheds excess stored sodium so the fluid and blood-pressure swings of
               the first fasting days are gentler. This is about removing the
-              excess, not depleting you. You bring electrolytes back up to a safe
-              baseline on the rehydrate day below. If you have POTS, salt is
-              trial and error, and you will know if you need it.
+              excess, not depleting you. You bring your minerals back to a good
+              balance on the 2 to 1 days out step below, not pounding sodium;
+              electrolyte products belong in the kit only if you have POTS,
+              where salt is trial and error, and you will know if you need it.
             </li>
             <li>
-              <strong>The final week:</strong> Your colon cleanse (see Step 5),
-              set with me: anywhere from a few days of fresh juice with no pulp
-              at the gentle end to magnesium citrate at a higher dose, daily,
-              with plenty of water, at the strong end. The citrate keeps the
-              bowel moving as the food gets lighter and lowers the kidney-stone
-              risk going into a dry fast.
+              <strong>The final week:</strong> Your colon cleanse (see Step 5):
+              magnesium citrate, daily, with plenty of water, at a strength I
+              set with you. The citrate keeps the bowel moving as the food gets
+              lighter and lowers the kidney-stone risk going into a dry fast.
+              The nattokinase load (see Step 2) runs through the same week.
             </li>
             <li>
               <strong>5 to 3 days out:</strong> Raw fruit, raw vegetables, and
-              steamed vegetables only. No grains, beans, nuts, or heavy starches.
+              steamed vegetables only, still with no added salt, oil, or sugar.
+              No grains, beans, nuts, or heavy starches.
               This low-residue step is the real cleanse, clearing fiber out gently
               through food instead of through harsh laxatives.
             </li>
             <li>
               <strong>2 to 1 days out:</strong> No oils, no meat, nothing hard
               to digest. Light plant food only, cooked soft where that helps.
-              This is also where you bring electrolytes back up to a safe
-              baseline before going in: a good balance, not pounding sodium.
+              This is also where you bring your minerals back to a good
+              balance before going in, not pounding sodium; electrolyte
+              products belong in the kit only if you have POTS, where salt is
+              trial and error.
             </li>
             <li>
               <strong>The last day:</strong> Juice only, fresh fruit and
@@ -259,8 +280,11 @@ export default function PreparationPage() {
             generally need to be off before a dry fast, and fat-soluble drugs that
             sit in your fat stores and re-enter the bloodstream as you burn fat,
             which are tapered over the weeks beforehand. This is selective, not a
-            clean sweep. Anything load-bearing that is holding you together, like a
-            Lyme protocol or an antifungal or antiviral you depend on, stays.
+            clean sweep, and nothing is ever stopped alone. Lyme herbals and
+            antifungals are ideally tapered off as well, and valacyclovir comes
+            off before the dry fast (it returns on refeed day 3 at the
+            earliest, never during a fast). Diuretics are weaned off with your
+            prescriber before any extended fast.
             Which specific drugs and what schedule is individual, and this is
             exactly what the membership is for: bring me your list and I work it
             out with you. Do not change prescriptions on your own.
@@ -344,8 +368,8 @@ export default function PreparationPage() {
           Going into the fast with an empty colon means your body is not dealing
           with rotting material in a sealed, waterless environment, which is
           extra toxin load at exactly the time you want nothing pulling your
-          immune system the wrong way. That is why I have everyone do some
-          form of colon cleanse before a dry fast. But more is not better here.
+          immune system the wrong way. That is why I have everyone do a
+          colon cleanse before a dry fast. But more is not better here.
           The Scorch Protocol focuses on eating light, not on overdoing the
           enemas and flushing, because that flushing is itself a big stressor
           on the body. Enemas, colonics, saltwater flushes and herbal colon
@@ -356,11 +380,10 @@ export default function PreparationPage() {
           gently through food. The cleanse finishes the job.
         </p>
         <p>
-          The cleanse runs on a spectrum, and where you sit on it is something
-          I set with you. The gentle end is simply a few days of fresh juice
-          with no pulp. The strong end is magnesium citrate, the tool I keep: I
-          run it at a higher dose than a maintenance supplement, daily through
-          the final week, rather than as one big purge. It keeps the bowel
+          The cleanse is magnesium citrate, the tool I keep, and how strong it
+          runs is something I set with you: I run it at a higher dose than a
+          maintenance supplement, daily through the final week, rather than as
+          one big purge. The juice-only last day finishes the job. It keeps the bowel
           moving as the food gets lighter, and in my experience it minimises
           the chance of a kidney stone forming once you go dry. Once you are in
           the fast, autophagy and fat burning handle the real cellular
@@ -391,8 +414,7 @@ export default function PreparationPage() {
             during the dry days (Khoroshilov 1994). Acosta and Cash looked at
             cleansing for general health, not preparation for a fast, and no
             study tests any pre-fast preparation against a dry-fast outcome, so
-            a cleanse for everyone, juice or citrate, is my practice and my
-            experience. On the liver flush, the &ldquo;stones&rdquo; people
+            a citrate cleanse for everyone is my practice and my experience. On the liver flush, the &ldquo;stones&rdquo; people
             pass after an olive-oil flush were analysed and were soap made from
             the oil (Sies and Brooker 2005), so the stones are no sign that a
             flush cleared anything. It is documented that compounds stored in
@@ -423,7 +445,7 @@ export default function PreparationPage() {
         </div>
 
         <div className="question-item">
-          <span className="question-label">What to Use at the Strong End:</span>
+          <span className="question-label">What to Use:</span>
           Magnesium citrate, liquid or capsules, the standard product sold at
           any pharmacy. The dose is higher than you would take as a daily
           supplement and lower than a colonoscopy purge: enough to keep you
@@ -455,10 +477,11 @@ export default function PreparationPage() {
           vegetable juice with no pulp, nothing else, so that there is as
           little as possible sitting in the colon when you go dry. If you came
           through the plant-based path salt, oil, and sugar free, these two days
-          are also where you bring electrolytes back up to a safe baseline. You
+          are also where you bring your minerals back to a good balance. You
           shed the excess earlier so the fast starts gently; you do not want to
           walk in actually depleted. That means a good balance going in, not
-          pounding sodium.
+          pounding sodium; electrolyte products belong in the kit only if you
+          have POTS, where salt is trial and error.
         </div>
         <div className="question-item">
           <span className="question-label">Best Pre-Fast Hydration: Carb Juicing</span>
@@ -466,7 +489,9 @@ export default function PreparationPage() {
           help your body actually hold onto water and carry minerals and
           vitamins into the cells, so carb juicing (fresh fruit and vegetable
           juice, no pulp) is the ideal way to hydrate going into the fast, and
-          it is why the last day is juice and nothing else. The one exception
+          it is why the last day is juice and nothing else. This is not
+          carb-loading: there is no deliberate carb-loading before the fast,
+          and the juice day is all of it. The one exception
           is the ketogenic path: if you have been specifically cleared for a
           keto prep, stay on water and electrolytes and skip the juice so you
           do not break ketosis before Day 0.
@@ -481,9 +506,12 @@ export default function PreparationPage() {
           accomplish.
         </div>
         <div className="question-item">
-          <span className="question-label">Liver Support: TUDCA as the Base, a Liver Flush Case by Case</span>
-          My standing liver support is several weeks of TUDCA
-          supplementation. TUDCA supports bile flow and liver cell integrity, and the
+          <span className="question-label">Liver Support, Only If Needed: TUDCA as the Base, a Liver Flush Case by Case</span>
+          Liver support is conditional, not for everyone. When your liver
+          enzymes are high or you carry a heavy medication history, my liver
+          support is several weeks of TUDCA supplementation, with NAC if the
+          enzymes are high, and TUDCA runs alongside the taper of the
+          fat-soluble drugs below. TUDCA supports bile flow and liver cell integrity, and the
           extended window allows long-persisting medications and their active
           metabolites to begin clearing before the fast begins. This matters
           because drugs processed via the liver&rsquo;s CYP450 enzyme system
@@ -576,7 +604,7 @@ export default function PreparationPage() {
           {
             citation:
               "Khoroshilov IE. Clinical and hygienic aspects of absolute (dry) fasting. Author's abstract of a Candidate of Medical Sciences thesis, Military Medical Academy, St Petersburg, 1994 (abridged English translation, Siberika Publishing, 2020).",
-            note: "the Russian dry-fasting method used a single siphon enema before the dry days and no enemas, baths or laxatives during them; the tradition empties the bowel first, which this protocol does through food and a juice or citrate cleanse instead",
+            note: "the Russian dry-fasting method used a single siphon enema before the dry days and no enemas, baths or laxatives during them; the tradition empties the bowel first, which this protocol does through food, the juice day and a citrate cleanse instead",
           },
           {
             citation:

@@ -175,10 +175,10 @@ export default function HomePage() {
           <p>
             Once the fasts have cleared the damage and the T3 course, where it
             was needed, has restored the energy, your body rebuilds on its own
-            with food, sleep, sunlight and time. hGH is the last step, not a
-            standard one: I reach for it only when someone is really struggling
-            and the body cannot enter regeneration at all, around the third
-            cycle at the earliest. It is difficult to obtain, so it is not a
+            with food, sleep, sunlight and time: three to six months of steady
+            reverse dieting with no fasts. hGH is the optional accelerator, not
+            a standard step: I reach for it when the body cannot enter
+            regeneration on its own. It is hard to obtain, so it is not a
             required step, but in my experience it almost always improves the
             situation when used correctly.
           </p>
@@ -327,9 +327,11 @@ export default function HomePage() {
         </li>
         <li>
           <strong>Fighting Germs and Viruses:</strong> Using medications like{" "}
-          <strong>Fluconazole</strong> for fungus or{" "}
-          <strong>Ivermectin</strong> to help support the liver and fight
-          parasites.
+          <strong>Valacyclovir</strong> as the main antiviral (never during a
+          fast, refeed day 3 at the earliest),{" "}
+          <strong>Fluconazole</strong> for fungus, or{" "}
+          <strong>Ivermectin</strong>, per case, beside the valacyclovir and
+          against parasites.
         </li>
         <li>
           <strong>Nicotine:</strong> Used in specific ways to help your{" "}
@@ -421,8 +423,9 @@ export default function HomePage() {
         <div className="faq-inline-item">
           <p className="faq-inline-q">Is dry fasting dangerous?</p>
           <p className="faq-inline-a">
-            When done with proper preparation (baseline blood tests, supplement
-            loading, and monitoring), serious complications are rare. The
+            When done with proper preparation (the preparation week, the
+            ladder of practice fasts, and daily readings), serious complications
+            are rare. The
             protocol includes explicit stop signals and daily safety checks.
             Read the <Link href="/preparation">Preparation guide</Link> before
             starting.
@@ -464,10 +467,13 @@ export default function HomePage() {
         level (beginner, intermediate, or advanced) based on your current
         symptoms and history. Then move to{" "}
         <Link href="/preparation">Phase 1: Preparation</Link> and work through
-        each phase in order. Fast first, always; T3 before the fast is only for
-        the person fasting has already failed. A cycle is a fast, the refeed
-        and at least a month to recalibrate, a 30-day T3 course, and two weeks
-        before the next fast. Do not skip the preparation phase: the
+        each phase in order. Fast first; T3 before the fast is only for a few
+        cases set with me: the worn-out faster who gets worse after every fast,
+        a waking temperature below 96.0&deg;F, or a woman whose period has
+        stopped or who reads consistently below 97&deg;F. A cycle is a fast, the
+        refeed and at least a month to recalibrate, a 30-day T3 course with its
+        taper, and two weeks off after the last dose before the next fast. Do
+        not skip the preparation phase: the
         supplement loading it asks for directly affects how safe and
         effective the fasting phases will be. Baseline blood tests are a good
         baseline but not required to start.

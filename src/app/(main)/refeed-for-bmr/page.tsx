@@ -22,7 +22,7 @@ export default function RefeedForBmrPage() {
       <KeyTakeaways points={[
         "Fixing a suppressed metabolism takes 8 to 12 months of deliberate, high-calorie eating. There is no shortcut.",
         "Calories come first. Supplements and protein are largely wasted if your total energy intake is too low.",
-        "The target is 3,500 to 4,000 or more calories per day. Eating 2,000 to 2,500 calories is not enough to shift out of starvation mode.",
+        "The climb is a reverse diet: start about 30 percent below your pre-fast maintenance once normal meals are back, add about 100 calories a week, and aim first for your maintenance, then your healthy maintenance, then as high as you can. As a guide, in my experience about 2,500 calories a day for most people and about 3,000 for larger men; 3,000 is too much for most women.",
         "Expect fat gain before muscle returns. The body rebuilds fat reserves as a safety buffer before it allows muscle growth, and this is a sign the plan is working.",
         "Do not ramp calories too fast in the first week: sudden large increases can cause dangerous insulin and electrolyte shifts (refeeding syndrome).",
       ]} />
@@ -108,10 +108,13 @@ export default function RefeedForBmrPage() {
 
       <h2>The &ldquo;Energy First&rdquo; Rule</h2>
       <p>
-        The Minnesota Experiment showed that you cannot heal your body on 2,000
-        to 2,500 calories. For a starving or sick body, that amount only keeps
-        you where you are. To actually fix your metabolism, you must eat 3,500
-        to 4,000+ calories a day.
+        The Minnesota Experiment showed that a starved body does not recover
+        on too little food: the men fed the least barely recovered. To actually
+        fix your metabolism you have to keep climbing until you eat to your
+        healthy maintenance and beyond. As a guide, in my experience that is
+        about 2,500 calories a day for most people and about 3,000 for larger
+        men (3,000 is too much for most women). Targets above that are set
+        with me, case by case.
       </p>
 
       <div className="guiding-questions box-success">
@@ -123,10 +126,11 @@ export default function RefeedForBmrPage() {
           these expensive nutrients like cheap fuel.
         </div>
         <div className="question-item">
-          <span className="question-label">The 4,000 Calorie Mark:</span>
-          Healing only really starts when you reach{" "}
-          <strong>3,500 to 4,000+ calories</strong>. Eating less than this
-          stalls your recovery.
+          <span className="question-label">The Healthy Maintenance Mark:</span>
+          Healing only really gets going when you reach your{" "}
+          <strong>healthy maintenance</strong>, what you ate when you were
+          well, and then go as high as you can. Stopping short of it stalls
+          your recovery.
         </div>
         <div className="question-item">
           <span className="question-label">Researcher&rsquo;s Note:</span>
@@ -140,16 +144,20 @@ export default function RefeedForBmrPage() {
 
       <h2>How to Start Eating Again (The Safe Start)</h2>
       <p>
-        While 4,000 calories is the goal, you cannot start there on day one.
-        You must slowly introduce your body to all that food to stay safe.
+        While your healthy maintenance is the goal, you cannot start there on
+        day one. You must slowly introduce your body to all that food to stay
+        safe: no calorie counting in the first week of the refeed, then, once
+        normal meals are back, start about 30 percent below your pre-fast
+        maintenance and add about 100 calories each week. Naturally lean,
+        fast-burning people can climb faster, up to about 200 a week.
       </p>
 
       <div className="guiding-questions box-warning">
         <h3>Safety Rules</h3>
         <div className="question-item">
           <span className="question-label">Heart Health:</span>
-          Do <strong>NOT</strong> eat 5,000 calories in the first week. Slowly
-          increase your food intake to avoid &ldquo;Refeeding Syndrome.&rdquo;
+          Do <strong>NOT</strong> jump to a big calorie number in the first
+          week. Slowly increase your food intake to avoid &ldquo;Refeeding Syndrome.&rdquo;
           This is a dangerous condition where sudden spikes in insulin can cause
           your heart to fail.
         </div>
@@ -220,7 +228,7 @@ export default function RefeedForBmrPage() {
           <text x="400" y="88" textAnchor="middle" fill="#fbbf24" fontSize="11" fontWeight="bold" fontFamily="sans-serif">REPAIR PHASE</text>
           <text x="400" y="103" textAnchor="middle" fill="#fbbf24" fontSize="10" fontFamily="sans-serif">Fast and T3 cycles as needed</text>
           <text x="626" y="88" textAnchor="middle" fill="#86efac" fontSize="11" fontWeight="bold" fontFamily="sans-serif">RESTORATION PHASE</text>
-          <text x="626" y="103" textAnchor="middle" fill="#86efac" fontSize="10" fontFamily="sans-serif">Rebuild locks in; hGH add-on from cycle 3 if needed</text>
+          <text x="626" y="103" textAnchor="middle" fill="#86efac" fontSize="10" fontFamily="sans-serif">Rebuild locks in; regeneration, hGH optional</text>
 
           <polyline
             points="60,340 135,330 211,310 286,275 362,225 438,180 513,140 589,108 664,85 740,72"
@@ -242,7 +250,7 @@ export default function RefeedForBmrPage() {
           <text x="740" y="62" textAnchor="end" fill="#86efac" fontSize="11" fontWeight="bold" fontFamily="sans-serif">100% restored</text>
         </svg>
         <p style={{ fontSize: "0.85rem", color: "#888", marginTop: "0.5rem", fontStyle: "italic", maxWidth: "700px", marginLeft: "auto", marginRight: "auto" }}>
-          A typical 9-month BMR reconstruction, drawn from the Minnesota data. The Scorch Protocol can shorten the Survival Phase when applied correctly; the rest of the curve still requires its own biological time. The phase labels are a map, not a timetable for hGH: hGH enters around the third cycle, and only when two cycles of fasting plus T3 were not enough.
+          A typical 9-month BMR reconstruction, drawn from the Minnesota data. The Scorch Protocol can shorten the Survival Phase when applied correctly; the rest of the curve still requires its own biological time. The phase labels are a map, not a timetable for hGH: regeneration (three to six months of steady reverse dieting with no fasts) starts once the urgent problems are fixed or two full cycles were not enough, and hGH is only its optional accelerator. A person can regenerate without hGH or T3.
         </p>
       </div>
 
@@ -257,10 +265,11 @@ export default function RefeedForBmrPage() {
           &ldquo;hungry but exhausted.&rdquo;
         </div>
         <div className="question-item">
-          <span className="question-label">The 3,000 Calorie Rule:</span>
-          You must eat more than <strong>3,000 to 3,500 calories</strong> to
-          tell your brain the famine is over. Anything less just maintains a
-          starvation state.
+          <span className="question-label">The Climb Is the Rule:</span>
+          Your brain only hears that the famine is over when the food keeps
+          coming: <strong>about 100 calories more every week</strong>, back to
+          your maintenance and on to your healthy maintenance. Stopping short
+          just maintains a starvation state.
         </div>
         <div className="question-item">
           <span className="question-label">Feeling Worse First:</span>
@@ -273,9 +282,10 @@ export default function RefeedForBmrPage() {
       <h3>Phase II: The &ldquo;Fat Buffer&rdquo; Phase (Months 3 to 6)</h3>
       <p>
         The Scorch Protocol uses T3 (for the person who needs it after the
-        refeed), specific foods and, for the cases where two
-        cycles of fasting plus T3 were not enough, hGH on top of the T3 cycle
-        to help you move through this phase faster and avoid too much fat gain.
+        refeed), specific foods and, in regeneration, hGH as the optional
+        accelerator (hard to obtain, so not required; in my experience it
+        almost always helps when used correctly) to help you move through
+        this phase faster and avoid too much fat gain.
       </p>
       <div className="guiding-questions box-info">
         <h4>Goal: Build an &ldquo;emergency fund&rdquo; of energy.</h4>
@@ -353,7 +363,9 @@ export default function RefeedForBmrPage() {
           <tr>
             <td><strong>High Daily Calories</strong></td>
             <td>
-              <strong>3,500 to 4,500+ kcal</strong> (You must eat plenty of food)
+              <strong>Your healthy maintenance and beyond</strong>, reached
+              slowly. As a guide, about 2,500 kcal a day for most people and
+              about 3,000 for larger men; above that is set case by case
             </td>
           </tr>
           <tr>

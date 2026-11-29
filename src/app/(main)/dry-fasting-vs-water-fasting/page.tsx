@@ -24,12 +24,12 @@ const faqItems = [
   {
     question: "Is dry fasting more dangerous than water fasting?",
     answer:
-      "Dry fasting carries a higher risk profile than water fasting, particularly for anyone with kidney disease, gout, heart disease, active infection, or low body weight. The absolute contraindications (pregnancy, active cancer, kidney disease, heart disease, BMI under 18, active acute infection, diuretic medications) all apply with greater urgency. For a prepared, healthy adult who builds up gradually starting with 36 hours then 72 hours, the clinical data shows 100% of participants in 3-day supervised dry fasts maintained safe renal function throughout. The key is preparation and the build-up sequence: never jump straight to a 5-day fast.",
+      "Dry fasting carries a higher risk profile than water fasting, particularly for anyone with kidney disease, gout, heart disease, active infection, or low body weight. The absolute contraindications (pregnancy or breastfeeding, under 18, type 1 diabetes, active cancer, kidney disease, heart disease, BMI under 18.5 or an eating disorder, active acute infection, diuretic medications not yet weaned off with your prescriber) all apply with greater urgency. For a prepared, healthy adult who builds up gradually starting with 36 hours then 72 hours, the clinical data shows 100% of participants in 3-day supervised dry fasts maintained safe renal function throughout. The key is preparation and the build-up sequence: never jump straight to a 5-day fast.",
   },
   {
     question: "Can you do both dry and water fasting?",
     answer:
-      "Yes, and that is exactly what the Scorch Protocol does. The sequence is always dry fasting first, water fasting second. After 5 days dry, you transition directly into 5 days of water fasting rather than breaking the fast with food. The dry fast creates the deep cellular repair state; the water fast extends the therapeutic window, rehydrates organs and lets L-lysine return, and allows the immune system to begin redistributing before food returns. Prescription antivirals such as valacyclovir wait for refeed day 3, because water fasting still purges water through the kidneys and the body stays dehydrated. Reversing the order is dangerous and defeats the purpose.",
+      "Yes, and that is exactly what the Scorch Protocol does. The sequence is always dry fasting first, water fasting second. After 5 days dry, you transition directly into 5 days of water fasting rather than breaking the fast with food. The dry fast creates the deep cellular repair state; the water fast extends the therapeutic window, rehydrates organs and lets L-lysine return, and allows the immune system to begin redistributing before food returns. Prescription antivirals such as valacyclovir never run during a fast and wait for refeed day 3 at the earliest, because water fasting still purges water through the kidneys and the body stays dehydrated. Reversing the order is dangerous and defeats the purpose.",
   },
 ];
 
@@ -262,9 +262,11 @@ export default function DryFastingVsWaterFastingPage() {
       <div className="guiding-questions box-warning">
         <h3>Dry Fasting Is Not Safe for Everyone</h3>
         <p>
-          Do not dry fast if you are pregnant, have active cancer, active
-          kidney or heart disease, are underweight (BMI under 18), have a
-          current acute infection, or are on diuretics. These are absolute
+          Do not dry fast if you are pregnant or breastfeeding, under 18,
+          have type 1 diabetes, active cancer, active kidney or heart disease,
+          are underweight (BMI under 18.5) or have an eating disorder, have a
+          current acute infection, or are still on diuretics (they are weaned
+          off with your prescriber first). These are absolute
           contraindications. With active cancer, any multi-day dry fast is
           out; short dry fasts, or water fasts alongside treatment where your
           oncology team allows them, are case by case with me.
@@ -284,16 +286,19 @@ export default function DryFastingVsWaterFastingPage() {
         <li>
           <strong>It is safer for more people.</strong> Because organs remain
           hydrated, the risk of hemoconcentration, electrolyte crisis, and renal
-          strain is much lower. Water fasting is the right entry point for
-          anyone who has not built up gradually through shorter dry fasts first.
+          strain is much lower. Water fasting is the gentler tool for anyone
+          who has not yet built up through shorter dry fasts. Inside the
+          protocol, though, you build up on the dry ladder itself (36 hours,
+          then 72), and a water-first lead-in is a case-by-case call with me.
         </li>
         <li>
           <strong>It can be sustained longer.</strong> Medically supervised
           water fasts of 7 to 21 days have been conducted safely. I cap the dry
-          fast at five days because five days is still safe to do at home. Once
-          it is very comfortable you can extend a little, and some people get
-          their best results from seven to nine days, but the margin narrows
-          with every day past five and the refeed discipline rises with it.
+          fast at five days because five days is still safe to do at home.
+          Anything past five days dry is per case with me, never a home fast;
+          some people get their best results from seven to nine days, but the
+          margin narrows with every day past five and the refeed discipline
+          rises with it.
         </li>
         <li>
           <strong>It lets L-lysine return.</strong> You cannot safely take
@@ -363,13 +368,18 @@ export default function DryFastingVsWaterFastingPage() {
         </li>
         <li>
           <strong>Puts the natural antiviral cover in place</strong> (L-lysine
-          from water day 1, monolaurin and olive leaf with the first meal) so
-          it carries into the refeed, where valacyclovir joins on day 3 at the
-          earliest and T3 begins only at least a month after the fast.
+          from water day 1, for everyone) so it carries into the refeed, where
+          valacyclovir joins on day 3 at the earliest (never during a fast)
+          and T3 begins only at
+          least a month after the fast. For the chronically ill valacyclovir
+          is core; monolaurin and olive leaf are only the much weaker fallback,
+          from the first meal, for someone who cannot get valacyclovir or will
+          not take it.
         </li>
         <li>
           <strong>Does not clear the way for prescription antivirals.</strong>{" "}
-          Valacyclovir waits for refeed day 3 at the earliest, for the kidney
+          Valacyclovir never runs during the fast, dry or water, and waits
+          for refeed day 3 at the earliest, for the kidney
           reason given above under Where Water Fasting Wins.
         </li>
         <li>
@@ -402,8 +412,11 @@ export default function DryFastingVsWaterFastingPage() {
         <p>
           Regardless of which approach you take first, the build-up sequence is
           not optional. Start with a 36-hour dry fast and recover fully. Then,
-          after at least a week, try 72 hours. Only after completing 72 hours
-          successfully should you attempt the 5-day block. The same caution
+          after 5 to 10 days of normal eating, once your waking temperature
+          and pulse are back at your own baseline, try 72 hours. Only after
+          completing 72 hours successfully should you attempt the 5-day block.
+          The two practice rungs go straight to the refeed, with no water days
+          after them. The same caution
           applies to water fasting: build up before committing to a long fast.
         </p>
       </div>
@@ -435,10 +448,10 @@ export default function DryFastingVsWaterFastingPage() {
           <h3>Is dry fasting more dangerous than water fasting?</h3>
           <p>
             Yes, dry fasting carries a higher risk profile. The absolute
-            contraindications (pregnancy, active cancer, kidney disease, heart
-            disease, BMI under 18, active acute infection, diuretics) apply
-            with greater
-            urgency. For a prepared adult who builds up gradually, the clinical
+            contraindications (pregnancy or breastfeeding, under 18, type 1
+            diabetes, active cancer, kidney disease, heart disease, BMI under
+            18.5 or an eating disorder, active acute infection, diuretics not
+            yet weaned off) apply with greater urgency. For a prepared adult who builds up gradually, the clinical
             data shows that 100% of participants in supervised 3-day dry fasts
             maintained safe renal function throughout. The key is the build-up
             sequence: 36 hours first, then 72 hours, then 5 days. Never jump

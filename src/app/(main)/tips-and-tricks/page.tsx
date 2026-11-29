@@ -23,7 +23,7 @@ export default function TipsAndTricksPage() {
       <KeyTakeaways points={[
         "The bookends matter most: preparation and the refeed determine whether the fast's gains stick. The fast itself is the easy part.",
         "During the fast, prioritize rest and a cool environment. Light walking is fine; intense exercise is not.",
-        "Always break the fast with plain water, about a cup an hour for the first four hours, then kompot. Coconut water waits for day 2. Rushing the refeed can cause refeeding syndrome or digestive distress.",
+        "After the full block (five dry days, then five water days), the refeed starts at kompot, because the water days have already rehydrated you. After a practice fast with no water days, break it with plain water, about a cup an hour for the first four hours, then kompot; coconut water waits for day 2. Rushing the refeed can cause refeeding syndrome or digestive distress.",
         "Start small: build tolerance with 36-hour, then 72-hour fasts before attempting a full 5-day dry fast.",
       ]} />
 
@@ -77,9 +77,9 @@ export default function TipsAndTricksPage() {
           <li>
             <strong>Eat Light Into It:</strong> For the last one to two days,
             no oils, no meat, nothing hard to digest. Everyone does a colon
-            cleanse, set with me: a few days of pulp-free juice at the gentle
-            end, a week of higher-dose magnesium citrate at the strong end (it
-            keeps the bowel moving and lowers the kidney-stone risk). No
+            cleanse: magnesium citrate through the final week, with how strong
+            it runs set with me (it keeps the bowel moving and lowers the
+            kidney-stone risk), and the juice-only last day finishes it. No
             enemas, no colonics: flushing the bowel is a stressor of its own,
             and the protocol does not need it. A liver flush is case by case,
             my call with no trial behind it: worth it after a long history on
@@ -143,17 +143,18 @@ export default function TipsAndTricksPage() {
             overstimulated.
           </li>
           <li>
-            <strong>Monitor Your Body:</strong> Track heart rate, weight, and
-            urine color/frequency. These are key indicators of how your body is
-            responding.
+            <strong>Monitor Your Body:</strong> Track heart rate, blood
+            pressure, temperature, weight, and urine color/frequency every day.
+            These are key indicators of how your body is responding. Weight and
+            temperature are tracked, not stop rules.
           </li>
           <li>
             <strong>Trust the Process, Within Limits:</strong> Discomfort is
             normal, especially during the acidosis crisis (24-72h). This is when
             the deepest healing occurs. When you feel worse, walk, massage, move
             the whole system (see the next item). As long as heart rate,
-            temperature, blood pressure and urination look fine, you can
-            continue. If it starts to feel really bad, or the pain is
+            blood pressure and urination look fine, you can continue. If it
+            starts to feel really bad, or the pain is
             excruciating, break the fast. That is the rule, not a failure.
             <br />
             <em>
@@ -205,7 +206,11 @@ export default function TipsAndTricksPage() {
             itself. Rushing can cause digestive distress or refeeding syndrome.
           </li>
           <li>
-            <strong>Water First, Then Kompot:</strong> Start with plain water,
+            <strong>Kompot After the Water Days; Water First After a Practice Fast:</strong> After the full block,
+            with its five water days, refeed day 1 starts at kompot, since the
+            water days have already rehydrated you, and the plant-first pace
+            is the default for the chronically ill. After a practice fast with
+            no water days, start with plain water,
             room temperature, small sips, about a cup an hour for the first
             four hours and 1 litre at most. Once you are urinating normally,
             kompot (a weak unsweetened fruit infusion) joins at the same pace.
@@ -251,9 +256,10 @@ export default function TipsAndTricksPage() {
             <strong>How Deep:</strong> Deeper fasts go deeper and may bring
             results faster, but they demand a stricter refeed and more care;
             how far is set with me; five days dry is the cap at home, because
-            five days is still safe there. Once it is very comfortable you can
-            extend a little; some people get their best results from seven to
-            nine days. An extension you earn, not a target you set.
+            five days is still safe there. Anything past five days is per case
+            with me, never a home fast; some people get their best results
+            from seven to nine days. An extension you earn, not a target you
+            set.
           </li>
           <li>
             <strong>Timing Matters:</strong> Many people find it easier to start
@@ -278,9 +284,12 @@ export default function TipsAndTricksPage() {
             <strong>Frequency:</strong> My cycle is a fast, the refeed and at
             least a month to recalibrate, and, when the refeed shows a
             metabolic slowdown, a 30-day T3 course. The next fast opens two
-            weeks after the T3 course ends. Without T3, the fastest pace is two
-            refeed days for every fasted day, and between fasts of five days or
-            more I usually recommend a month. Full recovery
+            weeks after the last T3 dose. Without T3, the fastest pace is two
+            refeed days for every fasted day, and that floor is for the
+            healthy; between fasts of five days or more I usually recommend a
+            month, and after a seven to nine day fast one month at least, three
+            recommended. Either way, your waking temperature is back at your
+            pre-fast baseline first. Full recovery
             between fasts is not optional, and the rare fast is the powerful
             fast.
           </li>

@@ -21,7 +21,7 @@ export default function GeneticPolymorphismsPage() {
       <KeyTakeaways points={[
         "Certain gene variants, especially DIO2 Thr92Ala, reduce your ability to make active thyroid hormone (T3) by 20 to 40%, making the metabolic drop from fasting much more severe.",
         "Up to 45 to 60% of people with European ancestry carry the DIO2 variant. Testing your DNA for it is an optional curiosity if you have the time and money, not a requirement: temperature and symptom tracking, not a lab result, are what actually guide the protocol.",
-        "DIO2 carriers should start with shorter wet fasts, monitor FT3 and TSH closely, add 200mcg selenium daily, and consider T3 therapy if hypothyroid symptoms persist.",
+        "The gentler start (shorter water fasts first) is set by a low waking temperature, not by the gene; how low is read with me against the temperature bands on the decision tree. DIO2 carriers can check FT3 and TSH if they have lab access, add 200mcg selenium daily, and consider T3 therapy if the temperature stays low and hypothyroid symptoms persist.",
         "Other variants (DIO1, MCT10, TSHR, FTO) can stack with DIO2 to make fasting 2 to 3 times harder, amplifying energy crashes, fat storage, and recovery time.",
       ]} />
       <p>
@@ -43,8 +43,9 @@ export default function GeneticPolymorphismsPage() {
         <div className="question-item">
           <span className="question-label">The Opportunity</span>
           These genes explain <strong>5-15%</strong> of how your thyroid works.
-          Changing your fast based on your DNA can cut your risks by{" "}
-          <strong>50%</strong> while helping your body repair itself more deeply.
+          Adjusting your fast to what your waking temperature shows (the gene
+          only helps explain why) lowers those risks while helping your body
+          repair itself more deeply.
         </div>
       </div>
 
@@ -84,12 +85,17 @@ export default function GeneticPolymorphismsPage() {
           you the same thing a lab result would.
         </li>
         <li>
-          <strong>Modify Fasting:</strong> Start with wet fasts (12-16h); limit
-          dry fasts to &lt;24h initially.
+          <strong>Modify Fasting:</strong> The gentler start is triggered by a
+          low waking temperature, not by the gene test; how low is read with
+          me against the temperature bands on the{" "}
+          <a href="/decision-tree">decision tree</a>. When it applies, water
+          fasts of 12 to 16 hours come first, and dry fasts stay under 24
+          hours to begin with.
         </li>
         <li>
-          <strong>Track Biomarkers:</strong> Monitor FT3/TSH pre/post-fast to
-          catch crashes early.
+          <strong>Track Biomarkers:</strong> If you have lab access, check
+          FT3/TSH pre/post-fast to catch crashes early. Labs are optional;
+          the waking temperature is the reading that matters.
         </li>
         <li>
           <strong>Selenium Support:</strong> Add 200mcg/day to boost deiodinase

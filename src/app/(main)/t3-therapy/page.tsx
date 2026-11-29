@@ -54,22 +54,22 @@ export default function T3TherapyPage() {
 
       <KeyTakeaways points={[
         "T3 is for the post-fast metabolic slowdown, not for everyone. If you come out of the fast cold, with weight that will not move and the old symptoms still there, you run the course. If you run hot, hold your weight and feel great after the fast, you skip it. The long-term sufferer who has done many fasts and seen many doctors runs fast then T3 at least once to test the water, and weans off if it does little.",
-        "The signs I look for: a low waking temperature (below 36.5C / 97.7F) and a low resting heart rate (below 72 bpm). Normal blood tests do not rule it out, because the problem is cells not responding to T3, not T3 being absent.",
-        "The 30-day course follows Wilson's Temperature Syndrome cycling: ramp to your temperature target, hold, taper off, and let your own thyroid come back. The steps and the amounts are set case by case. Use slow-release T3, not instant-release.",
+        "How you come out of the fast is the deciding sign, not a checklist. A low waking temperature (below 36.5C / 97.7F) and a slow resting pulse often go with the slowdown. Normal blood tests do not rule it out, because the problem is cells not responding to T3, not T3 being absent.",
+        "The 30-day course follows Wilson's Temperature Syndrome cycling: ramp to your temperature target, hold, taper off, and let your own thyroid come back. The 30 days run end to end with the taper included. The steps and the amounts are set case by case. Slow-release T3 is preferred over instant-release.",
         "If you are already on thyroid medication, the taper is much harder: your own thyroid has been asleep, and asking it to reboot as the T3 comes off puts you in a trough that is really rough. Plan that stretch with me.",
-        "From the first taper step to a week after the last dose, everyone runs the full antiviral stack: L-lysine, monolaurin and valacyclovir (never during a fast). The taper and the trough are where the published cell work points; the ramp is watched too, because I have seen it trigger HSV in many cases.",
+        "The antiviral stack runs through the taper. If you are chronically ill, valacyclovir (never during a fast, refeed day 3 at the earliest) is already running between fasts with L-lysine and simply continues. If you stopped it after the refeed, it restarts at the first taper step and runs to a week after the last dose, longer if your waking temperature has not settled. The taper and the trough are where the published cell work points; the ramp is watched too, because I have seen it trigger HSV in many cases.",
         "Stop increasing your dose if your resting heart rate goes above 100 bpm. If it goes above 90 bpm before you even start, resolve that first.",
         "T3 must be paired with enough calories and some physical movement. Without sufficient fuel, T3 burns muscle instead of fat.",
-        "In the Scorch Protocol, T3 does not run during the fast. You finish the entire fast (dry fast then water fast) with no T3, continue your antiviral coverage through the refeed, and start T3 only at least a month after the fast ends. A cycle is a fast, the refeed and at least a month to recalibrate, this 30-day course, and two weeks before the next fast.",
+        "In the Scorch Protocol, T3 does not run during the fast. You finish the entire fast (dry fast then water fast) with no T3, continue your antiviral coverage through the refeed, and start T3 only at least a month after the fast ends. A cycle is a fast, the refeed and at least a month to recalibrate, this 30-day course with its taper, and two weeks off after the last dose before the next fast.",
       ]} />
 
       <div className="guiding-questions box-danger">
         <h3>Where T3 can actually hurt you</h3>
         <p>
           T3 raises your heart rate and metabolic demand. On the course described
-          here it is real medicine with real force behind it. These are the cases
-          where you slow down and build the prep first, and a couple where you get
-          my eyes on your numbers before you touch it.
+          here it is real medicine with real force behind it. In every case
+          below there is no T3 without me: I want my eyes on your numbers before
+          you touch it.
         </p>
         <div className="question-item">
           <span className="question-label">A heart rhythm problem or heart disease</span>
@@ -79,14 +79,14 @@ export default function T3TherapyPage() {
         </div>
         <div className="question-item">
           <span className="question-label">Known osteoporosis or low bone density</span>
-          Long-term, high-dose T3 can accelerate bone loss. Load the K2 and
-          bone-support stack (below) before you climb.
+          Long-term, high-dose T3 can accelerate bone loss. Run it past me
+          first, and load the K2 and bone-support stack (below) before you climb.
         </div>
         <div className="question-item">
           <span className="question-label">On anticoagulants such as warfarin</span>
           T3 changes how these drugs behave, so the anticoagulant dose usually
-          needs to come down as thyroid comes up. Get this dialed in before you
-          start, not mid-climb.
+          needs to come down as thyroid comes up. Get this dialed in with me and
+          your prescriber before you start, not mid-climb.
         </div>
         <div className="question-item">
           <span className="question-label">Pregnant, or a history of thyrotoxicosis</span>
@@ -95,7 +95,7 @@ export default function T3TherapyPage() {
         </div>
         <div className="question-item">
           <span className="question-label">Resting heart rate already above 90 bpm</span>
-          Resolve that first. An elevated resting heart rate is a
+          Resolve that first, with me. An elevated resting heart rate is a
           contraindication to starting T3.
         </div>
       </div>
@@ -126,7 +126,13 @@ export default function T3TherapyPage() {
           it and bounce back, and that result is itself an answer.
         </div>
 
-        <h4>The Signs I Look For</h4>
+        <h4>Signs That Often Go With the Slowdown</h4>
+        <p>
+          <em>
+            These describe the slowdown; they are not a gate. The gate is how
+            the fast left you, above.
+          </em>
+        </p>
         <div className="question-item">
           <span className="question-label">1. Low Waking Temperature:</span>
           Is your temperature consistently{" "}
@@ -135,9 +141,8 @@ export default function T3TherapyPage() {
         </div>
         <div className="question-item">
           <span className="question-label">2. Low Heart Rate:</span>
-          Is your resting heart rate{" "}
-          <strong>below 72 beats per minute</strong>? This also suggests a slow
-          metabolism.
+          A slow resting heart rate (below about 72 beats per minute) often
+          goes with it and also suggests a slow metabolism.
           <br />
           <strong>Note:</strong> If your resting heart rate is{" "}
           <strong>above 90 bpm</strong>, resolve that first. An elevated resting
@@ -147,8 +152,8 @@ export default function T3TherapyPage() {
         <h4>Other Common Symptoms</h4>
         <p>
           <em>
-            (Check how many you have: the more you have, the more likely
-            you need this)
+            (These are what the slowdown often feels like; they describe it,
+            they do not score it)
           </em>
         </p>
         <ul>
@@ -165,20 +170,26 @@ export default function T3TherapyPage() {
         <h4>Quick Check:</h4>
         <p>
           <strong>
-            Metabolic slowdown after the fast + Low Morning Temp + Low Pulse + 3 or more symptoms
+            Still cold, exhausted, weight will not move after the fast
           </strong>{" "}
-          <span className="action-arrow">&rarr;</span> You may be a good
-          candidate for T3 therapy.
+          <span className="action-arrow">&rarr;</span> run the course.{" "}
+          <strong>Running warm and feeling great</strong>{" "}
+          <span className="action-arrow">&rarr;</span> skip it.{" "}
+          <strong>Ill for years with nothing working</strong>{" "}
+          <span className="action-arrow">&rarr;</span> run it once as a test.
         </p>
         <p>
           <em>Track your temp and pulse for one week to be sure.</em>
         </p>
         <p>
           <em>
-            Order note: fast first, always. T3 before the fast is only for the
-            person who has struggled with fasting, pushed through it,
-            kept getting worse with signs of metabolic trouble, and needs a jump
-            start. That is a decision to make with me, not from a chart.
+            Order note: fast first. T3 before the fast is only for a few cases,
+            each set with me: the worn-out faster who gets worse after every
+            fast (T3 first as a test, and if you feel worse on the way up you
+            taper off and go to regeneration first), a waking temperature below
+            96.0&deg;F (35.6&deg;C), and a woman whose period has stopped or who
+            reads consistently below 97&deg;F. That is a decision to make with
+            me, not from a chart.
           </em>
         </p>
 
@@ -439,7 +450,9 @@ export default function T3TherapyPage() {
           climb. In my experience feeling nothing on T3 has two causes: the
           medication was not potent enough (expired, for example) or was the
           wrong product, or your body was deactivating it, which sometimes
-          happens after several cycles or once you have recovered further.
+          happens after several cycles or once you have recovered further. A
+          good product that does nothing after several cycles is a sign to stop
+          the courses and move to regeneration.
           And one exception runs the other way: if you have lived for
           years on very low carbohydrate with a low waking temperature, fasting
           can push you deeper into{" "}
@@ -470,15 +483,18 @@ export default function T3TherapyPage() {
         <p>
           What you do carry straight through the fast-to-refeed transition is
           your viral reactivation protocol. L-lysine comes back on water day
-          1 and monolaurin and olive leaf come in with the first meal, holding
-          the natural line. Valacyclovir joins as the standing antiviral
-          backbone on refeed day 3 at the earliest (never during the fast,
-          dry or water, since a water fast still leaves the body dehydrated
-          and the drug is renally cleared), with ivermectin alongside it as
-          supportive coverage plus the primary antiparasitic, and a
-          valacyclovir loading dose layered on top if you feel a prodrome
-          coming on once the course is running. None of it pauses once the
-          standing course is running. That handoff from fasting to eating is the
+          1 and carries refeed days 1 and 2, for everyone.
+          Valacyclovir joins as the core antiviral for the chronically ill on
+          refeed day 3 at the earliest (never during the fast, dry or water,
+          since a water fast still leaves the body dehydrated and the drug is
+          renally cleared), running to refeed day 10 at the least. Monolaurin
+          and olive leaf are only the much weaker fallback, from the first
+          meal, for anyone who cannot get valacyclovir or will not take it.
+          Where your picture calls for it, ivermectin runs
+          beside the valacyclovir as a per-case add-on and the antiparasitic
+          (refeed day 2 to about day 16), and if you feel a prodrome coming on
+          the valacyclovir amount goes up, set per case. None of it pauses
+          once the standing course is running. That handoff from fasting to eating is the
           exact energetic trough where dormant herpesviruses wake up, so the
           antivirals stay on through the transition and across the entire
           refeed. Do not drop them the moment you start eating.
@@ -517,13 +533,14 @@ export default function T3TherapyPage() {
           minimum buffer. In my experience starting T3 early looked worse than
           waiting: the body needs that time to recalibrate, and the thyroid
           system alone can take one to four months. From there the 30-day course
-          below runs on the Wilson&rsquo;s pattern: ramp to your temperature
-          target, hold, taper off, and let your own thyroid come back. Starting
+          below, taper included, runs on the Wilson&rsquo;s pattern: ramp to
+          your temperature target, hold, taper off, and let your own thyroid
+          come back. Starting
           T3 after the refeed is established, instead of mid-fast, means you
           never ask a metabolic accelerant to run on an empty tank. The calories
           are already there, the antivirals have held the line, and the
           mitochondrial support has done its prep work. Two weeks after the
-          course ends, the next fast opens: that is one full cycle.
+          last dose, the next fast opens: that is one full cycle.
         </div>
         <div className="question-item">
           <span className="question-label">Adjust for Body Composition:</span>
@@ -536,13 +553,17 @@ export default function T3TherapyPage() {
         </div>
         <div className="question-item">
           <span className="question-label">Both Ends of the Course Are Reactivation Windows:</span>
-          The coverage rule, for everyone, whatever your viral history: the
-          full antiviral stack, L-lysine, monolaurin and valacyclovir (never
-          during a fast), runs from the first taper step to a week after the
-          last T3 dose. If you
-          keep the standing stack going between fasts it is already on; this
-          is the stretch where it must not lapse, with a valacyclovir loading
-          dose on top at the first prodrome. Two windows sit inside the course,
+          The coverage rule: the antiviral stack runs through the taper. If
+          you are chronically ill, valacyclovir (never during a fast, refeed
+          day 3 at the earliest) is already running between fasts with
+          L-lysine, and it simply continues. If you stopped it after the
+          refeed, it restarts at the first taper step and runs until a week
+          after the last T3 dose, and longer if your waking temperature has
+          not settled back to baseline. Monolaurin and olive leaf are the much
+          weaker fallback if you cannot get valacyclovir. This is the stretch
+          where coverage must not lapse, and at the first prodrome the
+          valacyclovir amount goes up, set per case. Flare signs on the ramp
+          mean the full antiviral stack goes back on. Two windows sit inside the course,
           and they stand on different ground. The ramp is on the list from my
           experience: I have seen it trigger HSV in many cases. The taper and
           the trough after it are on the list from the literature: in
@@ -570,7 +591,9 @@ export default function T3TherapyPage() {
         its shape is not mine. The pattern comes from Wilson&rsquo;s
         Temperature Syndrome protocol: you ramp the dose until your waking
         temperature reaches the target, you hold it there, you taper off, and
-        you allow your own system to come back. I will be straight about what
+        you allow your own system to come back. The 30 days run end to end,
+        with the taper inside them, and the two weeks off before the next fast
+        start after the last dose. I will be straight about what
         stands behind it. The published evidence for Wilson&rsquo;s protocol
         itself is a single uncontrolled series of eleven patients (Friedman
         2006), and mainstream endocrinology does not recognise the syndrome
@@ -660,9 +683,9 @@ export default function T3TherapyPage() {
               were already on thyroid medication struggle most (see Safety
               First below).
               <br />
-              The full antiviral stack (L-lysine, monolaurin, and
-              valacyclovir, which never runs during a fast) runs from the
-              first step down to a week after the last dose.
+              The antiviral stack (L-lysine and valacyclovir, which never
+              runs during a fast and starts no earlier than refeed day 3) runs
+              through the taper and to a week after the last dose.
             </td>
           </tr>
         </tbody>
@@ -692,8 +715,8 @@ export default function T3TherapyPage() {
           for you. Your own thyroid has been asleep under replacement, so
           coming off the T3 and asking it to reboot puts you in a trough that
           is really rough; that is my experience with every case like this.
-          The T4 bridge below is where it matters most, and this is a stretch I
-          want to be in the loop for before you start the descent.
+          The T4 bridge below is where it matters most, and the exit is one I
+          want planned with you before the course starts.
           <br />
           <em>
             What the evidence says: the axis-recovery studies ran longest in
@@ -711,16 +734,20 @@ export default function T3TherapyPage() {
         <div className="question-item">
           <span className="question-label">Having trouble stopping?</span>
           <span className="action-arrow">&rarr;</span> If you feel shaky while
-          lowering your dose, that is usually your T4 running out. Near-zero TSH
+          lowering your dose, slow down and bridge; do not push through it.
+          That shakiness is usually your T4 running out. Near-zero TSH
           means your own T4 is gone, so nothing is buffering the dropping T3.
           The fix is to add a little T4 back on top of the T3 you are still
-          lowering:{" "}
-          <strong>T4 every other day, the amount set case by case</strong>. T4
-          has a long half-life, so every-other-day dosing holds a steady floor
+          lowering, for a short time:{" "}
+          <strong>the amount and the timing set case by case</strong>. T4
+          has a long half-life, so it holds a steady floor
           (slow-release T4 is available from chronic-illness.st or other
           sources). Desiccated thyroid, its amount also set case by case, is
-          the accessible fallback if you cannot get a formulation. This is the
-          kind of adjustment worth running past me.
+          the accessible fallback if you cannot get a formulation. The bridge
+          is for people who get shaky on the way down or use immediate-release
+          T3; slow-release users often need no bridge. A crash after the last
+          dose is real too: go back on the bridge rather than wait it out. This
+          is the kind of adjustment worth running past me.
         </div>
         <div className="question-item">
           <span className="question-label">
@@ -761,12 +788,16 @@ export default function T3TherapyPage() {
       <h2>Keeping Your Progress</h2>
       <ul>
         <li>
-          <strong>Supplements:</strong> Take B-Complex vitamins, Vitamin C, and
-          electrolytes to help your body.
+          <strong>Supplements:</strong> Take vitamin K2, selenium, and
+          low-dose aspirin (only ever with a large meal, never on an empty
+          stomach) with the course; add vitamin D3 only if a lab shows it low.
+          B-complex, vitamin C and electrolytes are no longer part of the T3
+          stack: they are optional, your own call.
         </li>
         <li>
-          <strong>Diet:</strong> Eat plenty of protein to keep your metabolism
-          strong.
+          <strong>Diet:</strong> Eat dense and carbohydrate led to keep your
+          metabolism strong, with meat in small portions (see Fueling T3
+          Therapy below).
         </li>
         <li>
           <strong>Bone Health:</strong> Take Vitamin K2 to keep your bones
@@ -780,11 +811,15 @@ export default function T3TherapyPage() {
         </li>
         <li>
           <strong>What comes next:</strong> A cycle is a fast, the refeed and
-          at least a month to recalibrate, then this 30-day course. Two weeks
-          after the course ends, the next fast opens. If the course did little for you, wean off and you bounce
-          back; that result tells me something too. hGH is not the next step
-          by default: it enters around the third cycle, on top of T3, only when
-          two cycles of fasting plus T3 have not done enough. See the{" "}
+          at least a month to recalibrate, then this 30-day course with its
+          taper. Two weeks after the last dose, the next fast opens. If the
+          course did little for you, wean off and you bounce back; that result
+          tells me something too. Keep cycling while the urgent problems remain
+          and each cycle helps even slightly. When the urgent problems are
+          fixed, or two full cycles were not enough, the next stage is
+          regeneration: three to six months of steady reverse dieting with no
+          fasts. hGH is the optional accelerator there, not the next step by
+          default, and hGH beside a T3 course is per case with me. See the{" "}
           <a href="/hgh-therapy">hGH Therapy</a> page.
         </li>
       </ul>
@@ -795,10 +830,13 @@ export default function T3TherapyPage() {
           T3 reboots metabolism, but whether it holds depends on three things
           going right at the same time: you have to eat enough, you have to
           sleep, and your stress hormones have to come down instead of spiking.
-          The protocol uses a small co-factor stack to protect all three.
+          The protocol uses a small co-factor stack to protect all three. The
+          core is three items: vitamin K2, selenium, and low-dose aspirin (only
+          ever with a large meal). Vitamin D3 joins only if a lab shows it low,
+          and cyproheptadine only if your appetite or gut cannot keep up.
         </p>
         <div className="question-item">
-          <span className="question-label">Cyproheptadine (appetite, sleep, stress, mitochondria):</span>
+          <span className="question-label">Cyproheptadine, only if appetite or gut cannot keep up (appetite, sleep, stress, mitochondria):</span>
           Its main job in the first T3 cycle is to drive you to eat
           dramatically more food so you fill the wider metabolic eating window
           T3 opens. Without sufficient calories T3 burns muscle, not fat.
@@ -864,8 +902,9 @@ export default function T3TherapyPage() {
           and that local stress blocks the conversion of T4 into active T3.
           Turning it down is the most effective over-the-counter way I know to
           break that loop. It works best on a steady supply of carbohydrate,
-          not in deep ketosis. Take it with a substantial meal, never on an
-          empty stomach, add DGL (deglycyrrhizinated licorice) if your stomach
+          not in deep ketosis. Take it only ever with a large meal, never on an
+          empty stomach, so it starts once full meals are back and pauses for
+          every fast; add DGL (deglycyrrhizinated licorice) if your stomach
           complains, take the K2 below alongside it, and check your ferritin
           now and then so a slow iron drift is caught early.
           <br />
@@ -883,8 +922,15 @@ export default function T3TherapyPage() {
           or MK-7.
         </div>
         <div className="question-item">
-          <span className="question-label">Vitamin D3 + K2 (immune, bone, mood):</span>
-          The co-factor that pairs best with T3. In my experience
+          <span className="question-label">Selenium (thyroid conversion):</span>
+          The third core co-factor. In my practice it supports the deiodinase
+          step, the enzyme work that turns T4 into active T3. The amount is set
+          per case.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Vitamin D3 + K2, only if your vitamin D is low on a lab (immune, bone, mood):</span>
+          Not a core T3 co-factor; it joins the course when a lab shows you
+          low. In my experience
           chronically ill people often run deficient, and correcting it steadies
           immune function, protects bone while T3 is driving hard, and lifts mood.
           Run D3 together with K2 (the same K2 that partners your aspirin above).
@@ -957,9 +1003,10 @@ export default function T3TherapyPage() {
           eating enough to cover that demand, the body will turn to muscle
           tissue for fuel, the opposite of what you are trying to achieve.
           Keep calories at or above your target (see the{" "}
-          <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page)
-          and prioritize protein to give your body something to build with,
-          not just burn.
+          <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page),
+          eat to the wider appetite, and let carbohydrates lead, with enough
+          protein to give your body something to build with, not just burn.
+          After the course, hold what you reached and do not drop back.
         </div>
         <div className="question-item">
           <span className="question-label">Make the Calories Dense: This Is a Must-Do, Not a Preference</span>
@@ -968,9 +1015,11 @@ export default function T3TherapyPage() {
           appetite cannot hit the calorie target on the{" "}
           <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page with bulky,
           watery, low-calorie food: you get full long before you get enough. So make
-          every bite count and go calorie-dense: olive oil and butter on
-          everything, full-fat dairy, eggs, fatty fish and meat, nut butters,
-          honey, white rice, ripe fruit. When high T3 opens the window and you
+          every bite count and go calorie-dense, carbohydrate led: white rice,
+          ripe fruit, honey, eggs, full-fat dairy, fatty fish, nut butters.
+          Olive oil and butter are welcome once they are back in the refeed,
+          without overdoing them, and meat comes back too, in small portions.
+          When high T3 opens the window and you
           leave it half-filled, the body does not coast, it strips muscle and
           lean tissue to cover the demand you just created. Covering that window
           with dense, high-calorie food is the line between rebuilding and
@@ -996,15 +1045,16 @@ export default function T3TherapyPage() {
               <strong>hGH:</strong> directly shifts the body toward
               anabolism and preferential fat use, reducing the rate at which
               muscle is burned for fuel even when calories are temporarily low.
-              It is an add-on to the T3 cycle, normally from around the third
-              cycle, once two cycles of fasting plus T3 have shown they are not
-              enough on their own.
+              It belongs to regeneration, as the optional accelerator for the
+              body that cannot rebuild on its own; hGH beside a T3 course is a
+              per-case call with me, not a rule.
             </li>
             <li>
               <strong>Retatrutide:</strong> a GLP-1/GIP/glucagon triple
               agonist that improves glucose utilization and raises baseline
-              energy availability (a per-case add-on, set with me, never before
-              refeed day 8). The glucagon component is particularly
+              energy availability (a per-case add-on when the calories cannot
+              be eaten, set with me, never before refeed day 8). The glucagon
+              component is particularly
               useful for people stuck in low-energy states.
             </li>
             <li>

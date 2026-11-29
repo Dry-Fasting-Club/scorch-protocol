@@ -26,7 +26,7 @@ export default function RefeedingPage() {
       <JsonLd data={faqPageLd([
         {
           question: "Why plain water first, and when does coconut water come in?",
-          answer: "After days without water the kidneys are in full water-retention mode and the blood is thicker than normal. Coconut water carries about 600 mg of potassium per cup and acts as a diuretic by suppressing the very hormones that are holding water in, so taking it as the first drink, into concentrated blood and lagging kidneys, is the recipe for a potassium spike. The refeed after a dry fast of 5 days or more therefore starts on plain water: room temperature, small sips, about a cup an hour for the first four hours, 1 litre at most, so the kidneys can wake up. After hour four, once urination is normal, kompot (a weak unsweetened fruit infusion) joins at the same pace, adding gentle minerals and a little sugar without the load. Coconut water comes in on day 2, unsweetened and in small amounts, alongside unsalted broth. The only day-1 exception is a small unsweetened coconut water if a diuretic kick-start is clearly needed, not before about 12 hours after the first water, at most 250 ml in an hour and 500 ml for the day."
+          answer: "After the main fast, the five water days have already rehydrated you, so refeed day 1 starts at kompot. Plain water first is for a dry fast that goes straight to the refeed with no water days (a practice fast of 36 or 72 hours, or a shorter fast). After days without water the kidneys are in full water-retention mode and the blood is thicker than normal. Coconut water carries about 600 mg of potassium per cup and acts as a diuretic by suppressing the very hormones that are holding water in, so taking it as the first drink, into concentrated blood and lagging kidneys, is the recipe for a potassium spike. A refeed straight off a dry fast therefore starts on plain water: room temperature, small sips, about a cup an hour for the first four hours, 1 litre at most, so the kidneys can wake up. After hour four, once urination is normal, kompot (a weak unsweetened fruit infusion) joins at the same pace, adding gentle minerals and a little sugar without the load. Coconut water comes in on day 2, unsweetened and in small amounts, alongside unsalted broth. The only day-1 exception is a small unsweetened coconut water if a diuretic kick-start is clearly needed, not before about 12 hours after the first water, at most 250 ml in an hour and 500 ml for the day."
         },
         {
           question: "Why white rice?",
@@ -34,18 +34,19 @@ export default function RefeedingPage() {
         },
         {
           question: "Who actually needs deliberate biome rebuild?",
-          answer: "The standing valacyclovir course, never run during a fast, starts on refeed day 3 at the earliest and runs through the months between fasts, so it carries a mandatory gut-rebuild rider: kefir first, from about refeed day 4, then kombucha, for as long as the course runs, paying down the biome cost on purpose. If you have any trouble with dairy, skip dairy kefir and use water kefir or a different probiotic. Patients who complete long dry fasts of 7 or more days, especially 9 or more days, need rebuild work for a second, independent reason: at those durations the biome itself starts eating the gut lining and mucosal lining."
+          answer: "The valacyclovir course, core for the chronically ill and never run during a fast, starts on refeed day 3 at the earliest and for most people with chronic illness keeps running through the months between fasts, so it carries a mandatory gut-rebuild rider: raw kefir first, once cooked food is in, from about refeed day 3 or 4 on the ladder (later on the plant-first pace), then kombucha, for as long as the course runs, paying down the biome cost on purpose. If dairy is a problem, kefir comes out and water kefir, kombucha or kimchi take its place. All of them raw, never pasteurized. Patients who complete long dry fasts of 7 or more days, especially 9 or more days, need rebuild work for a second, independent reason: at those durations the biome itself starts eating the gut lining and mucosal lining."
         }
       ])} />
       <h1>Phase 3: The Refeed</h1>
       <StarterKitCallout />
       <KeyTakeaways points={[
         "The refeed is as important as the fast: how you eat in the days after determines how much healing you keep.",
-        "Never break a dry fast with solid food. Start with plain water, about a cup an hour for the first four hours, then kompot once you are urinating normally. Coconut water waits for day 2.",
+        "The refeed is always gentle and carbohydrate focused, never keto. There are two paces: after the main fast (five dry days and the water bridge), the plant-first pace is the default for the chronically ill; the day-by-day ladder is for practice fasts and for the healthy person on a shorter fast.",
+        "Never break a fast with solid food. After the water bridge, day 1 starts at kompot. When a dry fast goes straight to the refeed, start with plain water, about a cup an hour for the first four hours, then kompot once you are urinating normally. Coconut water waits for day 2.",
         "Refeeding syndrome is a real danger. Do not eat solid proteins on day 1, avoid caffeine for at least 7 days, and do not combine high-fat and high-carb foods in the first few days.",
         "Refeed days 1 to 14 are the consolidation window, and its mutagen rules are: no alcohol, nicotine, smoked, charred or processed meat, mouldy food, sunburn, elective scans or new drugs you do not need. It rests on one mouse study and nobody has measured it in people, but it costs nothing, so I keep it.",
-        "After the first week, ramp calories gradually, building toward the calorie target on the Metabolism Repair Plan page to complete the metabolic reset.",
-        "Antivirals keep running across the whole first week, mitochondrial support (methylene blue, and in some cases ethyl pyruvate) is added case by case with no fixed dose, and T3 therapy does not begin until at least a month after the fast ends.",
+        "No calorie counting in the first week. Once normal meals are back (about refeed day 8 on the ladder, later on the plant-first pace), the climb starts about 30 percent below your pre-fast maintenance and adds about 100 calories a week, as set out on the Metabolism Repair Plan page.",
+        "L-lysine runs for everyone from water day 1. For the chronically ill, valacyclovir is core: refeed day 3 at the earliest (never during a fast) to day 10 at the least, and for most it keeps running between fasts. Monolaurin and olive leaf are only the much weaker fallback for anyone who cannot get valacyclovir or will not take it. Mitochondrial support (methylene blue, and in some cases ethyl pyruvate) is added case by case with no fixed dose, and T3 therapy does not begin until at least a month after the fast ends.",
         "Watch for a stuck-cortisol pattern after the fast (puffiness, elevated blood pressure, belly fat rebound) and see the dedicated cortisol section if it appears.",
       ]} />
       <p>
@@ -74,8 +75,10 @@ export default function RefeedingPage() {
         <div className="question-item">
           <span className="question-label">Never Eat Solid Food First:</span>
           Starting with solid food after a dry fast can cause dangerous electrolyte
-          shifts. Always start with plain water, then kompot. Nothing else goes
-          in on day 1. This is not optional.
+          shifts. Always start with liquids: kompot on day 1 after the water
+          bridge, or plain water and then kompot when a dry fast goes straight
+          to the refeed. On the ladder, no other food or drink goes in on day 1. This is
+          not optional.
         </div>
         <div className="question-item">
           <span className="question-label">No Heavy Proteins on Day 1:</span>
@@ -106,9 +109,9 @@ export default function RefeedingPage() {
         <h3>Refeed days 1 to 14: keep the alarm off</h3>
         <p>
           Stay warm, sleep long and dark, keep the diary light and the company
-          easy, walk rather than train (light weights come back around day 12),
-          keep away from sick people where you can, and treat any new symptom
-          as a reason to slow the ladder, not to push through.
+          easy, walk rather than train through the whole fortnight, keep away
+          from sick people where you can, and treat any new symptom as a
+          reason to hold at the food you are at, not to push through.
         </p>
       </div>
 
@@ -116,7 +119,28 @@ export default function RefeedingPage() {
       <p>
         This schedule is designed to keep what the fast opened and to keep
         refeeding syndrome off the table. Follow it as closely as possible.
+        The refeed lasts at least as long as the fast, and it is always gentle
+        and carbohydrate focused. Never keto after a fast.
       </p>
+
+      <div className="guiding-questions box-info">
+        <h3>Two Paces: Which One Is Yours</h3>
+        <div className="question-item">
+          <span className="question-label">After the main fast: the plant-first pace (the default for the chronically ill)</span>
+          After five dry days and the water bridge, day 1 starts at kompot,
+          because the water days have already rehydrated you. Then five
+          phases, one food family at a time: fruit and vegetable juice, raw
+          fruit and vegetables, steamed vegetables, whole grains, legumes. No
+          added salt, oil or sugar through the phases. After a ten-day block
+          each phase runs about two days; the plan in the members portal sets
+          the exact days. Rest through the phases, and walk after them.
+        </div>
+        <div className="question-item">
+          <span className="question-label">After a practice fast, or for the healthy person on a shorter fast: the ladder</span>
+          The day-by-day schedule below. It starts on plain water when a dry
+          fast with no water days behind it goes straight to the refeed.
+        </div>
+      </div>
 
       <table>
         <thead>
@@ -134,7 +158,9 @@ export default function RefeedingPage() {
               cup (200 to 250 ml) an hour, 1 litre at most over the four hours.
               No gulping. After hour 4, once you are urinating normally, kompot
               joins at the same pace, never more than a cup an hour. Day 1
-              total is about 2.5 litres across water and kompot. Nothing else.
+              total is about 2.5 litres across water and kompot. No other food or drink.
+              After the water bridge, skip the water hours: day 1 starts at
+              kompot.
               <br />
               <em>Caveat:</em> coconut water is not part of day 1. If a
               diuretic kick-start is clearly needed, a small unsweetened
@@ -155,43 +181,58 @@ export default function RefeedingPage() {
           <tr>
             <td><strong>Day 3</strong></td>
             <td>
-              Cooked fruit and cooked vegetables. This is the first solid
-              food: soft, well cooked, small portions. The calorie climb
-              begins here. Still no proteins or fats from animal sources.
+              Cooked vegetables first. Later in the day, some raw fruit, to get
+              raw fibre into the body. This is the first solid food: soft, well
+              cooked, small portions. No calorie counting yet. Still no
+              proteins or fats from animal sources.
             </td>
           </tr>
           <tr>
             <td><strong>Day 4</strong></td>
             <td>
-              White rice joins, with small amounts of fresh fruit (watermelon,
-              banana, peach) alongside the cooked fruit and vegetables. Rice is
-              the main carbohydrate from here. Still no proteins or fats from
-              animal sources, and do not salt the food: tiny amounts are fine,
-              food carries its own sodium.
+              White rice joins, alongside the cooked vegetables and the fruit
+              (watermelon, banana, peach). Rice is the main carbohydrate from
+              here. Still no proteins or fats from animal sources, and do not
+              salt the food: tiny amounts are fine, food carries its own
+              sodium.
             </td>
           </tr>
           <tr>
-            <td><strong>Days 5 to 7</strong></td>
+            <td><strong>Days 5 to 6</strong></td>
             <td>
-              You can now slowly add back light proteins: a soft-boiled egg,
-              some fish, or legumes. Keep fat intake very low. This is still
-              the consolidation window, so go slowly to keep what the fast
-              opened.
+              Still plant food. Legumes can come in slowly as the first light
+              protein. Keep fat intake very low.
             </td>
           </tr>
           <tr>
-            <td><strong>Week 2+</strong></td>
+            <td><strong>Day 7</strong></td>
             <td>
-              Gradually return to a normal, whole-foods diet. Start increasing
-              calories deliberately. Return to your regular calorie baseline
-              first, then increase by 100 calories per week. The calorie
-              target for the months after the refeed is set on the{" "}
-              <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page. You
-              are building up slowly.
+              A soft-boiled egg and low-fat fish join. Keep fat intake very
+              low. This is still the consolidation window, so go slowly to
+              keep what the fast opened. The calorie climb starts once normal
+              meals are back, about refeed day 8 on the ladder: about 30
+              percent below your pre-fast maintenance, then about 100 calories
+              more each week (set out below and on the{" "}
+              <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page).
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Day 12 and on</strong></td>
+            <td>
+              Chicken, then red meat, and gradually back to a normal,
+              whole-foods diet. You are building up slowly.
             </td>
           </tr>
         </tbody>
       </table>
+      <p>
+        <em>
+          Shorter fasts compress the ladder. After 3 to 4 dry days: cooked food
+          from the evening of day 2, and rice on day 3. After 1 to 2 dry days:
+          liquids across the first hours, cooked food that evening, and rice on
+          day 2.
+        </em>
+      </p>
 
       <h2 id="mutagen-holiday">Refeed Days 1 to 14: The Consolidation Window and Its Mutagen Rules</h2>
       <p>
@@ -214,8 +255,8 @@ export default function RefeedingPage() {
           </li>
           <li>
             <strong>Smoked, charred or processed meat</strong>: bacon, ham,
-            salami, sausages, anything blackened on a grill. When protein comes
-            back from day 5, make it fresh and gently cooked.
+            salami, sausages, anything blackened on a grill. When animal
+            protein comes back from day 7, make it fresh and gently cooked.
           </li>
           <li>
             <strong>Mouldy or aflatoxin-prone food</strong>: old nuts, poorly
@@ -282,8 +323,8 @@ export default function RefeedingPage() {
           almost no protein. What drove the extra tumours in those mice was the
           growth signal itself, and the slowed ladder above keeps that signal
           low on purpose: water, kompot, coconut water and unsalted broth, then
-          cooked fruit and vegetables, with light protein coming back from day
-          5. So for days 1 to 3, my rule:
+          cooked vegetables and some raw fruit, with animal protein coming
+          back from day 7 on the ladder. So for days 1 to 3, my rule:
         </p>
         <ul>
           <li>
@@ -309,7 +350,7 @@ export default function RefeedingPage() {
 
       <h2>The First 7 Days: What Runs Alongside the Food</h2>
       <p>
-        The food schedule above is only half of the first week. Three things
+        The food schedule above is only half of the first week. Several things
         run in parallel with it, and the timing of each one matters as much as
         what is on your plate. Get this window right and the rest of the
         protocol has a clean foundation to build on.
@@ -326,47 +367,81 @@ export default function RefeedingPage() {
           checkbox. Carry them all the way through the week.
         </p>
         <div className="question-item">
-          <span className="question-label">Valacyclovir is the standing backbone:</span>
+          <span className="question-label">Valacyclovir is core for the chronically ill:</span>
           It never runs during the fast, dry or water. A water fast still
           purges water through the kidneys, so the body stays systemically
           dehydrated and cannot clear a renally cleared drug, whatever the
-          electrolytes are doing. The standing course starts on refeed day 3
-          at the earliest, after at least two days of eating with heavy
-          rehydration, and is then held through the calorie ramp, into
-          maintenance and through the months between fasts. If your waking
-          temperature was very low going in, kidney function may lag until T3
-          brings it back. There is no hard gate there, it is your own decision
-          at your own risk, but my advice is to wait until day 3 at minimum
-          and stay on L-lysine and monolaurin until you feel ready. Have it in
-          your possession before the fast ends so it is ready on that day, and
-          once it starts, keep it running through the whole refeed, not just
-          for a week.
+          electrolytes are doing. The course starts on refeed day 3 at the
+          earliest, never earlier, after at least two days of eating with
+          heavy rehydration, and runs to refeed day 10 at the least. For most
+          people with chronic illness or long Covid it then keeps running
+          through the calorie climb and the months between fasts, in my
+          experience for some up to a year, and it stops before every fast.
+          The healthy person on a shorter fast does not need it. If your
+          waking temperature was very low going in, kidney function may lag
+          until T3 brings it back. Day 3 is the earliest, never earlier; past
+          that there is no hard gate, it is your own decision at your own
+          risk, and my advice is to stay on L-lysine until you feel ready.
+          Have it in your
+          possession before the fast ends so it is ready on that day, and once
+          it starts, keep it running through the whole refeed, not just for a
+          week.
         </div>
         <div className="question-item">
-          <span className="question-label">Ivermectin runs alongside it as supportive coverage:</span>
-          It has the better gut microbiome profile during the refeed and pulls
-          double duty as the primary antiparasitic, with supportive antiviral
-          value on top (a supportive antiviral, not a standalone
-          virus-killer). Keep it running through the transition and across
-          the refeed, not just on the first day.
+          <span className="question-label">Ivermectin, only when the picture calls for it:</span>
+          For a parasite or a stubborn viral picture, ivermectin runs beside
+          the valacyclovir, per case, from refeed day 2 to about day 16. It is
+          never a water-day item. It has the better gut microbiome profile
+          during the refeed and pulls double duty as the antiparasitic, with
+          supportive antiviral value on top (a supportive antiviral, not a
+          standalone virus-killer).
         </div>
         <div className="question-item">
-          <span className="question-label">A prodrome loading dose escalates on top:</span>
-          The moment you feel tingling, the early signal of an oncoming HSV
-          outbreak, add a loading dose of valacyclovir on top of the
-          standing course, once that course is running. It is an escalation,
-          not valacyclovir&rsquo;s only role. On refeed day 1 or 2, before the
-          course has started, it is your decision: if you feel rehydrated you
-          can start early, knowing why the drug is held during the water fast.
+          <span className="question-label">A prodrome raises the amount:</span>
+          The moment you feel tingling, or another early sign (a sore throat,
+          swollen glands, a cold sore, a low fever, a crash out of
+          proportion), the valacyclovir amount goes up, set per case, once
+          the course is running. It is an escalation, not valacyclovir&rsquo;s
+          only role. A prodrome on refeed day 1 or 2 does not move the start:
+          valacyclovir still waits for refeed day 3 at the earliest, and
+          L-lysine holds the line until then.
         </div>
         <div className="question-item">
-          <span className="question-label">L-lysine, monolaurin and olive leaf continue daily:</span>
-          L-lysine comes back on water day 1, the moment water does. Monolaurin
-          and olive leaf come in with your first meal. Keep all three going
-          through the week, and hold off on arginine-rich foods (nuts, seeds,
-          chocolate, peanut butter) through the first two weeks. The full mechanism and the
-          nine-herpesvirus breakdown live on the{" "}
+          <span className="question-label">L-lysine for everyone; monolaurin and olive leaf only as the fallback:</span>
+          L-lysine comes back on water day 1, the moment water does, for
+          everyone, and keeps going through the week. If valacyclovir cannot
+          be obtained, or you truly will not take it, monolaurin and olive
+          leaf stand in from the first meal. They are the much weaker
+          alternative, not an equal one. Hold off on arginine-rich foods
+          (nuts, seeds, chocolate, peanut butter) through the first two weeks.
+          The full mechanism and the nine-herpesvirus breakdown live on the{" "}
           <a href="/viral-reactivation">Viral Reactivation</a> page.
+        </div>
+      </div>
+
+      <div className="guiding-questions box-info">
+        <h3>Also From the First Days: Vitamin B1, Ferments and Aspirin</h3>
+        <div className="question-item">
+          <span className="question-label">Vitamin B1 (benfotiamine) from refeed day 1:</span>
+          In my practice it goes in before the carbohydrates scale up, so the
+          body has it on board as it starts using them again. The amount is
+          set per case.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Raw ferments once cooked food is in:</span>
+          Kefir first. If dairy is a problem, kefir comes out and water kefir,
+          kombucha or kimchi take its place. All of them raw, never
+          pasteurized (with MCAS, ferments wait two weeks; see the{" "}
+          <Link href="/mcas-and-dry-fasting">MCAS page</Link>). They run for
+          as long as valacyclovir does; the gut section below explains why.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Low-dose aspirin, only ever with a large meal:</span>
+          In my view it is a helper for the energy work: it lowers
+          inflammation, and it pairs well with high T3, where the heart rate
+          is up and clotting is to be avoided. Never on an empty stomach,
+          because of the risk of ulcers. So it starts once full meals are
+          back, and it pauses for every fast. The amount is set per case.
         </div>
       </div>
 
@@ -445,32 +520,45 @@ export default function RefeedingPage() {
 
       <h2>How Many Calories to Eat During Recovery</h2>
       <div className="guiding-questions box-info">
-        <h3>The Calorie Ramp: Day 8 Onward</h3>
+        <h3>The Calorie Climb: Once Normal Meals Are Back</h3>
         <p>
-          Once you exit the first 7 days of the refeed, the goal is not to
-          stay light: the goal is to deliberately rebuild. Here is the framework:
+          No calorie counting in the first week. The climb begins when the
+          refeed phases are finished and normal meals are back: about refeed
+          day 8 on the ladder, later on the plant-first pace. No calorie
+          numbers before that. From there the goal is not to stay light: the
+          goal is to deliberately rebuild. Here is the framework:
         </p>
         <div className="question-item">
-          <span className="question-label">Day 8: Return to Your Pre-Fast Baseline</span>
-          Resume eating roughly the same number of calories you were eating
-          before the fast. For most people this is around{" "}
-          <strong>1,800 to 2,000 calories per day</strong>. Do not jump above this
-          yet. Your digestive system needs a few days to handle regular food
-          volumes again.
+          <span className="question-label">Know Two Numbers Before the Fast</span>
+          Your maintenance right now, and your healthy maintenance: what you
+          ate when you were well. The healthy one is the target you will
+          eventually reach.
         </div>
         <div className="question-item">
-          <span className="question-label">Week 2 Onward: Add 100 Calories Per Week</span>
-          Once you are stable at your baseline, increase your daily calories by
-          approximately <strong>100 per week</strong>, consistently:
+          <span className="question-label">Start About 30 Percent Below Your Pre-Fast Maintenance</span>
+          Begin the climb at about 30 percent below what you were eating to
+          maintain your weight before the fast. Do not jump above this yet.
+          Your digestive system needs time to handle regular food volumes
+          again.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Then Add About 100 Calories Each Week</span>
+          Weekly steps, not daily ones: increase your daily calories by
+          approximately <strong>100 per week</strong>, consistently. Naturally
+          lean, fast-burning people (ectomorphs) can climb faster, up to about
+          200 a week.
           <ul style={{ marginTop: "0.5rem" }}>
-            <li>Week 2: ~2,100 cal/day</li>
-            <li>Week 3: ~2,200 cal/day</li>
-            <li>Week 4: ~2,300 cal/day</li>
+            <li>First back to your pre-fast maintenance</li>
+            <li>Then on to your healthy maintenance</li>
             <li>
-              Continue until you reach the floor set on the{" "}
+              Then as high as you can. As a guide, in my experience about
+              2,500 calories a day for most people and about 3,000 for larger
+              men (3,000 is too much for most women). The long-term strategy
+              is on the{" "}
               <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page
             </li>
           </ul>
+          This takes months, and for some people years.
         </div>
         <div className="question-item">
           <span className="question-label">With Any Cancer History: A Week Slower</span>
@@ -496,9 +584,10 @@ export default function RefeedingPage() {
           <span className="question-label">The Goal Is Abundance</span>
           Many people with chronic illness have been eating too little for
           years, which is part of what got them here. The metabolic reset only
-          completes when the body feels safe in abundance. The floor is set on
-          the <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page, with
-          the full long-term calorie strategy, and some will need to go higher.
+          completes when the body feels safe in abundance. The guide numbers
+          are above, the full long-term calorie strategy is on the{" "}
+          <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page, and
+          targets above the guide numbers are set with me, case by case.
         </div>
       </div>
 
@@ -528,14 +617,17 @@ export default function RefeedingPage() {
           trying to climb out of one.
         </div>
         <div className="question-item">
-          <span className="question-label">Gaining Weight Too Fast? Lower Carbs.</span>
-          If the scale is moving up faster than you are comfortable with,
-          reduce your carbohydrate intake first, not your total calories.
-          Shift some of those calories toward protein and fat instead.
-          Protein is your best ally here: it is thermogenic, highly
-          satiating, and preferentially used for muscle repair rather than
-          fat storage. Keep carbs at or above 100g but redistribute the
-          rest of your calorie budget.
+          <span className="question-label">Gaining Weight Too Fast, Stuck, or Resistant? The Six-Month Plant Base.</span>
+          Do not cut the carbohydrates. If your weight is still climbing past
+          refeed day 14, you show the signs of the stuck state, or resistance
+          holds through a T3 course, the answer in my experience is the
+          six-month plant base, and it is the only answer to gaining too fast:
+          a plant diet with no added salt, oil or sugar, eaten to appetite
+          with no calorie number, with fish and eggs now and then. It runs for
+          about six months before the body is retrained on saturated fats,
+          slowly. Fasts continue alongside it, each with a plant-first refeed,
+          and this road comes before hGH is considered. It is not for the
+          very lean.
         </div>
         <div className="question-item">
           <span className="question-label">Losing Weight Too Fast? Increase Carbs.</span>
@@ -557,9 +649,14 @@ export default function RefeedingPage() {
           and erratic energy are all signs that your carb tolerance is lower
           than average. In this case, keep carbs closer to the 100g minimum
           rather than the higher end, and prioritize improving insulin
-          sensitivity first (through resistance training, T3 therapy with
-          adequate caloric energy, or aspirin; MOTS-c is a per-case add-on,
-          set with me, never before refeed day 8) before ramping carbs higher.
+          sensitivity first, before ramping carbs higher. The helpers, in my
+          practice: T3 with carbohydrates, low-dose aspirin (only ever with a
+          large meal, never on an empty stomach), bitter melon, inositol,
+          vitamin B1 and vitamin B3. Tirzepatide or retatrutide are a
+          possibility set with me, case by case, not a default. Ketone salts
+          (never esters) are the last resort: optional and very experimental,
+          only for someone really struggling to adapt to carbohydrates after
+          every other helper has been tried.
         </div>
         <div className="question-item">
           <span className="question-label">The Core Goal: Energy Abundance Without Excess Fat Gain</span>
@@ -568,7 +665,7 @@ export default function RefeedingPage() {
           energy, but calibrated so fat accumulation stays manageable.
           This balance is what allows the T3 therapy phase to work at its
           best: a well-fueled body on T3 rebuilds tissue; an underfueled
-          body on T3 just burns faster. Because a long-starved appetite fills up fast, the calories have to be dense: load oils, full-fat dairy, eggs, fatty fish and meat, and starchy carbs so you actually cover the window instead of leaving it half-filled and wasting muscle. Retatrutide (a per-case add-on, set with me, never before refeed day 8) can further optimize the
+          body on T3 just burns faster. Because a long-starved appetite fills up fast, the calories have to be dense and carbohydrate led: white rice, ripe fruit, honey, eggs, full-fat dairy and fatty fish, with olive oil and butter welcome in moderation once they are back in the refeed, and meat in small portions, so you actually cover the window instead of leaving it half-filled and wasting muscle. Retatrutide (a per-case add-on, set with me, never before refeed day 8) can further optimize the
           energy-to-composition ratio for people who need additional help here.
           (L-carnitine is no longer used: it works against the peripheral
           thyroid effect the protocol depends on.)
@@ -604,8 +701,10 @@ export default function RefeedingPage() {
         <div className="question-item">
           <span className="question-label">Why This Refeed Stack Targets It:</span>
           Carbohydrates signal abundance to the hypothalamus (reducing
-          cortisol output). Low-dose aspirin blocks the inflammatory cytokines
-          (TNF-α especially) that jam the off-switch closed. Through the refeed
+          cortisol output). Low-dose aspirin, only ever with a large meal and
+          never on an empty stomach (so it starts once full meals are back),
+          blocks the inflammatory cytokines (TNF-α especially) that jam the
+          off-switch closed. Through the refeed
           and the month after the fast these two do the work, because T3 is
           not on board yet. Once T3 therapy begins, at least a month after the
           fast, slow-release T3
@@ -632,9 +731,11 @@ export default function RefeedingPage() {
         <p>
           For years I broke long dry fasts on coconut water, and I taught it
           that way. Looking back, I now think that sped the break up by
-          mistake. After a dry fast of 5 days or more the refeed starts on
-          plain water, then kompot, and coconut water waits for day 2. Here is
-          the reasoning.
+          mistake. When a dry fast goes straight to the refeed, with no water
+          days behind it (a practice fast, or a shorter fast), the refeed
+          starts on plain water, then kompot, and coconut water waits for day
+          2. After the main fast, the five water days have already done the
+          rehydrating, so day 1 starts at kompot. Here is the reasoning.
         </p>
         <div className="question-item">
           <span className="question-label">Your kidneys are still holding water:</span>
@@ -725,21 +826,23 @@ export default function RefeedingPage() {
           <span className="question-label">No Anti-nutrients:</span>
           White rice has been stripped of the bran and germ, removing
           phytates and lectins that can irritate a healing gut. Whole grains
-          would be wrong here.
+          would be wrong this early on the ladder; on the plant-first pace
+          they come in as their own phase, after the steamed vegetables.
         </div>
       </div>
 
       <h2>Per-Case Add-Ons</h2>
       <div className="guiding-questions box-info">
         <p>
-          BPC-157, Thymalin and the growth-hormone peptides are special cases
-          I set with people individually, never a general recommendation, and
-          never before refeed day 8.
+          BPC-157 and Thymalin are special cases I set with people
+          individually, never a general recommendation, and never before
+          refeed day 8. My peptides are BPC-157, Thymalin and hGH, and hGH
+          belongs to regeneration, not the refeed.
         </p>
         <div className="question-item">
           <span className="question-label">If You Have Any Cancer History:</span>
           The wait is longer. With any cancer history, no growth-promoting
-          add-on (BPC-157, CJC-1295 and Ipamorelin, retatrutide or hGH) starts
+          add-on (BPC-157, retatrutide or hGH) starts
           before refeed day 14, and the calorie ramp above runs a week slower.
           Every cancer history is a conversation with me before the fast, not
           after it; see the{" "}
@@ -754,8 +857,9 @@ export default function RefeedingPage() {
         <a href="#antiviral-coverage">
           Keep the Antiviral Coverage Running the Whole Week
         </a>
-        : valacyclovir from refeed day 3 at the earliest, never during a fast,
-        and arginine-rich foods kept out through the first two weeks. All five
+        : L-lysine for everyone, valacyclovir for the chronically ill from
+        refeed day 3 at the earliest, never during a fast, and arginine-rich
+        foods kept out through the first two weeks. All five
         windows, with the prodrome checklist, are on the{" "}
         <a href="/viral-reactivation#five-windows">Viral Reactivation</a> page;
         if you have a history of cold sores, mono or shingles, read it before
@@ -772,17 +876,21 @@ export default function RefeedingPage() {
       <div className="guiding-questions box-info">
         <h3>Who Actually Needs Deliberate Biome Rebuild?</h3>
         <div className="question-item">
-          <span className="question-label">The standing valacyclovir course:</span>
+          <span className="question-label">The valacyclovir course:</span>
           It starts on refeed day 3 at the earliest, never during a fast, and
-          runs through the months between fasts, long enough to damage both
-          biomes. There is no established way to rebuild the virome; it
-          recovers on its own once the antiviral pressure stops. So the course
-          carries a mandatory gut-rebuild rider: kefir first, from about refeed
-          day 4, then kombucha once the kefir sits well, for as long as the
-          course runs. If you have any trouble with dairy, skip dairy kefir and
-          use water kefir or a different probiotic. The tradeoff is deliberate: stronger antiviral
-          coverage, with the biome cost paid down on purpose. Ivermectin runs
-          alongside for its gentler gut profile, but it does not stand in for
+          for most people with chronic illness it runs through the months
+          between fasts, long enough to damage both biomes. There is no
+          established way to rebuild the virome; it recovers on its own once
+          the antiviral pressure stops. So the course carries a mandatory
+          gut-rebuild rider: raw kefir first, once cooked food is in, from
+          about refeed day 3 or 4 on the ladder (later on the plant-first
+          pace), then
+          kombucha once the kefir sits well, for as long as the course runs.
+          If dairy is a problem, kefir comes out and water kefir, kombucha or
+          kimchi take its place. All of them raw, never pasteurized. The
+          tradeoff is deliberate: stronger antiviral coverage, with the biome
+          cost paid down on purpose. Where ivermectin runs beside it (per
+          case), its gentler gut profile helps, but it does not stand in for
           valacyclovir.
         </div>
         <div className="question-item">
@@ -798,16 +906,16 @@ export default function RefeedingPage() {
       <div className="guiding-questions box-info">
         <h3>The Full Rebuild: The Trinity</h3>
         <p>
-          Deliberate repopulation comes later: after the second round of
-          cycles, or sooner when antivirals or antifungals are part of your
-          path. I set the timing case by case. The stack is three raw fermented
-          foods:
+          Raw ferments are core in every refeed once cooked food is in, kefir
+          first, and for anyone on valacyclovir they run for as long as it
+          does. The full trinity below is the deeper repopulation; its timing
+          I set case by case. The stack is three raw fermented foods:
         </p>
         <ul>
           <li>
-            <strong>Kefir:</strong> dairy kefir or water kefir. If you have any
-            trouble with dairy, skip dairy kefir and use water kefir or a
-            different probiotic.
+            <strong>Kefir:</strong> dairy kefir or water kefir. If dairy is a
+            problem, skip dairy kefir and use water kefir, with the kombucha
+            and kimchi below. Raw, never pasteurized.
           </li>
           <li>
             <strong>Kombucha:</strong> most commercial kombuchas carry live
@@ -821,7 +929,8 @@ export default function RefeedingPage() {
           </li>
         </ul>
         <p>
-          Run it daily for about four weeks; a depleted gut colonizes faster.
+          Where the full trinity runs as a block of its own, it is daily for
+          about four weeks; a depleted gut colonizes faster.
         </p>
         <p>
           <Link href="/membership?ref=refeed-timing">

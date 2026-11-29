@@ -17,12 +17,12 @@ const faqItems = [
   {
     question: "Can you dry fast with POTS?",
     answer:
-      "Yes. In my experience fasting is still very advisable with POTS, but it is a get-the-prep-right-first condition, not a disqualifier. Fluid shifts and T3 can provoke unpredictable responses in an autonomic system that is already misfiring, so the supportive stack (salt loading, electrolytes, compression, vagal work) has to be solid and stable before you fast, and you build from the shorter end. This is exactly the kind of counterintuitive case worth running past me with your own numbers in front of you before you start.",
+      "Yes. In my experience POTS is a reason to fast, not a reason to hold back: fasting helps rebalance aldosterone and the other hormones that control water. It is a plan-it-with-me-first condition, not a disqualifier. Fluid shifts and T3 can provoke unpredictable responses in an autonomic system that is already misfiring, so the supportive stack (salt by trial and error, electrolytes in your kit, compression, vagal work) goes in with you, and you climb the same ladder as everyone else: 36 hours, then 72 hours, then five days. This is exactly the kind of counterintuitive case worth running past me with your own numbers in front of you before you start.",
   },
   {
     question: "Does fasting help POTS?",
     answer:
-      "The Scorch position is that POTS, when it shows up in Long Covid, is downstream of autonomic dysregulation driven by endothelial dysfunction and viral persistence. Clear those upstream drivers through autophagy, T3 restoration, and the cascade-reversal approach, and POTS symptoms can ease over time. That is a mechanism argument, not a documented POTS-specific outcome, so treat it as a careful root-cause bet, not a POTS cure.",
+      "In my experience POTS needs fasting more than almost anything else, because fasting helps rebalance aldosterone and the other hormones that control water. The Scorch position is also that POTS, when it shows up in Long Covid, is downstream of autonomic dysregulation driven by endothelial dysfunction and viral persistence. Clear those upstream drivers through autophagy, T3 restoration, and the cascade-reversal approach, and POTS symptoms can ease over time. That is my experience and a mechanism argument, not a documented POTS-specific outcome, so treat it as a careful root-cause bet, not a POTS cure.",
   },
   {
     question: "Is T3 safe with POTS?",
@@ -52,12 +52,12 @@ export default function DryFastingForPotsPage() {
 
       <KeyTakeaways
         points={[
-          "POTS is not a reason to avoid fasting; in my experience fasting is still very advisable with it. It is a get-the-prep-right-first condition. Done carelessly it is genuinely risky; done with the supportive stack in place and built gradually, it is doable.",
+          "POTS is a reason to fast, not a reason to hold back: in my experience POTS needs fasting more than almost anything else, because fasting helps rebalance aldosterone and the other hormones that control water. It is a plan-it-with-me-first condition, not a disqualifier, and people with POTS climb the same ladder as everyone else. Done carelessly it is genuinely risky; done with the supportive stack in place, it is doable.",
           "In the Long Covid cascade, POTS is understood as baroreceptor failure driven by autonomic dysregulation, which is itself downstream of endothelial dysfunction caused by viral persistence.",
           "Dry fasting removes fluid volume rapidly. That alone is a significant hemodynamic stress for a POTS patient whose blood volume is already poorly regulated.",
           "T3 therapy affects heart rate, blood pressure, and autonomic tone. With dysautonomia already present, those effects are harder to predict, so it goes in slowly and watched.",
-          "The supportive stack for POTS (salt loading, electrolytes, compression, vagal exercises) should be in place and working before you consider any fasting protocol.",
-          "There is no POTS-specific outcome data from the Scorch Protocol. The case for trying it rests on mechanism, not a studied population.",
+          "The supportive stack for POTS (salt by trial and error, electrolytes, compression, vagal exercises) should be in place and working as you prepare. With POTS, electrolytes belong in your kit; for everyone else they do not.",
+          "There is no POTS-specific outcome data from the Scorch Protocol. The case for trying it rests on my experience and on mechanism, not a studied population.",
         ]}
       />
 
@@ -79,7 +79,8 @@ export default function DryFastingForPotsPage() {
           operations.
         </p>
         <p>
-          If you have POTS and you are asking whether this protocol is for you: it can be. But the
+          If you have POTS and you are asking whether this protocol is for you: it can be, and in
+          my experience POTS is a reason to fast, not a reason to hold back. But the
           preparation comes first, and this is exactly the kind of case where getting my eyes on
           your specifics earns its keep. Read the full <Link href="/contraindications">contraindications page</Link> before
           going further.
@@ -194,11 +195,19 @@ export default function DryFastingForPotsPage() {
 
       <p>
         This section is framed carefully because there is no POTS-specific outcome data from
-        the Scorch Protocol. What follows is the mechanistic reasoning, not a promise.
+        the Scorch Protocol. What follows is my experience and the mechanistic reasoning, not a
+        promise.
       </p>
 
       <p>
-        The supportive-care approach to POTS (salt loading, compression garments, beta-blockers,
+        The first reason is the one I see most: in my experience POTS needs fasting more than
+        almost anything else, because fasting helps rebalance aldosterone and the other hormones
+        that control water. That is why POTS, for me, is a reason to fast and not a reason to
+        hold back. It is my clinical observation, not a measured POTS outcome.
+      </p>
+
+      <p>
+        The second reason is the root-cause chain. The supportive-care approach to POTS (salt loading, compression garments, beta-blockers,
         ivabradine) manages the symptom but does not address the upstream driver. If POTS in
         Long Covid is downstream of endothelial dysfunction caused by spike protein persistence,
         and if deep autophagy clears those viral reservoirs, and if T3 therapy restores the
@@ -230,9 +239,10 @@ export default function DryFastingForPotsPage() {
           take the edge off if tachycardia is severe.
         </p>
         <p>
-          This is the realistic framing: use the supportive stack to stabilize, let your baseline
-          vitals gate the decision, and if you are stable, approach the protocol as a potential
-          root-cause intervention with appropriate caution. Do not approach it as a POTS cure.
+          This is the realistic framing: put the supportive stack in place as you prepare, take your
+          baseline vitals, and climb the same ladder as everyone else, watching your orthostatic
+          response at each rung. In my experience POTS is a reason to fast, but do not approach the
+          protocol as a POTS cure.
         </p>
       </div>
 
@@ -261,30 +271,35 @@ export default function DryFastingForPotsPage() {
           <Link href="/decision-tree#baselinetemp">decision tree</Link>.
         </div>
         <div className="question-item">
-          <span className="question-label">Build gradually, starting shorter</span>
-          The standard protocol builds from shorter fasts toward longer ones. With POTS, there
-          is more reason to start at the shorter end, monitor your orthostatic response on
-          breaking the fast, and extend only when you have demonstrated tolerance. Do not start
-          with a multi-day fast.
+          <span className="question-label">Climb the same ladder</span>
+          The standard protocol builds from shorter fasts toward longer ones: 36 hours dry, then
+          72 hours, then five days. POTS climbs the same ladder, with no extra-short start of its
+          own. What changes is the watching: monitor your orthostatic response on breaking each
+          rung, and move up only when you have cleared the one before. Never jump straight to
+          five days.
         </div>
         <div className="question-item">
           <span className="question-label">Know your stop signals</span>
           Break the fast if your resting heart rate stays above 120 bpm or falls under 40, your
           systolic blood pressure stays under 80 or goes over 180 mmHg or drops more than 30
-          mmHg when you stand, you faint or nearly faint, you become confused or your vision
-          blurs, you lose more than 5 to 7 percent of your weight in 24 hours, your core
-          temperature falls below 35&deg;C, or you have had no urine for 24 hours; a fever
-          around 38.0&deg;C (100.4&deg;F), or waking with no urine at all, means stop and
-          assess (37.5&deg;C is the normal acidotic fire). With POTS, the heart rate and
-          standing thresholds deserve extra vigilance.
+          mmHg when you stand, you have had no urine for 24 hours, you faint or get severely
+          dizzy, you become confused or your vision blurs, or you have severe chest pain, new
+          swelling of your legs or face, or strong kidney pain that walking and massage do not
+          ease; waking with no urine at all means stop and assess. Weight and temperature are
+          tracked but are not stop rules (37.5&deg;C is the normal acidotic fire), and a mild
+          viral flare is not a reason to stop. With POTS, the heart rate and standing
+          thresholds deserve extra vigilance.
           The full list is on the <Link href="/symptom-management#stop-rules">Symptom Management</Link>{" "}
           page, under Herxheimer vs Warning Sign.
         </div>
         <div className="question-item">
           <span className="question-label">Rehydrate slowly</span>
-          On breaking a dry fast, do not rush fluid intake. The kidney guidance is plain water
-          first, sipped at about a cup (200 to 250 ml) an hour, 1 litre at most over the first
-          four hours, before anything else goes in. For POTS, this also applies to upright
+          On breaking a dry fast, do not rush fluid intake. After a practice rung (36 or 72
+          hours), the kidney guidance is plain water first, sipped at about a cup (200 to 250
+          ml) an hour, 1 litre at most over the first four hours, before anything else goes in.
+          After the five-day dry fast, the five water days do the rehydrating, with a low-sodium
+          mineral water and, with POTS, extra sodium by trial and error; the refeed after them
+          starts at kompot. For POTS, the slow pace also applies to upright
           posture: sit at the edge before standing, and give the body time to adjust before
           walking.
         </div>
@@ -293,8 +308,9 @@ export default function DryFastingForPotsPage() {
       <h2>The Supportive Stack First</h2>
 
       <p>
-        Before you consider any fasting protocol, the standard POTS supportive measures should
-        already be in place and working. These come from the <Link href="/long-covid-basics">Long Covid basics page</Link>.
+        As you prepare to fast, the standard POTS supportive measures should already be in place
+        and working: they are what make the fast a safe one, not a reason to wait on it. These
+        come from the <Link href="/long-covid-basics">Long Covid basics page</Link>.
       </p>
 
       <div className="guiding-questions box-info">
@@ -348,24 +364,28 @@ export default function DryFastingForPotsPage() {
         <div className="question-item">
           <h3>Can you dry fast with POTS?</h3>
           <p>
-            Yes. In my experience fasting is still very advisable with POTS, but it is a
-            get-the-prep-right-first condition, not a disqualifier. Fluid
+            Yes. In my experience POTS is a reason to fast, not a reason to hold back: fasting
+            helps rebalance aldosterone and the other hormones that control water. It is a
+            plan-it-with-me-first condition, not a disqualifier. Fluid
             shifts and T3 can provoke unpredictable responses in an autonomic system that is
-            already misfiring, so the supportive stack (salt loading, electrolytes, compression,
-            vagal work) has to be solid and stable before you fast, and you build from the shorter
-            end. This is exactly the kind of counterintuitive case worth running past me with
+            already misfiring, so the supportive stack (salt by trial and error, electrolytes in
+            your kit, compression, vagal work) goes in with you, and you climb the same ladder as
+            everyone else: 36 hours, then 72 hours, then five days. This is exactly the kind of
+            counterintuitive case worth running past me with
             your own numbers in front of you before you start.
           </p>
         </div>
         <div className="question-item">
           <h3>Does fasting help POTS?</h3>
           <p>
-            The Scorch position is that POTS, when it shows up in Long Covid, is downstream of
+            In my experience POTS needs fasting more than almost anything else, because fasting
+            helps rebalance aldosterone and the other hormones that control water. The Scorch
+            position is also that POTS, when it shows up in Long Covid, is downstream of
             autonomic dysregulation driven by endothelial dysfunction and viral persistence. Clear
             those upstream drivers through autophagy, T3 restoration, and the cascade-reversal
-            approach, and POTS symptoms can ease over time. That is a mechanism argument, not a
-            documented POTS-specific outcome, so treat it as a careful root-cause bet, not a POTS
-            cure.
+            approach, and POTS symptoms can ease over time. That is my experience and a mechanism
+            argument, not a documented POTS-specific outcome, so treat it as a careful root-cause
+            bet, not a POTS cure.
           </p>
         </div>
         <div className="question-item">

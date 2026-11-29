@@ -12,7 +12,7 @@ import RefeedPlanPromo from "@/components/RefeedPlanPromo";
 export const metadata: Metadata = {
   title: "Long Covid Treatment Options: The Foundational Stack",
   description:
-    "First-line Long Covid treatment options: LDN, nattokinase, ivermectin, mast cell (MCAS) support, and lifestyle basics. The foundational supportive-care stack to try while building toward the full Scorch Protocol.",
+    "Long Covid treatment options: the short foundational stack (nattokinase, magnesium, vitamin D with K2), mast cell (MCAS) and POTS support, lifestyle basics, and the common treatments such as LDN that are not part of the protocol. The floor to hold steady on while building toward the full Scorch Protocol.",
   alternates: { canonical: "https://scorchprotocol.com/long-covid-basics" },
 };
 
@@ -48,13 +48,13 @@ const cascadeCollapse = `graph TD
 export default function LongCovidBasicsPage() {
   return (
     <>
-      <JsonLd data={medicalWebPageLd({ name: "Long Covid Treatment Options: The Foundational Stack", description: "First-line Long Covid treatment options: LDN, nattokinase, ivermectin, mast cell (MCAS) support, and lifestyle basics. The foundational supportive-care stack to try while building toward the full Scorch Protocol.", path: "/long-covid-basics", breadcrumbName: "Long Covid Basics", about: ["Long COVID"] })} />
+      <JsonLd data={medicalWebPageLd({ name: "Long Covid Treatment Options: The Foundational Stack", description: "Long Covid treatment options: the short foundational stack (nattokinase, magnesium, vitamin D with K2), mast cell (MCAS) and POTS support, lifestyle basics, and the common treatments such as LDN that are not part of the protocol. The floor to hold steady on while building toward the full Scorch Protocol.", path: "/long-covid-basics", breadcrumbName: "Long Covid Basics", about: ["Long COVID"] })} />
       <h1>Long Covid Treatment Options: The Foundational Stack</h1>
 
       <KeyTakeaways points={[
-        "This page covers the foundational supportive-care stack most informed clinicians use for Long Covid: anti-inflammatories, micro-clot support, mast cell calming, and lifestyle basics.",
+        "This page covers the foundational supportive-care stack most informed clinicians use for Long Covid: anti-inflammatories, micro-clot support, mast cell calming, and lifestyle basics. My own floor is short: nattokinase, magnesium, and vitamin D with K2 daily, plus midday light and movement kept under a heart rate of 110.",
         "The basics manage symptoms but do not address the root drivers (viral persistence, mitochondrial damage, suppressed thyroid axis), so stopping the stack usually brings symptoms back.",
-        "Several items here, including LDN, ivermectin, sildenafil, and corticosteroids, require a prescriber or a pharmacist willing to work off-label.",
+        "Several items here, including LDN, ivermectin, and sildenafil, require a prescriber or a pharmacist willing to work off-label. LDN, melatonin and the other common treatments listed below are not part of the protocol: I do not prescribe them.",
         "The Scorch Protocol targets the root cause; use this page as a starting floor while building toward it.",
       ]} />
 
@@ -88,7 +88,8 @@ export default function LongCovidBasicsPage() {
           rebuild from the ground up so you can come off the medication
           stack entirely. Use the basics on this page while you build
           toward the protocol, or as a starting point if you are not yet
-          ready for fasting. Then graduate to the real fix.
+          ready for fasting. The floor is optional: if you can go straight
+          to preparation, skip it. Then graduate to the real fix.
         </p>
         <p>
           For the recovery roadmap see the{" "}
@@ -120,36 +121,20 @@ export default function LongCovidBasicsPage() {
 
       <h2>First-Line Daily Foundations</h2>
       <p>
-        These are the items worth starting first for Long Covid. They are
+        My floor is short: three supplements daily (nattokinase, magnesium,
+        and vitamin D with K2, with the amounts set per case), midday light,
+        and movement kept under a heart rate of 110. They are
         well-tolerated, broadly anti-inflammatory,
         and address the three main mechanical drivers (immune
-        dysregulation, micro-clotting, oxidative stress).
+        dysregulation, micro-clotting, oxidative stress). Escalate slowly:
+        add anything further only after six to eight weeks without
+        progress. There is no daily intermittent fasting on the floor; in my
+        experience the people who respond best to this protocol are often
+        already worn down by years of fasting.
       </p>
 
       <div className="guiding-questions box-info">
         <h3>The Daily Stack</h3>
-        <div className="question-item">
-          <span className="question-label">Daily Intermittent Fasting</span>
-          16:8 or one-meal-per-day eating window. The single most powerful
-          lever you can pull before extended fasting. Triggers low-level
-          autophagy and reduces systemic inflammation. Free.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Ivermectin</span>
-          The dose is set with your prescriber; take it with a fatty meal for
-          absorption.
-          Binds spike protein and aids in its clearance. Independently
-          anti-inflammatory. Many patients require chronic daily dosing
-          rather than short courses.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Low-Dose Naltrexone (LDN)</span>
-          The dose is set with your prescriber and taken at night.
-          Anti-inflammatory,
-          neuromodulating, and pain-modulating. Often improves sleep on its
-          own. Requires a compounding pharmacy and a prescriber willing to
-          script off-label.
-        </div>
         <div className="question-item">
           <span className="question-label">Nattokinase</span>
           Once daily, on an empty
@@ -157,13 +142,8 @@ export default function LongCovidBasicsPage() {
           micro-clots and viral biofilms associated with spike protein
           persistence. Taken with food, the enzyme is spent digesting meal
           protein instead of reaching the bloodstream to do that work. Hold
-          48 hours before any surgical procedure.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Melatonin</span>
-          Taken before bed. Strong antioxidant, anti-inflammatory, and
-          sleep-restoring. Slow-release form is preferred for sustained
-          overnight effect.
+          48 hours before any surgical procedure, and not with blood
+          thinners or a bleeding disorder.
         </div>
         <div className="question-item">
           <span className="question-label">Magnesium</span>
@@ -178,24 +158,6 @@ export default function LongCovidBasicsPage() {
           25-OH vitamin D every 3 months and target 60 to 80 ng/mL.
         </div>
         <div className="question-item">
-          <span className="question-label">Low-Dose Methylene Blue</span>
-          Strictly individualized: the amount is worked out case by case, not a
-          fixed number. Mitochondrial electron-transport support. Avoid
-          combining with SSRI antidepressants (serotonin syndrome risk).
-        </div>
-        <div className="question-item">
-          <span className="question-label">Resveratrol or Combination Flavonoid</span>
-          Daily. Anti-inflammatory and sirtuin-supportive. If substituting a
-          quercetin combination (often with bromelain), quercetin follows its
-          own dosing, not resveratrol&rsquo;s.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Probiotics + Prebiotics</span>
-          Daily. Multi-strain probiotic plus a prebiotic fiber source.
-          Repairs gut barrier function, which is commonly disrupted in
-          Long Covid and feeds back into systemic inflammation.
-        </div>
-        <div className="question-item">
           <span className="question-label">Sunlight / Photobiomodulation</span>
           30 minutes of midday outdoor sunlight, at minimum 3 times per
           week. Free, well-established mitochondrial signal. Red-light
@@ -207,6 +169,53 @@ export default function LongCovidBasicsPage() {
           yoga, and stretching only until your symptom load improves.
           Pushing past your tolerance reliably crashes you for days or
           weeks. Pacing is a non-negotiable discipline.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Nervous System Regulation</span>
+          Vagal exercises, breathwork, polyvagal therapy, daily meditation.
+          Non-pharmacological and consistently underrated. The autonomic
+          nervous system drives a lot of the worst symptoms (POTS, sleep,
+          GI, anxiety) and direct training meaningfully shifts it.
+        </div>
+      </div>
+
+      <div className="guiding-questions box-info">
+        <h3>No Longer in the Daily Stack</h3>
+        <p>
+          These used to sit in this stack and no longer do. The notes stay
+          here for reference; none of them is part of the floor.
+        </p>
+        <div className="question-item">
+          <span className="question-label">Ivermectin (A Per-Case Add-On, Not the Floor)</span>
+          Ivermectin belongs to the viral and parasite add-on, beside
+          valacyclovir, set per case with me. Where it is used in a fasting
+          cycle it runs from refeed day 2 to about day 16, and the
+          antiparasitic course runs between fasts; who, how long and how much
+          are per case. The dose is set with your prescriber; take it with a
+          fatty meal for absorption.
+          Binds spike protein and aids in its clearance. Independently
+          anti-inflammatory.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Low-Dose Methylene Blue (Per Case, Not the Floor)</span>
+          In the protocol it is the energy pair with ethyl pyruvate in refeed
+          days 1 to 7, set per case with me.
+          Strictly individualized: the amount is worked out case by case, not a
+          fixed number. Mitochondrial electron-transport support. Not with an
+          SSRI, SNRI or MAOI (serotonin syndrome risk), or with G6PD
+          deficiency, without me.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Resveratrol or Combination Flavonoid (Optional)</span>
+          No longer part of the floor. Daily, if you use it. Anti-inflammatory and sirtuin-supportive. If substituting a
+          quercetin combination (often with bromelain), quercetin follows its
+          own dosing, not resveratrol&rsquo;s.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Probiotics + Prebiotics (Optional)</span>
+          No longer part of the floor. Daily, if you use them. Multi-strain probiotic plus a prebiotic fiber source.
+          Repairs gut barrier function, which is commonly disrupted in
+          Long Covid and feeds back into systemic inflammation.
         </div>
       </div>
 
@@ -221,7 +230,9 @@ export default function LongCovidBasicsPage() {
         <h3>Targeted Support by Symptom</h3>
         <div className="question-item">
           <span className="question-label">Mast Cell Activation / Histamine Flares</span>
-          H1 blocker (cetirizine or loratadine daily), H2 blocker
+          An H1 antihistamine (cyproheptadine first, my pick; cetirizine,
+          loratadine or another over-the-counter H1 daily as the fallback
+          when it cannot be obtained), H2 blocker
           (famotidine twice daily), quercetin twice daily, luteolin if
           available, with the amounts set with your prescriber. Trial a
           low-histamine diet
@@ -242,48 +253,70 @@ export default function LongCovidBasicsPage() {
           edge of bed for 60 seconds before standing). Gentle vagal
           exercises (humming, gargling, cold face splash). If tachycardia
           is severe, ivabradine or a low-dose beta-blocker helps and is
-          worth running past me with your own numbers. See the{" "}
+          worth running past me with your own numbers. In my experience POTS
+          is a reason to fast, not a reason to hold back; see the{" "}
+          <a href="/dry-fasting-for-pots">POTS page</a> and the{" "}
           <a href="/decision-tree">Decision Logic Tree</a> for fasting
           considerations specific to POTS.
         </div>
         <div className="question-item">
           <span className="question-label">Brain Fog / Cognitive Symptoms</span>
-          Low-dose methylene blue (already in stack), Lion&rsquo;s Mane
-          mushroom daily, omega-3 (EPA/DHA) at higher doses. Hyperbaric
-          oxygen if available (third-line tier
-          below). Sleep quality matters more than any nootropic.
+          Optional, not part of the floor. Low-dose methylene blue (per case,
+          see above), Lion&rsquo;s Mane
+          mushroom daily, omega-3 (EPA/DHA) at higher doses. Sleep quality
+          matters more than any nootropic.
         </div>
         <div className="question-item">
           <span className="question-label">Fatigue / Post-Exertional Malaise</span>
           Pacing with strict heart-rate cap is the most powerful
-          intervention. Add CoQ10 (ubiquinol form preferred), magnesium
-          (already in stack), and a daily fasting
-          window. Resist the urge to push through good days.
+          intervention. Add CoQ10 (ubiquinol form preferred) alongside the
+          magnesium (already in stack). Resist the urge to push through good
+          days.
         </div>
         <div className="question-item">
           <span className="question-label">Sleep Disruption</span>
-          Slow-release melatonin, magnesium glycinate, LDN often improves
-          sleep architecture on its own. Standard sleep hygiene
+          Optional, not part of the floor. Magnesium glycinate (already in
+          stack). Slow-release melatonin and LDN, which many people already
+          take and which often improve sleep architecture, are common in
+          chronic illness but not part of the protocol (see below). Standard sleep hygiene
           (consistent schedule, dark room, no screens 1 hour before bed,
           cool bedroom) matters more than any supplement.
         </div>
         <div className="question-item">
           <span className="question-label">GI Symptoms (Bloating, IBS, Sensitivities)</span>
-          Probiotics + prebiotics (already in stack), bromelain with
+          Optional, not part of the floor. Probiotics + prebiotics (optional,
+          above), bromelain with
           meals, low-FODMAP trial for 4 to 6 weeks if bloating is
           dominant. Always address mast cell activation in parallel
           because the gut and mast cells drive each other.
         </div>
       </div>
 
-      <h2>Second-Line Adjuncts</h2>
+      <h2>Common in Chronic Illness, Not Part of the Protocol</h2>
       <p>
-        When the first-line stack has been in place for 6 to 8 weeks and
-        progress has plateaued, layer in these second-line items.
+        Many people arrive already taking these, and for some they seem to
+        work. I do not prescribe them, and the protocol does not need them.
+        If one helps you, it goes on your medication and supplement list at
+        screening like everything else. The notes below describe what each
+        one is used for; they are not my recommendation.
       </p>
 
       <div className="guiding-questions box-info">
-        <h3>Adjuncts for Stalled Progress</h3>
+        <h3>What Many People Already Take</h3>
+        <div className="question-item">
+          <span className="question-label">Low-Dose Naltrexone (LDN)</span>
+          The dose is set with your prescriber and taken at night.
+          Anti-inflammatory,
+          neuromodulating, and pain-modulating. Often improves sleep on its
+          own. Requires a compounding pharmacy and a prescriber willing to
+          script off-label.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Melatonin</span>
+          Taken before bed. Strong antioxidant, anti-inflammatory, and
+          sleep-restoring. Slow-release form is preferred for sustained
+          overnight effect.
+        </div>
         <div className="question-item">
           <span className="question-label">N-Acetylcysteine (NAC)</span>
           Daily. Glutathione precursor, mucolytic,
@@ -322,50 +355,6 @@ export default function LongCovidBasicsPage() {
           Twice daily. Broad anti-inflammatory and mild antiviral
           activity.
         </div>
-        <div className="question-item">
-          <span className="question-label">Nervous System Regulation</span>
-          Vagal exercises, breathwork, polyvagal therapy, daily meditation.
-          Non-pharmacological and consistently underrated. The autonomic
-          nervous system drives a lot of the worst symptoms (POTS, sleep,
-          GI, anxiety) and direct training meaningfully shifts it.
-        </div>
-      </div>
-
-      <h2>Third-Line / Last-Resort Tier</h2>
-      <p>
-        Reserved for refractory cases when the first and second-line tiers
-        are insufficient. These options require specialist supervision,
-        significant time, and significant cost.
-      </p>
-
-      <div className="guiding-questions box-info">
-        <h3>Refractory-Case Tier</h3>
-        <div className="question-item">
-          <span className="question-label">Hyperbaric Oxygen Therapy (HBOT)</span>
-          A course of sessions, set by the treating clinic. Best evidence
-          for brain fog, fatigue,
-          and microvascular healing. Time and cost intensive. Worth
-          considering when cognitive symptoms dominate.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Low-Dose Corticosteroids</span>
-          Prednisolone or methylprednisolone, the dose and the length set
-          with your prescriber, if an organizing pneumonia or persistent
-          inflammatory pattern is
-          present on imaging or bloodwork. Short courses only. Not a
-          long-term strategy.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Hydroxychloroquine</span>
-          Reserved for refractory inflammatory phenotype, prescriber
-          managed, eye exam at baseline and annually. Not a first-line
-          option.
-        </div>
-        <div className="question-item">
-          <span className="question-label">Non-Invasive Brain Stimulation (tDCS / TMS)</span>
-          Specialist clinic only. Some emerging evidence for cognitive
-          symptoms and mood when conventional approaches have failed.
-        </div>
       </div>
 
       <h2>Why This Is Not the Full Answer</h2>
@@ -396,12 +385,15 @@ export default function LongCovidBasicsPage() {
           </li>
           <li>
             <a href="/viral-reactivation">Antiviral coverage</a> holds the line
-            during the transition: valacyclovir as the standing backbone,
-            starting on refeed day 3 at the earliest and never during the
-            fast itself, dry or water,
-            ivermectin alongside it as a supportive antiviral and the
-            primary antiparasitic, and lysine and monolaurin as the
-            natural baseline.
+            during the transition: L-lysine for everyone from the first water
+            day; valacyclovir, core for the chronically ill, starting on
+            refeed day 3 at the earliest and never during the fast itself,
+            dry or water, and for most people with chronic illness or long
+            Covid running on between fasts; ivermectin beside it as an
+            optional add-on, per case, a supportive antiviral and the
+            antiparasitic; and monolaurin and olive leaf only as the much
+            weaker fallback for someone who cannot get valacyclovir or will
+            not take it.
           </li>
           <li>
             <a href="/t3-therapy">T3 therapy</a>, for the person still cold
@@ -410,9 +402,13 @@ export default function LongCovidBasicsPage() {
             immune system can finish its repair work.
           </li>
           <li>
-            <a href="/hgh-therapy">hGH therapy</a> rebuilds tissue at the
-            structural level, added on top of T3 around the third cycle when
-            two cycles of fasting plus T3 were not enough.
+            Regeneration, three to six months of steady reverse dieting with
+            no fasts, rebuilds once the urgent problems are fixed or two
+            cycles were not enough.{" "}
+            <a href="/hgh-therapy">hGH therapy</a> is its optional
+            accelerator, rebuilding tissue at the structural level: hard to
+            obtain, so not required, and in my experience it almost always
+            helps when used correctly.
           </li>
         </ul>
         <p>
@@ -430,8 +426,8 @@ export default function LongCovidBasicsPage() {
         </p>
         <p>
           Once you have completed a cycle (a fast, the refeed and at least a
-          month to recalibrate, a 30-day T3 course, and two weeks before the
-          next fast), the
+          month to recalibrate, a 30-day T3 course if you need one, and two
+          weeks after the last dose before the next fast), the
           standing daily stack for the eating weeks between fasts is on the{" "}
           <Link href="/between-fasts">Between Fasts</Link> page.
         </p>

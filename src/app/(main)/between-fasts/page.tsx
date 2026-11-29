@@ -8,7 +8,7 @@ import ReferencesSection from "@/components/ReferencesSection";
 import { medicalWebPageLd, faqPageLd } from "@/lib/structured-data";
 
 const PAGE_DESCRIPTION =
-  "The standing daily stack you run between protocol cycles: the valacyclovir antiviral backbone, nervous-system and immune support, clot and biofilm clearing, what to reach for during a PEM crash, and the bleeding-risk hard stop.";
+  "The short standing daily stack you run between protocol cycles (L-lysine, nattokinase, magnesium, vitamin D with K2, and valacyclovir for the chronically ill, never during a fast, refeed day 3 at the earliest), when the next fast opens, the optional and per-case extras, what to reach for during a PEM crash, and the bleeding-risk hard stop.";
 
 export const metadata: Metadata = {
   title: "Between Fasts: The Standing Daily Stack Between Protocol Cycles",
@@ -20,22 +20,22 @@ const betweenFastsFaq = [
   {
     question: "What do you take between fasts?",
     answer:
-      "A standing daily stack, not a pre-fast shopping list. It has four working parts: a direct antiviral core (valacyclovir as the backbone, ivermectin as supportive cover plus the primary antiparasitic, lysine and monolaurin as the natural baseline), nervous-system and immune support (PEA, liposomal apigenin, thymus glandular), blood and biofilm clearing (nattokinase, daily), and systemic support (garlic, olive leaf, quercetin, Pyrucet). Artemisinin sits outside the daily stack entirely: it is an optional extra antiviral, added only when stacking against a strongly suspected viral reactivation. Artemisinin and psilocybin are the only two items that are not daily.",
+      "A short standing daily stack, not a pre-fast shopping list: L-lysine, nattokinase, magnesium, and vitamin D with K2. For most people with chronic illness or long Covid, valacyclovir runs beside it (never during a fast, refeed day 3 at the earliest). Nothing else is standing. Everything else on this page is optional or per case: ivermectin (per case, as a supportive antiviral and the antiparasitic), monolaurin and olive leaf (only the much weaker fallback for anyone who cannot get valacyclovir or will not take it), the nervous-system and immune extras (PEA, liposomal apigenin, thymus glandular), the systemic extras (odourless garlic, quercetin, Pyrucet), and artemisinin, an optional extra antiviral added only when stacking against a strongly suspected viral reactivation. Psilocybin is per case with me, in regeneration and the exercise stage.",
   },
   {
     question: "Do you stay on antivirals between fasts?",
     answer:
-      "Yes. Valacyclovir is a standing backbone, not a short course you stop once the refeed ends. It never runs during the fast, dry or water, because it is renally cleared and a water fast still leaves the body systemically dehydrated (the kidneys keep purging water, and electrolytes help but do not fix that). It starts on refeed day 3 at the earliest, after at least two days of eating with heavy rehydration, and from there it keeps running through the refeed, the T3 phase and the stretch before the next cycle (a cycle being a fast, the refeed and at least a month to recalibrate, a 30-day T3 course, and two weeks before the next fast). L-lysine from water day 1, and monolaurin and olive leaf from the first meal, are the cover until it starts. Ivermectin runs alongside it as a secondary supportive antiviral and the primary antiparasitic, and some patients keep it as a crash-only medication rather than a daily one, since the same calming effect that supports it as an antiviral is also the reason it is reached for during a PEM crash. If a prodrome starts, the loading dose is an escalation layered on top of the standing course, not a replacement for it.",
+      "For most people with chronic illness or long Covid, yes. In my experience they benefit from valacyclovir for a long time, for some up to a year, so it is not a short course you stop once the refeed ends. The healthy person on shorter fasts does not need it. It never runs during the fast, dry or water, because it is renally cleared and a water fast still leaves the body systemically dehydrated (the kidneys keep purging water, and electrolytes would not fix that). It stops before every fast and starts again on refeed day 3 at the earliest, after at least two days of eating with heavy rehydration, and from there it keeps running through the refeed, the T3 phase and the stretch before the next cycle (a cycle being a fast, the refeed and at least a month to recalibrate, a 30-day T3 course if you need one, and two weeks before the next fast). On a course of months, kidney and liver numbers are checked every few months. L-lysine from water day 1 is the cover until it starts; monolaurin and olive leaf are only the much weaker fallback for anyone who cannot get valacyclovir or will not take it. Ivermectin is per case, as a supportive antiviral and the antiparasitic, and some patients keep it as a crash-only medication rather than a daily one, since the same calming effect that supports it as an antiviral is also the reason it is reached for during a PEM crash. If a prodrome starts, the valacyclovir amount goes up, set per case, as an escalation on top of the course, not a replacement for it.",
   },
   {
     question: "What can you take during a PEM crash?",
     answer:
-      "The standing stack keeps running unchanged. What changes is dosing on two items already in the picture. Ivermectin is the first lever: its calming effect on the nervous system and on inflammation, already part of why it is in the stack, is often strong enough on its own to pull a crash back, so the dose is raised temporarily. Some patients keep ivermectin as a crash-only medication rather than a daily one. For patients already established on T3 therapy, an acute, temporary increase in the T3 dose is the second tried strategy, set with whoever manages that prescription, never a reason to start T3 early. Artemisinin plays no role here. It is an optional extra antiviral for stacking against suspected viral reactivation, not a crash tool.",
+      "The standing stack keeps running unchanged. What changes is dosing on two items that may already be in your picture. Where ivermectin is part of your case (it is per case, not standing), it is the first lever: its calming effect on the nervous system and on inflammation is often strong enough on its own to pull a crash back, so the dose is raised temporarily, set per case. Some patients keep ivermectin as a crash-only medication rather than a daily one. For patients already established on T3 therapy, an acute, temporary increase in the T3 dose is the second tried strategy, set with whoever manages that prescription, never a reason to start T3 early. Artemisinin plays no role here. It is an optional extra antiviral for stacking against suspected viral reactivation, not a crash tool.",
   },
   {
     question: "Can you take aspirin or ibuprofen on this stack?",
     answer:
-      "Mostly no. Garlic is the one item in this stack that never runs with aspirin: it comes down for the T3 and refeed phases, where low-dose aspirin is a deliberate co-factor. Nattokinase I now run alongside low-dose aspirin (I was overly cautious about that pairing before), and olive leaf is fine with it too. While the anti-platelet items are running you still avoid ibuprofen and other NSAIDs, prescription anticoagulants, bromelain, and high-dose omega-3. Valacyclovir is the explicit carve-out: it is not anti-platelet, it is the standing antiviral backbone, and it keeps running through the refeed and the T3 phase instead of coming down at the boundary.",
+      "Low-dose aspirin, yes, when it is part of the plan, and only ever with a large meal, never on an empty stomach: it is a co-factor once full meals are back in the refeed and on a T3 course, and it pauses for every fast. Nattokinase I now run alongside low-dose aspirin (I was overly cautious about that pairing before), and olive leaf is fine with it too. Odourless garlic is no longer standing; if you run it as an optional extra, it is the one item that never overlaps aspirin (see the note on its entry). Ibuprofen and other NSAIDs, no: while the anti-platelet items are running you avoid them, prescription anticoagulants, bromelain, and high-dose omega-3. Valacyclovir is the explicit carve-out: it is not anti-platelet, and for the chronically ill it keeps running through the refeed and the T3 phase (never during a fast, refeed day 3 at the earliest).",
   },
   {
     question: "Why are there no doses on this page?",
@@ -68,12 +68,14 @@ export default function BetweenFastsPage() {
 
       <KeyTakeaways
         points={[
-          "A cycle is a fast, the refeed and at least a month to recalibrate, a 30-day T3 course, and two weeks before the next fast. This is the standing daily stack for the eating weeks inside and between cycles: from the first days of the refeed, through the T3 course, to the two weeks before the next fast, and across any longer rebuild stretch when fasting pauses. It is not a pre-fast shopping list.",
-          "Valacyclovir is the standing antiviral backbone. It never runs during the fast, dry or water, because it is renally cleared and a water fast still leaves the body dehydrated. It starts on refeed day 3 at the earliest, after two days of eating with heavy rehydration, and then keeps running for months. L-lysine from water day 1, and monolaurin with olive leaf from the first meal, cover the gap. Ivermectin is a secondary supportive antiviral and the primary antiparasitic.",
-          "During a PEM crash, the standing stack keeps running and dosing changes on two items already in it: ivermectin, raised for its calming effect on the nervous system and inflammation, and, for patients already established on T3 therapy, a temporary acute increase set with a clinician. Artemisinin is not a crash tool.",
-          "Almost everything here is daily. Artemisinin is the one exception in the standing stack: an optional extra antiviral, added only when stacking against a strongly suspected viral reactivation, and marginal to the protocol outside that situation. Psilocybin microdosing is the other non-daily item, an optional extra never part of the baseline.",
-          "Food timing is not a detail. Lysine and nattokinase need an empty stomach to work at all, while monolaurin and thymus glandular need food to be tolerated.",
-          "Bleeding risk is still the hard stop: never stack the anti-platelet items with NSAIDs or prescription anticoagulants. Garlic never overlaps low-dose aspirin; nattokinase and olive leaf are fine alongside it. Valacyclovir is the carve-out: it is not anti-platelet, and it keeps running through the refeed and the T3 phase.",
+          "A cycle is a fast, the refeed and at least a month to recalibrate, a 30-day T3 course if you need one, and two weeks before the next fast. This is the standing daily stack for the eating weeks inside and between cycles: from the first days of the refeed, through the T3 course, to the two weeks before the next fast, and across any longer rebuild stretch when fasting pauses. It is not a pre-fast shopping list.",
+          "The standing daily stack is four items: L-lysine, nattokinase, magnesium, and vitamin D with K2. Nothing else is standing. Everything else on this page is optional or per case, and each entry keeps its notes for anyone who runs it.",
+          "For most people with chronic illness or long Covid, valacyclovir keeps running between fasts, in my experience for some up to a year. It never runs during the fast, dry or water, because it is renally cleared and a water fast still leaves the body dehydrated. It stops before every fast and starts again on refeed day 3 at the earliest, after two days of eating with heavy rehydration. On a course of months, kidney and liver numbers every few months. L-lysine from water day 1 covers the gap; monolaurin with olive leaf is only the much weaker fallback. Ivermectin is per case: a supportive antiviral and the antiparasitic.",
+          "The next fast opens two weeks after the last T3 dose. If you skipped T3, allow about a month between fasts of five days or more; after a seven to nine day fast, one month at least and three recommended. In every case your waking temperature is back at your pre-fast baseline and the refeed was quiet.",
+          "During a PEM crash, the standing stack keeps running and dosing changes on two items that may already be in your picture: ivermectin, where it is part of your case, raised for its calming effect on the nervous system and inflammation, and, for patients already established on T3 therapy, a temporary acute increase set with a clinician. Artemisinin is not a crash tool.",
+          "Artemisinin is an optional extra antiviral, added only when stacking against a strongly suspected viral reactivation, and marginal to the protocol outside that situation. Psilocybin is per case with me: in my view an important part of regeneration and the exercise stage, never with methylene blue, and never part of the daily baseline.",
+          "Food timing is not a detail. Lysine and nattokinase need an empty stomach to work at all, while monolaurin and thymus glandular, if you run them, need food to be tolerated.",
+          "Bleeding risk is still the hard stop: never stack the anti-platelet items with NSAIDs or prescription anticoagulants. Low-dose aspirin, where it is part of the plan, is only ever taken with a large meal, never on an empty stomach; nattokinase and olive leaf are fine alongside it, and optional garlic never overlaps it. Valacyclovir is the carve-out: it is not anti-platelet, and it keeps running through the refeed and the T3 phase (never during a fast, refeed day 3 at the earliest).",
           "No doses appear on this page. They are individualized against your own labs and live in the members portal.",
         ]}
       />
@@ -82,8 +84,8 @@ export default function BetweenFastsPage() {
         Most of the protocol is written around the fast. The preparation, the
         fast itself, the water bridge, the refeed, T3: all of it is scheduled
         around a few intense weeks. A cycle, as I run it, is a fast, the refeed
-        and at least a month to recalibrate, a 30-day T3 course, and two weeks
-        before the next fast. Between the first days of the refeed and that next fast
+        and at least a month to recalibrate, a 30-day T3 course if you need
+        one, and two weeks before the next fast. Between the first days of the refeed and that next fast
         there is a stretch of eating weeks, and when fasting pauses for a
         longer rebuild (a regeneration run on hGH, for example) that stretch
         becomes months. This page lives in that stretch.
@@ -156,10 +158,79 @@ export default function BetweenFastsPage() {
         </tbody>
       </table>
 
+      <h2 id="standing-stack">The Short Standing Stack</h2>
+      <div className="guiding-questions box-success">
+        <h3>What Is Standing, and What Is Not</h3>
+        <div className="question-item">
+          <span className="question-label">Standing, daily, between fasts</span>
+          L-lysine, nattokinase, magnesium, and vitamin D with K2. Nothing
+          else is standing. Amounts are set per case.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Plus valacyclovir, for most people with chronic illness or long Covid</span>
+          In my experience they benefit from it for a long time, for some up
+          to a year. It stops before every fast and returns on refeed day 3 at
+          the earliest. The raw ferments run for as long as it does. How long
+          it runs, and when it comes down, is set with me.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Healthy, on shorter fasts, not on valacyclovir</span>
+          Nothing standing; the stack comes back on flare signs.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Everything else on this page: optional or per case</span>
+          Ivermectin, monolaurin and olive leaf (the fallback), PEA, apigenin,
+          thymus glandular, odourless garlic, quercetin, Pyrucet and
+          artemisinin are no longer standing items. Their entries stay below,
+          with their food timing and their cautions, for anyone who runs them
+          as an option or as part of their case. The antiparasitic course
+          (ivermectin based) is an optional add-on, set per case.
+        </div>
+      </div>
+
+      <h2 id="next-fast">When the Next Fast Opens</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style={{ width: "40%" }}>Your situation</th>
+            <th style={{ width: "60%" }}>Earliest next fast</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>You ran a T3 course</td>
+            <td>Two weeks after the last dose</td>
+          </tr>
+          <tr>
+            <td>You skipped T3</td>
+            <td>
+              About a month between fasts of five days or more. Two refeed
+              days for every fasted day is the floor, and it is for the
+              healthy
+            </td>
+          </tr>
+          <tr>
+            <td>After a seven to nine day fast</td>
+            <td>One month at least, three recommended</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        In every case your waking temperature is back at your pre-fast
+        baseline and the refeed was quiet. Do not chase faster cycles: a
+        rushed second cycle can undo the first. Enter the next fast reloaded,
+        never on the back of a low-carbohydrate refeed, and keep the calorie
+        climb going in the meantime.
+      </p>
+
       <h2>The Direct Antiviral Core</h2>
       <p>
         This is the part of the stack that does the actual pathogen work.
-        Everything else supports it.
+        Everything else supports it. Of the four agents below, only L-lysine
+        is in the standing stack, with valacyclovir for most of the
+        chronically ill (never during a fast, refeed day 3 at the earliest);
+        ivermectin is per case and monolaurin is the
+        fallback.
       </p>
 
       <table>
@@ -175,12 +246,13 @@ export default function BetweenFastsPage() {
             <td>
               <strong>Valacyclovir</strong>
               <br />
-              (standing backbone, prescription)
+              (standing for most of the chronically ill, prescription)
             </td>
             <td>
               The lead antiviral. It holds continuous pressure on the
               herpesvirus family that drives reactivation in most chronic
-              illness cases.
+              illness cases. Never during a fast; refeed day 3 at the
+              earliest.
             </td>
             <td>
               With or without food. A small snack or a full glass of water
@@ -192,12 +264,13 @@ export default function BetweenFastsPage() {
             <td>
               <strong>Ivermectin</strong>
               <br />
-              (secondary, prescription)
+              (per case, prescription)
             </td>
             <td>
-              A secondary supportive antiviral and the primary antiparasitic. It
-              calms the nervous system and inflammation and may mildly inhibit
-              viral entry. It is not the lead antiviral.
+              Not a standing item. Per case, a supportive antiviral and the
+              antiparasitic, and the base of the optional antiparasitic
+              course. It calms the nervous system and inflammation and may
+              mildly inhibit viral entry. It is not the lead antiviral.
             </td>
             <td>
               Prescription only. Read the quercetin interaction note further
@@ -208,6 +281,8 @@ export default function BetweenFastsPage() {
           <tr>
             <td>
               <strong>L-Lysine</strong>
+              <br />
+              (standing)
             </td>
             <td>
               Competes with arginine for the transporter herpesviruses depend
@@ -223,10 +298,14 @@ export default function BetweenFastsPage() {
           <tr>
             <td>
               <strong>Monolaurin</strong>
+              <br />
+              (fallback only)
             </td>
             <td>
               Disrupts the lipid envelope of enveloped viruses. A virus with a
-              damaged envelope cannot enter new cells.
+              damaged envelope cannot enter new cells. With olive leaf, it is
+              the stand-in for anyone who cannot get valacyclovir or will not
+              take it: the much weaker alternative, not an equal one.
             </td>
             <td>
               Must be taken with food. It is a concentrated fat-soluble lipid
@@ -252,17 +331,18 @@ export default function BetweenFastsPage() {
           That is obvious for the dry fast. It is also true of the water fast,
           which is the part people get wrong. Water fasting still purges water
           through the kidneys, so the body stays systemically dehydrated even
-          on the water days. Electrolytes help, they do not fix it. So
-          valacyclovir never runs during the fast in either form. This is a
+          on the water days. Electrolytes would not fix it. So valacyclovir
+          never runs during the fast in either form, and it stops before
+          every fast. This is a
           pharmacology boundary, not a preference.
         </div>
         <div className="question-item">
           <span className="question-label">Earliest start: refeed day 3</span>
-          The standing course starts on refeed day 3 at the earliest, after at
-          least two days of eating with heavy rehydration. Food and fluid
-          together are what actually restore the water balance the drug needs
-          in order to clear. Have it in hand before the fast ends so it is
-          ready on that day.
+          The course starts on refeed day 3 at the earliest, never earlier,
+          after at least two days of eating with heavy rehydration, and runs
+          to refeed day 10 at the least. Food and fluid together are what
+          actually restore the water balance the drug needs in order to clear.
+          Have it in hand before the fast ends so it is ready on that day.
         </div>
         <div className="question-item">
           <span className="question-label">
@@ -270,57 +350,62 @@ export default function BetweenFastsPage() {
           </span>
           If your waking temperature was very low going in, kidney function
           may lag behind the rest of the refeed until T3 brings it back, and
-          T3 does not start until at least a month after the fast. There is no hard gate
-          here. It is your own decision, at your own risk. My advice is to
-          wait until refeed day 3 at minimum and stay on L-lysine and
-          monolaurin until you feel ready to start.
+          T3 does not start until at least a month after the fast. Day 3 is
+          the earliest, never earlier; past that there is no hard gate, it is
+          your own decision at your own risk, and my advice is to stay on
+          L-lysine until you feel ready.
         </div>
         <div className="question-item">
           <span className="question-label">
-            L-lysine and monolaurin are the cover, not a placeholder
+            L-lysine is the cover, not a placeholder
           </span>
-          L-lysine comes back on water day 1, the moment water does. Monolaurin
-          and olive leaf come in with the first meal. Those three hold the
-          antiviral line through the water days and the first days of eating,
-          so the gap before valacyclovir starts is covered, not empty.
+          L-lysine comes back on water day 1, the moment water does, for
+          everyone. It holds the antiviral line through the water days and the
+          first days of eating, so the gap before valacyclovir starts is
+          covered, not empty. Monolaurin and olive leaf, from the first meal,
+          are only the fallback for anyone who cannot get valacyclovir or will
+          not take it: the much weaker alternative, not an equal one.
         </div>
         <div className="question-item">
           <span className="question-label">
             The real job is the months between fasts
           </span>
-          The refeed start is the doorway, not the point. Valacyclovir&rsquo;s
-          main work is the daily course through the months of refeeding and
-          regeneration, lowering the burden of reactivated EBV, HSV and
-          shingles while the body rebuilds. Once started it does not stop at
-          the refeed boundary or the T3 boundary. It carries straight into the
-          standing between-fasts course this page describes, with the kefir
-          and kombucha rider alongside it and a kidney panel every few months.
+          The refeed start is the doorway, not the point. For most people with
+          chronic illness or long Covid, valacyclovir&rsquo;s main work is the
+          daily course through the months of refeeding and regeneration, in my
+          experience for some up to a year, lowering the burden of reactivated
+          EBV, HSV and shingles while the body rebuilds. Once started it does
+          not stop at the refeed boundary or the T3 boundary; it stops only
+          before the next fast. It carries straight into the between-fasts
+          course this page describes, with the raw ferment rider alongside it
+          and kidney and liver numbers every few months.
         </div>
         <div className="question-item">
           <span className="question-label">
             A prodrome is an escalation on top, not a switch
           </span>
           Tingling, burning or itching at an old outbreak site means replication
-          has already started. The loading dose for a prodrome is layered on top
-          of the standing course, not substituted for it, and only once that
-          course is running. A prodrome on refeed day 1 or 2, before the course
-          has started, is your decision: if you feel rehydrated you can start
-          early, knowing why the drug is not advised during the water fast.
-          See <Link href="/viral-reactivation">Viral Reactivation</Link> for
-          the full prodrome decision tree.
+          has already started. The valacyclovir amount goes up, set per case,
+          layered on top of the course, not substituted for it, and only once
+          that course is running. A prodrome on refeed day 1 or 2 does not
+          move the start: valacyclovir still waits for refeed day 3 at the
+          earliest, and L-lysine holds the line until then. See{" "}
+          <Link href="/viral-reactivation">Viral Reactivation</Link> for the
+          full prodrome decision tree.
         </div>
         <div className="question-item">
           <span className="question-label">
-            A prodrome during the fast is a different call entirely
+            A flare during the fast is a different call entirely
           </span>
-          If a prodrome arrives while you are still fasting, dry or water,
-          there is no course to escalate and no rehydrated body to clear the
-          drug with. That case ends the fast, in order: convert to water if
-          you are dry, sodium kept low, L-lysine at once, break the fast once
-          you are rehydrated, monolaurin and olive leaf with the first
-          calories, and valacyclovir on the standing rule above. A prodrome
-          that repeats every cycle means the fast needs restructuring rather
-          than a bigger rescue: a water-first lead-in, with one condition, at
+          If a flare arrives while you are still fasting, dry or water, there
+          is no course to escalate and no rehydrated body to clear the drug
+          with. A mild flare is not a reason to stop: stopping breaks the whole
+          cycle of healing, so you finish the fast and the response comes in
+          the refeed, with L-lysine on water day 1 and valacyclovir on the
+          rule above. A flare that feels really bad is handled like anything
+          else that feels really bad in a fast: break it. A flare that repeats
+          every cycle means the fast needs restructuring rather than a bigger
+          rescue: per case, a water-first lead-in, with one condition, at
           least 3 L of water a day with sodium kept low (a pinch of normal
           salt plus potassium salt, no more) while the drug is held. See{" "}
           <Link href="/viral-reactivation">Viral Reactivation</Link> for the
@@ -339,10 +424,11 @@ export default function BetweenFastsPage() {
         </p>
         <h4>What to do</h4>
         <p>
-          Start raw kefir daily from the first day of the standing course. Once
-          kefir is comfortably tolerated, layer in raw kombucha. This rider runs
-          for the entire length of the standing course. Treat it as part of the
-          antiviral protocol, not as a nice extra.
+          Start raw kefir daily once cooked food is in. If dairy is a problem, kefir comes out and water kefir,
+          kombucha or kimchi take its place. Once kefir is comfortably
+          tolerated, layer in raw kombucha. All of them raw, never
+          pasteurized. This rider runs for as long as valacyclovir does. Treat
+          it as part of the antiviral protocol, not as a nice extra.
         </p>
       </div>
 
@@ -350,14 +436,16 @@ export default function BetweenFastsPage() {
       <p>
         The second layer targets the part of chronic illness that is not
         pathogen load: the glial and mast-cell overreaction, the wired-and-tired
-        nervous system, and the depleted immune baseline.
+        nervous system, and the depleted immune baseline. None of this layer
+        is standing any more. PEA, apigenin and thymus glandular are optional,
+        per case, and stay here with their notes for anyone who runs them.
       </p>
 
       <div className="guiding-questions box-info">
-        <h3>The Neuro-Immune Layer</h3>
+        <h3>The Neuro-Immune Layer (Optional, Per Case)</h3>
         <div className="question-item">
           <span className="question-label">Ultramicronized PEA</span>
-          Palmitoylethanolamide is in the stack to dampen hyper-reactive
+          Palmitoylethanolamide is an option to dampen hyper-reactive
           microglial and mast-cell flares. A systematic review of 47 human
           randomized controlled trials found consistent clinical benefit for
           pain and general wellbeing, with mast-cell and microglial damping
@@ -410,6 +498,17 @@ export default function BetweenFastsPage() {
           enzyme is spent digesting meal protein and never reaches the
           bloodstream at all. With food it is not a smaller effect. It is a
           wasted dose.
+        </div>
+      </div>
+
+      <div className="guiding-questions box-info">
+        <h3>Magnesium, and Vitamin D with K2 (Daily)</h3>
+        <div className="question-item">
+          <span className="question-label">The other two standing items</span>
+          With L-lysine and nattokinase, these complete the short daily
+          stack. It is the same core the foundational floor runs for people
+          who cannot fast yet. The forms and amounts are set per case and sit
+          on your sheet in the members portal.
         </div>
       </div>
 
@@ -476,8 +575,9 @@ export default function BetweenFastsPage() {
         the baseline while the crash passes.
       </p>
       <p>
-        What does change is dosing on two items already in the picture:
-        ivermectin, and, for some patients, T3. Artemisinin is not part of
+        What does change is dosing on two items that may already be in your
+        picture: ivermectin, where it is part of your case, and, for some
+        patients, T3. Artemisinin is not part of
         crash management. It is an optional extra antiviral for stacking
         against suspected reactivation, covered above.
       </p>
@@ -486,9 +586,9 @@ export default function BetweenFastsPage() {
         <h3>Ivermectin: The First Lever</h3>
         <div className="question-item">
           <span className="question-label">Why ivermectin works here</span>
-          Ivermectin is already in the standing stack as a supportive
-          antiviral, where it calms the nervous system and inflammation and may
-          mildly inhibit viral entry. In my clinical experience, that same
+          Ivermectin is not a standing item; it is per case. Where it is part
+          of your case as a supportive antiviral, it calms the nervous system
+          and inflammation and may mildly inhibit viral entry. In my clinical experience, that same
           calming and anti-inflammatory effect is powerful enough that raising
           the dose is often what pulls someone out of a crash.
           Some patients keep ivermectin as a crash-only medication rather than
@@ -541,12 +641,14 @@ export default function BetweenFastsPage() {
 
       <h2>Systemic Support</h2>
       <p>
-        The last daily layer is broad cover: antimicrobial breadth, mast-cell
-        stability, and mitochondrial energy.
+        The last layer is broad cover: antimicrobial breadth, mast-cell
+        stability, and mitochondrial energy. It is no longer standing.
+        Garlic, olive leaf, quercetin and Pyrucet are optional, per case, and
+        stay here with their notes for anyone who runs them.
       </p>
 
       <div className="guiding-questions box-info">
-        <h3>The Systemic Layer</h3>
+        <h3>The Systemic Layer (Optional, Per Case)</h3>
         <div className="question-item">
           <span className="question-label">Garlic (odorless)</span>
           Broad antimicrobial defense. Allicin, the active compound, reacts with
@@ -557,13 +659,22 @@ export default function BetweenFastsPage() {
           antibacterial, antifungal and antiparasitic breadth. It is not cited
           here as antiviral efficacy, and garlic is not doing the antiviral work
           in this stack. Valacyclovir is.
+          <br />
+          <em>
+            A note if you run it: garlic is the one item that never overlaps
+            low-dose aspirin. It comes down when aspirin starts (in the refeed
+            once full meals are back, and on a T3 course, aspirin only ever
+            with a large meal), and nattokinase and olive leaf can stay on.
+          </em>
         </div>
         <div className="question-item">
           <span className="question-label">Olive leaf extract</span>
           A plant-derived antimicrobial. It sits alongside garlic as background
           pressure, not as a primary agent. In my clinical experience it helps
-          interrupt viral replication loops, which is why it is in the stack,
-          and no trial evidence is being claimed for that.
+          interrupt viral replication loops, which is why I keep it as an
+          option, and no trial evidence is being claimed for that. With
+          monolaurin, it is also the fallback for anyone who cannot get
+          valacyclovir or will not take it: the much weaker alternative.
         </div>
         <div className="question-item">
           <span className="question-label">Quercetin</span>
@@ -604,20 +715,32 @@ export default function BetweenFastsPage() {
         </div>
       </div>
 
-      <h2>Psilocybin Microdosing: Optional, Not Baseline</h2>
+      <h2>Psilocybin: Per Case, Not Baseline</h2>
       <p>
-        Psilocybin microdosing appears in the protocol as an explicitly optional
-        extra. It is deliberately excluded from the daily baseline. Nobody needs
-        it to run this stack correctly, and leaving it out costs you nothing.
+        Psilocybin is per case, with me, and it is deliberately excluded from
+        the daily baseline. In my view it is an important part of the exercise
+        stage, for nerve regrowth, and it can already be used in
+        regeneration, where I also use it for insulin sensitivity. It comes
+        in only after the metabolism is restored enough, and it is never
+        self-started.
       </p>
 
       <div className="guiding-questions box-danger">
-        <h3>If You Choose To Use It</h3>
+        <h3>If It Is Part of Your Case</h3>
         <div className="question-item">
           <span className="question-label">What it is there for</span>
-          The rationale is neuroplasticity: giving a nervous system locked in a
-          chronic-illness pattern a window in which it can form new ones. Run in
-          cycles with scheduled off days rather than continuously.
+          The rationale is neuroplasticity and nerve regrowth: giving a
+          nervous system locked in a chronic-illness pattern a window in which
+          it can form new ones. How it is run, and how often, is set per case;
+          no schedule is published here.
+        </div>
+        <div className="question-item">
+          <span className="question-label">With cyproheptadine: an experimental pairing</span>
+          A specific, experimental approach of mine. The two work against each
+          other on paper, but in my experience the pairing lowers stress in
+          the body and supports nerve growth, and it may blunt the psychedelic
+          effect, which for many people is a plus. It is discussed with me,
+          never self-started.
         </div>
         <div className="question-item">
           <span className="question-label">
@@ -650,16 +773,18 @@ export default function BetweenFastsPage() {
       <div className="guiding-questions box-danger">
         <h3>Bleeding Risk: The Hard Stop On This Stack</h3>
         <p>
-          Nattokinase and garlic are anti-platelet. Individually the effect is
-          modest. Stacked daily it is real, and it compounds with anything else
-          that thins the blood. Olive leaf is mildly anti-platelet as well. I
-          used to keep all of them away from aspirin; I have relaxed that.
-          Nattokinase and olive leaf run alongside low-dose aspirin without
-          issue. Garlic is the one that still never does.
+          Nattokinase (standing) and garlic (optional) are anti-platelet.
+          Individually the effect is modest. Stacked daily it is real, and it
+          compounds with anything else that thins the blood. Olive leaf is
+          mildly anti-platelet as well. I used to keep all of them away from
+          aspirin; I have relaxed that. Nattokinase and olive leaf run
+          alongside low-dose aspirin without issue (aspirin only ever with a
+          large meal, never on an empty stomach). Garlic, if you run it, is
+          the one that still never does.
         </p>
         <h4>While the anti-platelet items are running, completely avoid</h4>
         <ul>
-          <li>Aspirin (garlic only: nattokinase and olive leaf may run with low-dose aspirin)</li>
+          <li>Aspirin with garlic (nattokinase and olive leaf may run with low-dose aspirin, taken only ever with a large meal)</li>
           <li>Ibuprofen and other NSAIDs</li>
           <li>Prescription anticoagulants</li>
           <li>Bromelain</li>
@@ -670,24 +795,28 @@ export default function BetweenFastsPage() {
         </ul>
         <h4>The phase boundary</h4>
         <p>
-          The phase boundary applies to garlic: it does not overlap the T3 and
-          refeed phases, where low-dose aspirin is a deliberate co-factor, and
-          it comes down first when a refeed or <Link href="/t3-therapy">T3
-          therapy</Link> starts. Nattokinase and olive leaf stay on through
-          both phases if you are running them.
+          With garlic no longer standing, there is no standing phase boundary.
+          The boundary is now just the note on the garlic entry above: if you
+          run garlic as an optional extra, it does not overlap the refeed and{" "}
+          <Link href="/t3-therapy">T3 therapy</Link>, where low-dose aspirin
+          (only ever with a large meal) is a deliberate co-factor, and it comes
+          down first when either starts. Nattokinase and olive leaf stay on
+          through both phases if you are running them.
         </p>
         <p>
           Valacyclovir is the explicit carve-out and it does not come down here.
-          It is the standing antiviral backbone, it is not anti-platelet, and it
-          keeps running straight through the refeed and the T3 phase. The refeed
-          is the consolidation window, the stretch when viral reactivation is
-          most likely, which is exactly why the backbone joins on refeed day 3
-          and stays on through it.
+          For the chronically ill it is the core antiviral, it is not
+          anti-platelet, and it keeps running straight through the refeed and
+          the T3 phase. The refeed is the consolidation window, the stretch
+          when viral reactivation is most likely, which is exactly why it
+          joins on refeed day 3 (never earlier, never during a fast) and stays
+          on through it.
         </p>
         <h4>Routine monitoring</h4>
         <p>
           Pull liver enzymes (ALT and AST) and kidney function (BUN and
-          creatinine) every few months while the standing course is running. The
+          creatinine) every few months while the valacyclovir course is
+          running. The
           point is to confirm the body is clearing the full stack cleanly, and
           to catch a trend early rather than a crisis late. Valacyclovir in
           particular is renally cleared, which makes kidney monitoring

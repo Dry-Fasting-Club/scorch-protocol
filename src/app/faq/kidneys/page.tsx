@@ -38,7 +38,7 @@ const faqItems = [
   },
   {
     question: "Why does my lower back ache (kidney area) during the fast?",
-    answer: "This is common and usually represents filtration strain or filtration pressure. The kidneys are processing a heavy load of metabolic waste (autophagy debris) with very little fluid, causing temporary congestion in the tubules. It typically feels like a dull, heavy ache rather than a sharp, stabbing pain. Mild aches are common. Severe, sharp pain (colic) suggests a stone or blockage and requires breaking the fast.",
+    answer: "This is common and usually represents filtration strain or filtration pressure. The kidneys are processing a heavy load of metabolic waste (autophagy debris) with very little fluid, causing temporary congestion in the tubules. It typically feels like a dull, heavy ache rather than a sharp, stabbing pain. Mild aches are common. Severe, sharp pain (colic) that walking and belly massage do not ease suggests a stone or blockage and requires breaking the fast.",
   },
   {
     question: "Is dry fasting better than water fasting for the kidneys?",
@@ -46,11 +46,11 @@ const faqItems = [
   },
   {
     question: "How do I wake up my kidneys safely?",
-    answer: "Do not chug water. Your kidneys have been in hibernate mode (high ADH) and are tightly constricted. Hitting them suddenly with liter-sized volumes can cause washout shock, cramping, and potential cellular damage. Start with plain water, room temperature, in small sips: about a cup (200 to 250 ml) an hour, 1 litre at most over the first 4 hours. Once you are urinating normally, kompot (a weak unsweetened fruit infusion) joins at the same pace; coconut water waits for day 2. The first urine may take 4 to 8 hours to appear as the body sponges up the first litre to rehydrate blood and brain before allowing urination.",
+    answer: "Do not chug water. Your kidneys have been in hibernate mode (high ADH) and are tightly constricted. Hitting them suddenly with liter-sized volumes can cause washout shock, cramping, and potential cellular damage. Start with plain water, room temperature, in small sips: about a cup (200 to 250 ml) an hour, 1 litre at most over the first 4 hours. Once you are urinating normally, kompot (a weak unsweetened fruit infusion) joins at the same pace; coconut water waits for day 2. This is the ladder after a practice fast that goes straight to the refeed. After the five-day dry fast, the five water days come first (water only, no kompot), and refeed day 1 then starts at kompot. The first urine may take 4 to 8 hours to appear as the body sponges up the first litre to rehydrate blood and brain before allowing urination.",
   },
   {
     question: "Will dehydration cause kidney stones?",
-    answer: "Chronic dehydration causes stones. Acute therapeutic dehydration (dry fasting) usually does not, provided you refeed correctly. The study observed 0 cases of acute stone formation in 3-day dry fasts. However, the high acidity (acidotic crisis) could theoretically precipitate uric acid stones in susceptible individuals. What protects you is the refeed ladder: plain water first, about a cup an hour and 1 litre at most over the first 4 hours, then kompot once you are urinating normally, so the urine is flowing again before anything heavier goes in.",
+    answer: "Chronic dehydration causes stones. Acute therapeutic dehydration (dry fasting) usually does not, provided you refeed correctly. The study observed 0 cases of acute stone formation in 3-day dry fasts. However, the high acidity (acidotic crisis) could theoretically precipitate uric acid stones in susceptible individuals. What protects you is the refeed ladder: plain water first, about a cup an hour and 1 litre at most over the first 4 hours, then kompot once you are urinating normally, so the urine is flowing again before anything heavier goes in. After the five-day dry fast, the five water days do that job first, and refeed day 1 then starts at kompot.",
   },
 ];
 
@@ -293,8 +293,8 @@ export default function KidneysPage() {
             The &ldquo;Renal Blood Flow&rdquo; is redistributed. While the
             overall volume drops, the <em>concentration</em> of toxins passing
             through the tubules increases. Mild aches are common. Severe, sharp
-            pain (colic) suggests a stone or blockage and requires breaking the
-            fast.
+            pain (colic) that walking and belly massage do not ease suggests a
+            stone or blockage and requires breaking the fast.
           </div>
         </div>
 
@@ -343,6 +343,10 @@ export default function KidneysPage() {
             water waits for day 2.
             <br />- <strong>Rate:</strong> About a cup (200 to 250 ml) an hour,
             1 litre at most over the first 4 hours. No gulping.
+            <br />
+            This is the ladder after a practice fast that goes straight to the
+            refeed. After the five-day dry fast, the five water days come first
+            (water only, no kompot), and refeed day 1 then starts at kompot.
             <br />- <strong>First Urine:</strong> May take 4 to 8 hours to
             appear. This is normal. The body sponges up the first litre of water
             to rehydrate the blood and brain before it lets you pee.
@@ -371,7 +375,9 @@ export default function KidneysPage() {
             susceptible individuals. What protects you is the refeed ladder:
             plain water first, about a cup an hour and 1 litre at most over the
             first 4 hours, then kompot once you are urinating normally, so the
-            urine is flowing again before anything heavier goes in.
+            urine is flowing again before anything heavier goes in. After the
+            five-day dry fast, the five water days do that job first, and
+            refeed day 1 then starts at kompot.
           </div>
         </div>
 

@@ -32,7 +32,7 @@ const faqItems = [
   },
   {
     question: "Why is the refeeding phase so dangerous?",
-    answer: "When you have not eaten for days, your body is very sensitive. Eating the wrong foods (heavy fats, meat, too many carbs at once, or nuts) too early can cause swelling, kidney stress, or refeeding syndrome. Following the 7-day protocol ensures your body heals correctly. Long-term carnivore dieters may have particular trouble with the refeed phase because they have lost the ability to utilize carbohydrates.",
+    answer: "When you have not eaten for days, your body is very sensitive. Eating the wrong foods (heavy fats, meat, too many carbs at once, or nuts) too early can cause swelling, kidney stress, or refeeding syndrome. Following the refeed protocol, which lasts at least as long as the fast and treats days 1 to 14 as the consolidation window, helps your body heal correctly. Long-term carnivore dieters may have particular trouble with the refeed phase because they have lost the ability to utilize carbohydrates.",
   },
   {
     question: "What if I lose too much weight?",
@@ -40,7 +40,7 @@ const faqItems = [
   },
   {
     question: "Why do I need hGH therapy?",
-    answer: "Growth Hormone (hGH) is the signal that tells your body to rebuild. It helps build new, healthy cells and improves the immune system. hGH therapy is not necessary for everyone. It enters around the third cycle, as an add-on to T3, when two cycles of fasting plus T3 were not enough (insulin resistance where food is not tolerated, extreme muscle loss, very bad sleep), and once started it runs for at least three to six months. Many chronic illnesses are associated with low hGH pituitary secretion. hGH is the preferred base (it is the actual hormone, so it needs nothing from your body, puts the least strain on the system, and gives the most benefit). If hGH is hard to access, CJC-1295 and Ipamorelin can be tried to help wake up your own pituitary, as an awakening aid rather than a full replacement.",
+    answer: "Growth Hormone (hGH) is the signal that tells your body to rebuild. It helps build new, healthy cells and improves the immune system. hGH therapy is not necessary for everyone. It is the optional accelerator in regeneration, the three to six months of steady reverse dieting with no fasts that follow once the urgent problems are fixed or two full cycles were not enough. It is for the body that cannot enter regeneration on its own (food still not tolerated, extreme muscle loss, very bad sleep), and if used it runs three to six months. It is hard to obtain, so it is not a required step, but in my experience it almost always helps when used correctly; hGH beside a T3 course is per case. Many chronic illnesses are associated with low hGH pituitary secretion. When it is used, hGH is the base (it is the actual hormone, so it needs nothing from your body, puts the least strain on the system, and gives the most benefit). CJC-1295 with Ipamorelin is no longer part of the protocol.",
   },
   {
     question: "Can I drink water during a dry fast?",
@@ -52,7 +52,7 @@ const faqItems = [
   },
   {
     question: "How long does the whole protocol take?",
-    answer: "The fast may only last a few days, but full recovery including refeeding, metabolic reconstruction, and hormone therapy can take 6 to 12 months. Healing deep, chronic issues is a marathon, not a sprint. The unit is the cycle: a fast, the refeed and at least a month to recalibrate, a 30-day T3 course, and two weeks before the next fast. Sometimes symptoms may indicate that additional cycles are necessary.",
+    answer: "The fast may only last a few days, but full recovery including refeeding, metabolic reconstruction, and hormone therapy can take 6 to 12 months. Healing deep, chronic issues is a marathon, not a sprint. The unit is the cycle: a fast, the refeed and at least a month to recalibrate, a 30-day T3 course with its taper, and two weeks off after the last dose before the next fast. Sometimes symptoms may indicate that additional cycles are necessary. Regeneration, three to six months with no fasts, follows once the urgent problems are fixed or two full cycles were not enough.",
   },
   {
     question: "Where do I get slow-release T3, peptides, or hGH?",
@@ -126,8 +126,10 @@ export default function GeneralQuestionsPage() {
           When you haven&rsquo;t eaten for days, your body is very sensitive.
           If you eat the wrong foods (like heavy fats meat, too much carbs at
           once, or nuts) too early, you can cause swelling, kidney stress, or
-          &ldquo;refeeding syndrome.&rdquo; Following the 7-day protocol
-          ensures your body heals correctly. Long-term carnivore dieters may
+          &ldquo;refeeding syndrome.&rdquo; Following the refeed protocol,
+          which lasts at least as long as the fast and treats days 1 to 14 as
+          the consolidation window, helps your body heal correctly. Long-term
+          carnivore dieters may
           have trouble with the refeed phase because they have lost the ability
           to utilize carbs.
         </p>
@@ -150,12 +152,16 @@ export default function GeneralQuestionsPage() {
           Growth Hormone (hGH) is the signal that tells your body to
           &ldquo;rebuild.&rdquo; hGH helps build new, healthy cells and
           improves your immune system. hGH therapy is not necessary for
-          everyone. It enters around the third cycle, as an add-on to T3, when
-          two cycles of fasting plus T3 were not enough: insulin resistance
-          where food is not tolerated, extreme muscle loss, very bad sleep.
-          Once started it runs for at least three to six months, and it can be
-          extremely helpful considering many chronic illnesses are associated
-          with low hGH pituitary secretion.
+          everyone. It is the optional accelerator in regeneration, the three
+          to six months of steady reverse dieting with no fasts that follow
+          once the urgent problems are fixed or two full cycles were not
+          enough. It is for the body that cannot enter regeneration on its
+          own: food still not tolerated, extreme muscle loss, very bad sleep.
+          If used it runs three to six months; hGH beside a T3 course is per
+          case. It is hard to obtain, so it is not a required step, but in my
+          experience it almost always helps when used correctly, considering
+          many chronic illnesses are associated with low hGH pituitary
+          secretion.
         </p>
         <HghAccessNote />
 
@@ -194,8 +200,11 @@ export default function GeneralQuestionsPage() {
           hormone therapy) can take <strong>6 to 12 months</strong>. Healing
           deep, chronic issues is a marathon, not a sprint. The unit is the
           cycle: a fast, the refeed and at least a month to recalibrate, a
-          30-day T3 course, and two weeks before the next fast. Sometimes your symptoms
-          may indicate extra cycles being necessary.
+          30-day T3 course with its taper, and two weeks off after the last
+          dose before the next fast. Sometimes your symptoms may indicate extra
+          cycles being necessary. Regeneration, three to six months with no
+          fasts, follows once the urgent problems are fixed or two full cycles
+          were not enough.
         </p>
 
         <h3>11. Where do I get slow-release T3, peptides, or hGH?</h3>

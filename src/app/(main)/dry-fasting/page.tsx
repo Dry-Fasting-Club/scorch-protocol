@@ -24,7 +24,7 @@ const dryFastStages = `graph LR
   D1 --> D2["Day 2<br/>Acidosis onset<br/>Ketones ramping<br/>Hunger fades"]
   D2 --> D3["Day 3<br/>ACIDOTIC CRISIS<br/>pH 7.40 → 7.34<br/>Parasympathetic flip<br/>The hard wall"]
   D3 --> D4["Day 4-5<br/>Deep repair phase<br/>Healing fever<br/>Mental clarity<br/>Stem cells active"]
-  D4 --> D7["Day 7-9 (extension)<br/>2nd ACIDOTIC CRISIS<br/>pH drops further<br/>Only once 5 days is very comfortable"]
+  D4 --> D7["Day 7-9 (extension)<br/>2nd ACIDOTIC CRISIS<br/>pH drops further<br/>Per case with me, not at home"]
 
   style D0 fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#cbd5e1
   style D1 fill:#713f12,stroke:#eab308,stroke-width:2px,color:#fde047
@@ -41,14 +41,14 @@ export default function DryFastingPage() {
       <StarterKitCallout />
 
       <KeyTakeaways points={[
-        "The fast is the push out of the stuck state: a short, deliberate stress that clears damaged cells and mitochondria and takes away the growth signal that keeps sick cells defending. Deeper fasts go deeper and may bring results faster, but they demand a stricter refeed and more care; how far is set with me, and five days dry is the cap at home because five days is still safe there. Once you are very comfortable with five you can extend a little; some people get their best results from seven to nine days.",
-        "Build up gradually: start with 36 hours, then 72 hours, then 5 days dry. Do not jump straight to a long fast.",
-        "The full protocol is 5 days dry followed by 5 days water (not food). Never reverse that order.",
+        "The fast is the push out of the stuck state: a short, deliberate stress that clears damaged cells and mitochondria and takes away the growth signal that keeps sick cells defending. Deeper fasts go deeper and may bring results faster, but they demand a stricter refeed and more care; how far is set with me, and five days dry is the cap at home because five days is still safe there. Anything past five days is per case with me, not a home fast; some people get their best results from seven to nine days, once five is very comfortable.",
+        "Build up gradually: start with 36 hours, then 72 hours, then 5 days dry. Do not jump straight to a long fast. The 36-hour and 72-hour rungs go straight to the refeed, with no water days and no T3 course after them.",
+        "The full protocol is 5 days dry followed by 5 days water (not food). Never reverse that order. A soft dry fast (showers and brushing, nothing swallowed) is acceptable under three days; past the three-day mark it is a hard dry fast, with no water contact at all.",
         "Day 3 is the hard wall (acidotic crisis). Days 4 to 5 are where deep repair and stem cell activity happen.",
-        "Feeling worse mid-fast: go on walks, do massages, move the whole system. If it starts to feel really bad, or the pain is excruciating, break the fast. While heart rate, temperature, blood pressure and urination look fine, you can continue.",
-        "Stop immediately if your resting heart rate stays above 120 bpm, you have had no urine for 24 hours, you faint or nearly faint, you feel confused or get blurry vision, or you have severe chest pain (and get help); strong kidney pain that does not ease with walking and belly massage, new swelling of your legs or face, or a fever around 38.0°C (100.4°F) means stop and assess, not an automatic end.",
+        "Feeling worse mid-fast: go on walks, do massages, move the whole system. If it starts to feel really bad, or the pain is excruciating, break the fast. While heart rate, blood pressure and urination look fine, you can continue.",
+        "Stop if your resting heart rate stays above 120 bpm or falls under 40, your top blood pressure number goes under 80 or over 180 or drops more than 30 on standing, you have had no urine for 24 hours, you faint or get very dizzy, you feel confused or get blurry vision, you have severe chest pain (and get help), new swelling of your legs or face, or strong kidney pain that does not ease with walking and belly massage. Weight and temperature are tracked but are not stop rules, and a mild viral flare is not a reason to stop.",
         "A cycle is a fast, the refeed and at least a month to recalibrate, and, if the refeed shows a metabolic slowdown, a 30-day T3 course. The next fast opens two weeks after the T3 course ends. Fast first, always; T3 before the fast is only for the person fasting has already failed.",
-        "Refeeding starts with plain water, about a cup an hour for the first four hours, then kompot. Coconut water waits for day 2. Eating too much too fast is dangerous.",
+        "After the full block (five dry days, then five water days), refeeding starts at kompot, because the water days have already rehydrated you, and the plant-first pace is the default for the chronically ill. After a practice fast with no water days, it starts with plain water, about a cup an hour for the first four hours, then kompot; coconut water waits for day 2. Eating too much too fast is dangerous.",
         "No T3 during the fast. You finish the dry and water fast clean, keep antiviral coverage running through the refeed, and T3 therapy only begins at least a month after the fast ends.",
       ]} />
 
@@ -59,9 +59,11 @@ export default function DryFastingPage() {
         <h3>Pre-Fast Checklist</h3>
         <div className="question-item">
           <span className="question-label">Hard Stops:</span>
-          Do <strong>NOT</strong> start if you are pregnant, have active
-          cancer, active kidney or heart disease, are underweight (BMI under
-          18), have a current acute infection, or are on diuretics. These are
+          Do <strong>NOT</strong> start if you are pregnant or breastfeeding,
+          under 18, have type 1 diabetes, active cancer, active kidney or
+          heart disease or a significant arrhythmia, are underweight (BMI under 18.5) or have an eating
+          disorder, have a current acute infection, or are still on diuretics
+          (they are weaned off with your prescriber first). These are
           absolute contraindications, not suggestions. With active cancer,
           any multi-day dry fast is out; short dry fasts, or water fasts
           alongside treatment where your oncology team allows them, are case
@@ -82,8 +84,9 @@ export default function DryFastingPage() {
           <ul>
             <li>
               <em>Plant-based path (gold standard, the default):</em> A whole-food,
-              salt/oil/sugar-free taper over your final weeks, finishing on raw
-              and steamed vegetables. It heals deeper and gets you closest to
+              salt/oil/sugar-free taper over the final days (from two weeks
+              out if you can, from five days out at the latest), finishing on
+              raw and steamed vegetables and a juice-only last day. It heals deeper and gets you closest to
               fully healed, but it asks for precision.
             </li>
             <li>
@@ -148,8 +151,14 @@ export default function DryFastingPage() {
       </table>
       <p>
         <em>
-          Between the build-up fasts: wait a week or so while eating normally
-          before the next step up. Once you are running the full protocol, the
+          Between the build-up fasts: recover fully with 5 to 10 days of
+          normal eating before the next step up. You have cleared a rung when
+          your waking temperature and pulse are back at your own baseline, you
+          are eating normally, and you feel at least as good as before it; a
+          rung you cleared in the past year counts. The 36-hour and 72-hour
+          rungs go straight to the refeed, with no water days after them, and
+          there is no T3 course after a rung: the T3 decision is read after
+          the main fast only. Once you are running the full protocol, the
           rhythm is a cycle: a fast, the refeed and at least a month to
           recalibrate, and, if the refeed shows a metabolic slowdown, a 30-day
           T3 course, with the next fast opening two weeks after the T3 course
@@ -162,8 +171,10 @@ export default function DryFastingPage() {
         <p>
           I cap the Scorch Protocol at five days dry because five days is still
           safe to do at home, and it does get a bit difficult by then. Once you
-          are very comfortable with five, you can try to extend it a little
-          longer. Some people get their best results from a seven-to-nine-day
+          are very comfortable with five, going longer is a case-by-case call
+          with me, and never a home fast: anything past five days dry,
+          including a nine-day fast at a supervised retreat, is set per case.
+          Some people get their best results from a seven-to-nine-day
           fast. In my observation the deeper fasts clear more of the allergic
           and autoimmune load, and they demand a stricter refeed and more care;
           how far you go is set with me. The margin
@@ -206,7 +217,7 @@ export default function DryFastingPage() {
       <div style={{ margin: "1.5rem 0" }}>
         <MermaidCharts charts={[dryFastStages]} />
         <p style={{ fontSize: "0.9rem", color: "#888", marginTop: "0.5rem", fontStyle: "italic", textAlign: "center" }}>
-          The full arc of a dry fast. Day 3 is the hard wall (acidotic crisis); Days 4 to 5 are where the deep repair lives. Five days is the cap I set because it is still safe at home; days 7 to 9 are the extension some people reach once five days is very comfortable (see How Deep above).
+          The full arc of a dry fast. Day 3 is the hard wall (acidotic crisis); Days 4 to 5 are where the deep repair lives. Five days is the cap I set because it is still safe at home; days 7 to 9 are the extension some people reach once five days is very comfortable, set with me case by case and never at home (see How Deep above).
         </p>
       </div>
 
@@ -243,8 +254,16 @@ export default function DryFastingPage() {
           brushing, and light stretching.
         </li>
         <li>
-          <strong>Tracking:</strong> Watch your weight (you will lose 1 to 2 lbs
-          per day), heart rate, and the coating on your tongue.
+          <strong>Soft or Hard:</strong> A soft dry fast (showers, brushing
+          and rinsing, nothing swallowed) is acceptable for fasts under three
+          days. Once a fast passes the three-day mark it is a hard dry fast:
+          no showers, no tooth brushing, no water contact.
+        </li>
+        <li>
+          <strong>Tracking:</strong> Every day, watch your weight (you will
+          lose 1 to 2 lbs per day), heart rate, blood pressure, temperature,
+          urine, and the coating on your tongue. Weight and temperature are
+          tracked, not stop rules.
         </li>
       </ul>
 
@@ -258,32 +277,47 @@ export default function DryFastingPage() {
           <a href="/tips-and-tricks">Tips and Tricks</a> page are the ones I
           reach for first. The rule from there is simple. If it starts to feel
           really bad, break the fast. If the pain is excruciating, break the
-          fast. As long as you are tracking heart rate, temperature, blood
-          pressure and urination and they look fine, you can continue. The red
-          flags below override all of this: when to stop, and when to stop
-          and assess.
+          fast. As long as you are tracking heart rate, blood pressure and
+          urination and they look fine, you can continue; your weight and
+          temperature are tracked too, but on their own they are not reasons
+          to stop. The red flags below override all of this: when to stop,
+          and when to stop and assess.
+        </p>
+        <p>
+          One pattern is different: no second wind by day 3, only complete
+          exhaustion. In my experience that is a clue the thyroid system is not
+          working. Stop, and consider T3 with me.
         </p>
       </div>
 
       <div className="guiding-questions box-danger">
         <h3>When to Stop, and When to Stop and Assess</h3>
         <ul>
-          <li>Resting heart rate sustained above 120 bpm</li>
+          <li>Resting heart rate sustained above 120 bpm, or under 40</li>
+          <li>
+            Top blood pressure number under 80 or over 180, or a drop of more
+            than 30 on standing
+          </li>
           <li>Feeling very dizzy or fainting</li>
           <li>Feeling confused or having blurry vision</li>
           <li>No urine for 24 hours</li>
           <li>Severe chest pain: stop and get help</li>
           <li>
             Strong kidney pain that does not ease with walking and belly
-            massage: stop and assess
+            massage
           </li>
-          <li>New swelling of your legs or face: stop and assess</li>
+          <li>New swelling of your legs or face</li>
         </ul>
         <p>
-          A fever around 38.0&deg;C (100.4&deg;F) means stop and assess, not
-          an automatic end: read the trend of temperature, blood pressure and
-          heart rate, then decide (37.5&deg;C is the normal acidotic fire).
-          Waking with no urine at all is a red flag: stop and assess. The full
+          Waking with no urine at all is a red flag: stop and assess. Weight
+          and temperature are tracked but are not stop rules: a large drop on
+          the scale can be water weight, and a temperature reading alone is
+          not a reason to stop while you feel fine (37.5&deg;C is the normal
+          acidotic fire). A mild viral flare during the fast is not a reason
+          to stop either: stopping breaks the whole cycle of healing, and
+          viral reactivation is dealt with in the refeed, which is where the
+          focus goes. A flare that feels really bad is handled like anything
+          else that feels really bad (see above). The full
           triage is on the <a href="/symptom-management">Symptom Management</a>{" "}
           page, under Herxheimer vs Warning Sign.
         </p>
@@ -331,8 +365,14 @@ export default function DryFastingPage() {
       <h3>What Is Allowed During the Water Fast Phase</h3>
       <ul>
         <li>
-          <strong>Water:</strong> drink freely. Your body is now able to absorb
-          it properly.
+          <strong>Water:</strong> drink freely. A good mineral water, low in
+          sodium, as much as you want. Your body is now able to absorb it
+          properly.
+        </li>
+        <li>
+          <strong>L-lysine, from water day 1, for everyone:</strong> the first
+          thing back and the start of the antiviral cover. Better safe than
+          sorry.
         </li>
         <li>
           <strong>No T3 during the fast:</strong> T3 is no longer taken during
@@ -347,7 +387,10 @@ export default function DryFastingPage() {
           carnivore-style diets.
         </li>
         <li>
-          <strong>Nothing else:</strong> no food, no juice, no broth.
+          <strong>Nothing else:</strong> no food, no juice, no broth. No
+          valacyclovir either: without carbohydrates the body is still
+          dehydrated, so it waits for refeed day 3 at the earliest. Ivermectin
+          and fluconazole are refeed-day considerations, never water-day ones.
         </li>
         <li>
           <strong>Electrolytes:</strong> not recommended in general. Some
@@ -363,11 +406,15 @@ export default function DryFastingPage() {
         You finish the whole fast, dry first and then water, with no T3 in it:
         a metabolism accelerator added while the body is deep in the fast works
         against it, so let the fast finish its job clean. What carries through
-        the handoff is your antiviral coverage: L-lysine from water day 1,
-        monolaurin and olive leaf with the first meal, and valacyclovir from
-        refeed day 3 at the earliest, never during the fast, dry or water. The{" "}
+        the handoff is your antiviral coverage: L-lysine from water day 1, for
+        everyone, and valacyclovir from refeed day 3 at the earliest, never
+        during the fast, dry or water. For the chronically ill valacyclovir is
+        a core part of the protocol; monolaurin and olive leaf stand in from
+        the first meal only if you cannot get it or will not take it, and they
+        are the much weaker alternative, not an equal one. The{" "}
         <a href="/viral-reactivation">Viral Reactivation</a> page has the full
-        stack, including what to do if a prodrome hits mid-fast. T3 waits until
+        stack. A mild flare mid-fast is not a reason to stop; the focus goes
+        to the refeed. T3 waits until
         at least a month after the fast, and not everyone
         needs it. It is for the person who comes out of the fast and the refeed
         still cold, with whole-body and brain fatigue that does not lift. When
@@ -392,6 +439,19 @@ export default function DryFastingPage() {
         than by any published dose. T3 therapy is deliberately not part of this
         window: it begins only at least a month after the fast ends.
       </p>
+      <p>
+        Which pace you follow depends on the fast. After the full block (five
+        dry days and the five water days), the plant-first pace is the default
+        for the chronically ill: day 1 starts at kompot, since the water days
+        have already rehydrated you, and then five phases bring one food family
+        back at a time (fruit and vegetable juice, raw fruit and vegetables,
+        steamed vegetables, whole grains, legumes), with no added salt, oil or
+        sugar through the phases. After a practice fast (36 or 72 hours dry,
+        no water days), or for a healthy person on a shorter fast, the ladder
+        below applies. Either way the refeed is always gentle and
+        carbohydrate focused, never keto, with no calorie counting in the
+        first week.
+      </p>
       <ul>
         <li>
           <strong>The First 4 Hours:</strong>{" "}
@@ -408,25 +468,29 @@ export default function DryFastingPage() {
           simmered, strained, no sugar, cooled; it should taste like faintly
           flavoured water, not juice). Same pace, never more than a cup an
           hour. Day 1 total is about 2.5 litres across water and kompot, and
-          nothing else: no food, no electrolyte powders.{" "}
+          nothing else to eat or drink: no food, no electrolyte powders.{" "}
           <em>Caveat:</em> coconut water is not part of day 1. If a diuretic
           kick-start is clearly needed, a small unsweetened coconut water may
           be added, not before about 12 hours after the first water, at most
           250 ml in an hour and 500 ml for the day.
         </li>
         <li>
-          <strong>Day 1 After the Fast:</strong> Water, then kompot, nothing
-          else. Continue your antiviral protocol (L-lysine in your water from
-          day 1; monolaurin and olive leaf join with the first cooked food on
-          day 3), and this is where case-by-case mitochondrial support
+          <strong>Day 1 After the Fast:</strong> Water, then kompot, no other
+          food or drink. Continue your antiviral protocol (L-lysine in your water from
+          day 1; for the chronically ill, valacyclovir joins on day 3 at the
+          earliest, never during a fast; monolaurin and olive leaf only as the
+          much weaker fallback for someone who cannot get valacyclovir or will
+          not take it), and vitamin B1 (benfotiamine) starts on day 1, before
+          the carbohydrates scale up. This is also where case-by-case mitochondrial support
           (methylene blue, and in some cases ethyl pyruvate) is layered in. No
           T3 yet: it does not begin until at least a month after the fast.
         </li>
         <li>
           <strong>Day 2 to 7:</strong> Day 2 is kompot, unsweetened coconut
           water in small amounts and broth with no added salt, still liquids
-          only. Day 3 brings the first solid food, cooked fruit and cooked
-          vegetables, and white rice joins on day 4; from there follow the food
+          only. Day 3 brings the first solid food: cooked vegetables first,
+          and later in the day some raw fruit, to get raw fibre into the
+          body. White rice joins on day 4; from there follow the food
           ladder on the <a href="/refeeding">Refeeding Page</a>. Through this
           first week, keep the antiviral coverage and the case-by-case
           methylene blue (and, for some, ethyl pyruvate) support going. T3 has

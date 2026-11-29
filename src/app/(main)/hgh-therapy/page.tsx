@@ -15,24 +15,24 @@ import { medicalWebPageLd } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Phase 5: hGH Therapy",
   description:
-    "Phase 5: hGH therapy signals tissue rebuilding after The Scorch, restoring muscle, nerve, and immune system function.",
+    "Phase 5: regeneration after The Scorch, three to six months of rebuilding with no fasts, with hGH as the optional accelerator for muscle, nerve, and immune repair.",
   alternates: { canonical: "https://scorchprotocol.com/hgh-therapy" },
 };
 
 export default function HghTherapyPage() {
   return (
     <>
-      <JsonLd data={medicalWebPageLd({ name: "Phase 5: hGH Therapy", description: "Phase 5: hGH therapy signals tissue rebuilding after The Scorch, restoring muscle, nerve, and immune system function.", path: "/hgh-therapy", breadcrumbName: "hGH Therapy" })} />
+      <JsonLd data={medicalWebPageLd({ name: "Phase 5: hGH Therapy", description: "Phase 5: regeneration after The Scorch, three to six months of rebuilding with no fasts, with hGH as the optional accelerator for muscle, nerve, and immune repair.", path: "/hgh-therapy", breadcrumbName: "hGH Therapy" })} />
       <h1>Phase 5: hGH Therapy (Rebuilding Your Body)</h1>
       <StarterKitCallout />
 
       <KeyTakeaways points={[
-        "In the regeneration phase the body rebuilds. Dry fasting clears damaged cells, T3 restores metabolic power, and the body then builds new muscle and immune tissue from what was freed. hGH is the last lever in that phase, for the body that cannot rebuild on its own; it belongs to the last stage of the healing cycle, which is why it waits until two full cycles have cleared the way.",
-        "hGH is the last step, not a standard one, and not a phase everyone reaches. I reach for it only when someone is really struggling and the body cannot enter regeneration at all. It is difficult to obtain, so it is not a required step, but in my experience it almost always improves the situation when used correctly. It enters around the third cycle at the earliest, when two cycles of fasting plus T3 have not done enough: insulin resistance where food is not tolerated, extreme muscle loss, really bad sleep. It is an add-on to the T3 cycle, a supercharging of it, not something that waits until all T3 is finished.",
-        "Once you are on hGH, stay on it for at least three to six months. Two ways to run it: regeneration with continuous calories and no fasting, or keep cycling the fasts, in which case the hGH dosing pattern has to change because exogenous hGH suppresses your own output, and that pattern is set with me case by case, not from this page. At the end you wean off and allow about 30 days for your own production to come back before any fast.",
+        "In the regeneration phase the body rebuilds. Dry fasting clears damaged cells, T3 restores metabolic power where it was needed, and the body then builds new muscle and immune tissue from what was freed. Regeneration starts when the urgent problems are fixed, or when two full cycles were not enough, and it is three to six months of steady reverse dieting with no fasts, no deficit, long sleep and rest. A person can go through it without ever using hGH or T3.",
+        "hGH is the optional accelerator, not a standard step, and not a phase everyone reaches. I reach for it when the body cannot enter regeneration on its own: food still not tolerated, extreme muscle loss, really bad sleep. It is hard to obtain, so it is not a required step, but in my experience it almost always improves the situation when used correctly. hGH beside a T3 course is a per-case call with me, not a rule.",
+        "If you use it, stay on it three to six months. By default there are no fasts during the hGH months; continuing to fast on hGH is a per-case exception, because exogenous hGH suppresses your own output and the dosing pattern then has to change, set with me, not from this page. At the end you wean off and allow about 30 days for your own production to come back before any fast.",
         "Cyproheptadine and hGH work together. Injected hGH bypasses the pituitary signal cyproheptadine blunts, so you do not need to stop cyproheptadine before starting hGH.",
-        "Some people need to eat significantly more calories than they ever have during this phase. Without enough fuel, the rebuild cannot happen. In the growth-hormone-deficiency research, around nine months of treatment is often needed before people feel substantial results.",
-        "hGH is the preferred base: it is the actual hormone, so it needs nothing from your body to work, puts the least strain on the system, and gives the most benefit. If you truly cannot access hGH, CJC-1295 + Ipamorelin can be tried, per case with me and never before refeed day 8, to help wake up your own pituitary, but it is an awakening aid, not a full replacement.",
+        "Some people need to eat significantly more calories than they ever have during this phase. Without enough fuel, the rebuild cannot happen. In my experience three to six months is the stretch in which the results come.",
+        "hGH is the base: it is the actual hormone, so it needs nothing from your body to work, puts the least strain on the system, and gives the most benefit. My peptides are BPC-157, Thymalin and hGH only. CJC-1295 with Ipamorelin is no longer part of the protocol; anyone who tries it is running their own experiment.",
       ]} />
 
       <p>
@@ -88,7 +88,7 @@ export default function HghTherapyPage() {
         </strong>
         <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: "0.92rem", lineHeight: 1.8 }}>
           <li><a href="#mechanism">How hGH Works in the Body</a></li>
-          <li><a href="#timing">When hGH Starts, How Long It Runs, and the Two Ways to Run It</a></li>
+          <li><a href="#timing">When hGH Starts, How Long It Runs, and Fasting on It</a></li>
           <li><a href="#practical">Practical: Sourcing and the Synergistic Stack</a></li>
           <li><a href="#research">The Research Case for hGH in Chronic Illness</a></li>
         </ul>
@@ -109,16 +109,18 @@ export default function HghTherapyPage() {
             Fixing Your Immune System: The Calorie &amp; Building Surge.
           </strong>
           <br />
-          Dry fasting cleans out the &ldquo;trash,&rdquo; and hGH sends the
-          signal to &ldquo;rebuild&rdquo; through a massive calorie and building
-          surge. This phase focuses on filling the body with energy to signal
-          abundance and regeneration. Some may need to eat significantly more
-          calories than they ever have to force this process, which can take
-          months to years. While weight gain is a common concern (see the
-          Minnesota Starvation Experiment), it is often an unavoidable part of
-          reclaiming your health. Success here involves maintaining insulin
-          sensitivity while maximizing rebuilding, often utilizing peptides and
-          ketone strategies as additional co-factors.
+          Dry fasting cleans out the &ldquo;trash,&rdquo; and hGH, where it is
+          used, sends the signal to &ldquo;rebuild&rdquo; while the calories
+          climb steadily (the reverse diet). This phase focuses on filling the
+          body with energy to signal abundance and regeneration. Some may need
+          to eat significantly more calories than they ever have to force this
+          process, which can take months to years. While weight gain is a
+          common concern (see the Minnesota Starvation Experiment), it is often
+          an unavoidable part of reclaiming your health. Success here involves
+          maintaining insulin sensitivity while maximizing rebuilding, with
+          peptides as per-case helpers. Ketone salts are only a last resort,
+          for someone who truly cannot adapt to carbohydrates; never keto after
+          a fast.
         </p>
 
         <p>
@@ -145,16 +147,15 @@ export default function HghTherapyPage() {
           <li>
             <strong>The Rebuild (Regeneration):</strong> Once the fast has
             cleared the ground and T3 has the power on, your body rebuilds on
-            its own with food, sleep, sunlight and time. hGH is the last lever,
-            not a standard step: when someone is really struggling and the body
-            cannot enter regeneration at all, hGH gives the command to build
+            its own with food, sleep, sunlight and time. hGH is the optional
+            accelerator, not a standard step: when the body cannot enter
+            regeneration on its own, hGH gives the command to build
             new, healthy cells and &ldquo;power plants&rdquo; (mitochondria).
-            It is difficult to obtain, so it is not a required step, but in my
+            It is hard to obtain, so it is not a required step, but in my
             experience it almost always improves the situation when used
-            correctly. When
-            it is used, it rides on top of a T3 cycle as an add-on; it does not
-            wait until every T3 course is finished. See the timing section
-            below for when it enters.
+            correctly. When it is used, it runs in the regeneration months,
+            with no fasts by default; hGH beside a T3 course is per case with
+            me, not a rule. See the timing section below for when it enters.
           </li>
         </ul>
 
@@ -178,9 +179,9 @@ export default function HghTherapyPage() {
             again.
           </p>
           <p>
-            <strong>How long does it take?</strong> Studies show that people
-            with low growth hormone often need{" "}
-            <strong>9 months of treatment</strong> to feel better. Be
+            <strong>How long does it take?</strong> In my experience the
+            regeneration stretch is{" "}
+            <strong>three to six months</strong>, with or without hGH. Be
             patient, it takes time to rebuild your body&rsquo;s energy and
             reverse your symptoms.
           </p>
@@ -214,8 +215,9 @@ export default function HghTherapyPage() {
           losing much fat anymore, even if you aren&rsquo;t eating. You might
           also feel more tired or take longer to recover. Some people mistake
           this for being sick again and try to fast more, but that only makes
-          the problem worse. This is why I focus on using hGH to break that
-          cycle.
+          the problem worse. A stalled recovery is never answered with more
+          fasting. This is why I break that cycle with regeneration, and with
+          hGH where the body cannot rebuild on its own.
         </p>
       </div>
 
@@ -228,9 +230,10 @@ export default function HghTherapyPage() {
           will want to store all that new food as fat instead of muscle.
         </p>
         <p>
-          <strong>The Fix:</strong> This is where hGH therapy helps. It tells
-          your body to use those nutrients to rebuild your muscles and organs
-          instead of just making you gain fat.
+          <strong>The Fix:</strong> This is where hGH therapy helps, in the
+          regeneration months after the fasts, for the body that cannot
+          rebuild on its own. It tells your body to use those nutrients to
+          rebuild your muscles and organs instead of just making you gain fat.
         </p>
         <div className="question-item">
           <span className="question-label">What the Science Shows:</span>
@@ -250,13 +253,13 @@ export default function HghTherapyPage() {
             </li>
           </ul>
           <p>
-            Using hGH while you start eating again ensures your body becomes
-            stronger and leaner than it was before you started.
+            In my experience, using hGH while you rebuild helps your body come
+            back stronger and leaner than it was before you started.
           </p>
         </div>
       </div>
 
-      <h2 id="timing">When hGH Starts, How Long It Runs, and the Two Ways to Run It</h2>
+      <h2 id="timing">When hGH Starts, How Long It Runs, and Fasting on It</h2>
       <p>
         The most common mistake with hGH is reaching for it too early, or
         treating it as the step that automatically follows T3. It is neither.
@@ -264,46 +267,70 @@ export default function HghTherapyPage() {
       </p>
 
       <div className="guiding-questions box-warning">
-        <h3>Around the Third Cycle, and Only If the First Two Were Not Enough</h3>
+        <h3>In Regeneration, and Only If the Body Cannot Rebuild on Its Own</h3>
         <div className="question-item">
           <span className="question-label">The trigger:</span>
           A cycle is a fast, the refeed and at least a month to recalibrate, a
-          30-day T3 course, and two weeks before the next fast. hGH starts around
-          the third cycle, once the first two cycles have shown they are not
-          doing enough on their own. The signs that make it warranted are
+          30-day T3 course with its taper, and two weeks off after the last
+          dose before the next fast. Regeneration starts when the urgent
+          problems (POTS, fatigue) are fixed, or when two full cycles were not
+          enough. hGH comes in during regeneration, and only for the body that
+          cannot enter it on its own. The signs that make it warranted are
           specific: insulin resistance so marked that food is not tolerated,
-          muscle loss that is extreme, and sleep that is really bad. Still
-          having problems after two cycles, with that picture, is when I say we
-          need regeneration and bring hGH in.
+          muscle loss that is extreme, and sleep that is really bad.
         </div>
         <div className="question-item">
-          <span className="question-label">An add-on, not a successor:</span>
-          hGH is run together with T3. Think of it as supercharging the cycle
-          rather than as a separate phase that waits until every T3 course is
-          over. The T3 keeps the power on; the hGH tells the body what to build
+          <span className="question-label">Beside T3: per case, not a rule.</span>
+          Regeneration is the eating and the rest; the hormones are helpers,
+          and a person can go through it without ever using hGH or T3. Running
+          hGH beside a T3 course is a per-case call with me. Where both run,
+          the T3 keeps the power on and the hGH tells the body what to build
           with it.
         </div>
         <div className="question-item">
-          <span className="question-label">At least three to six months:</span>
-          Once you are on hGH you stay on it for at least three to six months.
-          Short runs do not rebuild anything. This is the stretch where the
-          calorie surge described above has to be real.
+          <span className="question-label">Three to six months:</span>
+          If you use hGH, you stay on it three to six months, with the amounts
+          set with me. Short runs do not rebuild anything. This is the stretch
+          where the steady calorie climb described above has to be real.
+          Verify the product first, because a fake can waste the whole course
+          unnoticed.
+        </div>
+        <div className="question-item">
+          <span className="question-label">No hGH at all with:</span>
+          active cancer, a cancer in remission for under five years (for
+          breast, prostate and colon cancer that may be lifetime), diabetic eye
+          disease, raised pressure in the skull, an untreated pituitary tumour,
+          critical illness, severe uncontrolled diabetes, Prader-Willi
+          syndrome, or a past reaction to it. If you have lab access, IGF-1 and
+          blood sugar are checked before and during the course.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Women in regeneration:</span>
+          The focus is thyroid health, estrogen levels, plenty of myo-inositol,
+          and carbohydrate-centred calories. Testosterone is not advised.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Psilocybin, per case:</span>
+          It can already be used in regeneration, per case with me: in my view
+          it supports nerve regrowth, and in my practice insulin sensitivity.
+          Never with methylene blue, and the legal position is yours to check.
+          No schedule is published.
         </div>
       </div>
 
       <div className="guiding-questions box-info">
         <h3>The Two Ways to Run It</h3>
         <div className="question-item">
-          <span className="question-label">Mode 1: Regeneration, no fasting.</span>
+          <span className="question-label">Mode 1, the default: regeneration, no fasting.</span>
           Stop the fasting for the duration, eat continuous calories, and let
-          the hGH do pure rebuild work. This is the straightforward version,
+          the hGH do pure rebuild work. This is the default for the hGH months,
           and for someone with extreme muscle loss or food intolerance it is
-          usually the right one.
+          the right one.
         </div>
         <div className="question-item">
-          <span className="question-label">Mode 2: Keep cycling, with the dosing changed.</span>
-          You can keep running the fasts while on hGH, but the dosing has to
-          change. Exogenous hGH suppresses your own production, so a single
+          <span className="question-label">Mode 2, per case only: keep cycling, with the dosing changed.</span>
+          Continuing the fasts while on hGH is a per-case exception set with
+          me, not a rule, and the dosing has to change. Exogenous hGH suppresses your own production, so a single
           daily dose leaves you with nothing of your own through a fast. The
           pattern that covers that suppression is something I set with you
           case by case, not something I print here: nothing published has
@@ -314,7 +341,8 @@ export default function HghTherapyPage() {
           <span className="question-label">Coming off: allow about 30 days before any fast.</span>
           When the three to six months are done you wean off, and it can take
           about 30 days for your natural production to come back up. Do not
-          fast in that window. Once your own output is back, you can fast
+          fast in that window. Flare signs during the wean mean the antiviral
+          stack goes back on. Once your own output is back, you can fast
           again in future without worrying about it.
         </div>
         <p>
@@ -355,11 +383,13 @@ export default function HghTherapyPage() {
           replacement doses, new cancer incidence matched the general
           population (Johannsson 2022), but that is replacement dosing, lower
           than what I use, so a past cancer is never an automatic yes. The
-          routing is the same as on the{" "}
-          <a href="/contraindications">contraindications page</a>: active
+          routing follows the{" "}
+          <a href="/contraindications">contraindications page</a>, with one
+          hGH rule of its own: active
           cancer rules out hGH and any multi-day dry fast; every cancer history
           is a conversation with me first, with your oncology history in front
-          of us, and I publish no tiers by cancer type or years in remission;
+          of us; there is no hGH at all within five years of remission, and for
+          breast, prostate and colon cancer that may be lifetime;
           and with any cancer history, no growth-promoting add-on, hGH
           included, starts before refeed day 14, and the calorie ramp runs a
           week slower.
@@ -397,12 +427,11 @@ export default function HghTherapyPage() {
             purity testing and start at the lowest sensible dose.
           </li>
           <li>
-            <strong>Can&rsquo;t access either?</strong> hGH is strongly
-            preferred as the base, but if it is truly out of reach you can try{" "}
-            <strong>CJC-1295 + Ipamorelin</strong> to stimulate and speed up
-            your own pituitary&rsquo;s awakening. These do not replace hGH, they
-            only nudge your GH axis to wake back up, so treat them as an
-            awakening aid rather than a full substitute.
+            <strong>Can&rsquo;t access either?</strong> Then regeneration runs
+            without it. hGH is hard to obtain, so it is not a required step,
+            and a person can regenerate on food, rest and time alone. CJC-1295
+            with Ipamorelin is no longer part of the protocol; anyone who tries
+            it is running their own experiment.
           </li>
         </ul>
         <p>
@@ -418,7 +447,9 @@ export default function HghTherapyPage() {
         <p>
           Add-ons are per case, set with me, never a general pick, and never
           before refeed day 8 (Thymalin from about day 22); the axes below are
-          how I think about who gets what.
+          how I think about who gets what. My peptides are BPC-157, Thymalin
+          and hGH only; retatrutide is a separate per-case tool, and anything
+          else is your own experiment.
         </p>
         <div className="question-item">
           <span className="question-label">Thymalin (Thymic Peptide):</span>
@@ -455,17 +486,23 @@ export default function HghTherapyPage() {
       </div>
 
       <div className="guiding-questions box-success">
-        <h3>The Final Step: Testosterone, Experimental and Only Near the End</h3>
+        <h3>Testosterone: Experimental, Late Stage, for Men</h3>
         <p>
           In my own recovery, testosterone was the last lever, not
-          an early one. In the protocol it is experimental. It is a powerful
-          metabolic lever, but in my experience a chronically ill body has
-          problems with it: hair loss, high conversion to estrogen, added
-          stress on the body, worse sleep. So it comes in only near the final
-          steps, for someone who has improved dramatically, most of the way
-          back, and wants to push the last stretch to full health. It goes in only after the earlier work is done: the fast
-          has cleared the ground, T3 has restored metabolic power, and the hGH
-          rebuild is already established. On that base, testosterone adds
+          an early one. In the protocol it is an experimental, optional add-on,
+          not a step. In my view it is the strongest metabolic lever after
+          thyroid hormone. The men in the Minnesota starvation experiment
+          bounced back, and my reading is that men then ran markedly higher
+          testosterone than men do now, before chronic illness is even counted. So today&rsquo;s
+          rebuild starts from a low position, and testosterone might help. In a
+          body that is still heavy and very ill, though, it gives more side
+          effects than it should: worse sleep, hair loss, too much estrogen,
+          added stress on the body. So it comes in late, for men at a plateau:
+          you have healed a lot, lost much of the weight and are more active,
+          but something is still missing. It goes in only after the earlier
+          work is done: the fast has cleared the ground, T3 has restored
+          metabolic power where it was needed, and the regeneration rebuild,
+          with or without hGH, is already established. On that base, testosterone adds
           mitochondrial density and muscle and acts as the anabolic counterweight
           to the catabolic, high-cortisol state chronic illness leaves behind.
           Adding it before the prior cycles are complete is building density on
@@ -473,12 +510,26 @@ export default function HghTherapyPage() {
           clinical framework rather than a tested protocol.
         </p>
         <div className="question-item">
+          <span className="question-label">Blood work first, required:</span>
+          This is the one place in the protocol where labs are required: total
+          and free testosterone, estradiol and SHBG, read together. Years of
+          fasting can make the total look normal while the usable part is low,
+          so carbohydrates come back first and the test is repeated before
+          deciding.
+        </div>
+        <div className="question-item">
           <span className="question-label">How it is run:</span>
-          Case by case, only once prior cycles and blood work support it. Monitor
+          Case by case, only once prior cycles and blood work support it; every
+          amount and every change is set with me. Monitor
           hematocrit and hemoglobin (testosterone thickens the blood), and let
           estradiol rise rather than reflexively crushing it, since some of
           testosterone&rsquo;s benefits run through the estradiol it converts
           into.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Red flags, urgent care now:</span>
+          Palpitations or an irregular heartbeat, chest pain, unusual
+          breathlessness, or pain or swelling in one calf.
         </div>
         <div className="question-item">
           <span className="question-label">Not advised for women:</span>
@@ -511,7 +562,8 @@ export default function HghTherapyPage() {
           pathogen or an immune glitch: your body has physically degraded.
           Muscle wasted. Immune tissue atrophied. The thymus, which produces
           your T-cells, has shrunk. No amount of fasting or antivirals rebuilds
-          that. hGH does.
+          that. The eating and the rest of regeneration do, and hGH is the
+          accelerator that speeds it.
         </p>
         <div className="question-item">
           <span className="question-label">Thymus Regeneration &amp; Immune Rebuilding:</span>
@@ -532,8 +584,8 @@ export default function HghTherapyPage() {
           pronounced thymic regeneration, and a direct anabolic signal to every
           cell. Secretagogues like CJC-1295 + Ipamorelin only prompt your own
           pituitary to release GH, so they depend on your axis responding and do
-          not replace hGH. I keep them for one narrow job: helping to wake up
-          and speed the pituitary&rsquo;s own recovery.
+          not replace hGH. They are no longer part of the protocol; anyone who
+          tries them is running their own experiment.
         </div>
         <div className="question-item">
           <span className="question-label">Safety &amp; Immunogenicity:</span>
@@ -551,8 +603,8 @@ export default function HghTherapyPage() {
           committing to this protocol. hGH is not a shortcut; it is the
           targeted rebuilding signal that tells your body to use everything the
           fast liberated. Stem cells mobilized. Immune system primed. The only
-          thing left is giving your body the hormonal instruction to rebuild.
-          That is what hGH provides.
+          thing left is giving your body the instruction to rebuild. For the
+          body that cannot give it on its own, that is what hGH provides.
         </div>
       </div>
 

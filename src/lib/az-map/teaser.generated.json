@@ -67,7 +67,7 @@
        "id": "e26",
        "kind": "question",
        "title": "Who responds best?",
-       "body": "People already worn down by years of intermittent fasting, calorie deficits or very long fasts. It helped at first, then the fasts stopped helping and they began to slide. Usually cold, with very low energy."
+       "body": "In Yannick’s experience, people already worn down by years of intermittent fasting, calorie deficits or very long fasts. It helped at first, then the fasts stopped helping, or they needed longer and longer fasts to get the same results, and they began to slide. Usually cold (a waking temperature of 96 to 97.8 °F), with very low energy."
       },
       {
        "id": "e144",
@@ -160,7 +160,7 @@
        "kind": "question",
        "title": "I am a woman and my period has stopped. Does that change it?",
        "locked": true,
-       "len": 80
+       "len": 355
       }
      ]
     }
@@ -176,7 +176,7 @@
       "kind": "step",
       "title": "The common start",
       "locked": true,
-      "len": 108
+      "len": 132
      },
      "side": [],
      "asks": [
@@ -240,7 +240,7 @@
       "kind": "step",
       "title": "The final week and day 0",
       "locked": true,
-      "len": 100
+      "len": 170
      },
      "side": [],
      "asks": [
@@ -288,7 +288,7 @@
        "kind": "question",
        "title": "How do I know I am ready for the next rung?",
        "locked": true,
-       "len": 189
+       "len": 337
       }
      ]
     },
@@ -340,7 +340,7 @@
       "kind": "step",
       "title": "The daily readings",
       "locked": true,
-      "len": 105
+      "len": 252
      },
      "side": [],
      "asks": [
@@ -349,7 +349,7 @@
        "kind": "question",
        "title": "Day 3 feels awful. Do I quit?",
        "locked": true,
-       "len": 109
+       "len": 221
       }
      ]
     },
@@ -357,15 +357,15 @@
      "main": {
       "id": "e54",
       "kind": "decision",
-      "title": "Stop rule or prodrome?"
+      "title": "Stop rule hit?"
      },
      "side": [
       {
        "id": "e55",
        "kind": "stop",
-       "title": "A stop rule, or a prodrome",
+       "title": "A stop rule",
        "branch": "yes",
-       "body": "Stop rule hit: break the fast. Prodrome (tingling, sore throat, low fever): end the dry phase, go to water, sodium kept low, L-lysine at once."
+       "body": "Stop rule hit (pulse over 120 sustained or under 40, blood pressure out of range, no urine for 24 hours, a symptom on the list): break the fast. A mild viral flare (tingling, sore throat, low fever) is not a reason to stop: the refeed is where it is dealt with."
       }
      ],
      "asks": [
@@ -390,7 +390,7 @@
       "kind": "step",
       "title": "Water only, sodium kept low",
       "locked": true,
-      "len": 129
+      "len": 325
      },
      "side": [],
      "asks": [
@@ -408,7 +408,7 @@
       "kind": "step",
       "title": "The supportive layer",
       "locked": true,
-      "len": 87
+      "len": 174
      },
      "side": [],
      "asks": [
@@ -433,7 +433,7 @@
       "kind": "step",
       "title": "Refeed days 1 to 4",
       "locked": true,
-      "len": 109
+      "len": 334
      },
      "side": [],
      "asks": [
@@ -451,7 +451,7 @@
       "kind": "step",
       "title": "Antiviral cover all week",
       "locked": true,
-      "len": 123
+      "len": 336
      },
      "side": [],
      "asks": [
@@ -496,7 +496,7 @@
       "kind": "step",
       "title": "Days 5 to 7, then the ramp",
       "locked": true,
-      "len": 123
+      "len": 334
      },
      "side": [
       {
@@ -590,7 +590,7 @@
       "kind": "step",
       "title": "The taper bridge",
       "locked": true,
-      "len": 117
+      "len": 202
      },
      "side": [],
      "asks": [
@@ -621,7 +621,7 @@
       "kind": "step",
       "title": "Life between fasts",
       "locked": true,
-      "len": 91
+      "len": 383
      },
      "side": [],
      "asks": [
@@ -630,7 +630,7 @@
        "kind": "question",
        "title": "How many cycles will I need?",
        "locked": true,
-       "len": 272
+       "len": 289
       }
      ]
     },
@@ -679,7 +679,7 @@
        "id": "e86",
        "kind": "question",
        "title": "Is hGH required?",
-       "body": "No. It is the last step, only when the body cannot enter regeneration on its own. It is difficult to obtain, so it is not a required step, but it almost always improves the situation when used correctly."
+       "body": "No. It is the optional accelerator, only when the body cannot enter regeneration on its own. It is difficult to obtain, so it is not a required step, but in Yannick’s experience it almost always improves the situation when used correctly."
       }
      ]
     },
@@ -707,7 +707,7 @@
       "kind": "optional",
       "title": "Optional hGH, set with Yannick",
       "locked": true,
-      "len": 127
+      "len": 175
      },
      "side": [],
      "asks": [
@@ -765,7 +765,7 @@
        "id": "e95",
        "kind": "question",
        "title": "How do I know I am ready?",
-       "body": "Temperature near normal, a wider energy envelope, quick recovery after effort."
+       "body": "Four signs: waking temperature near 98.6 °F, you can do more without crashing, recovery takes hours and not days, and nothing shows up 24 hours later."
       }
      ]
     },
@@ -775,7 +775,7 @@
       "kind": "step",
       "title": "Graduation",
       "locked": true,
-      "len": 72
+      "len": 113
      },
      "side": [],
      "asks": []

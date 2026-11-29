@@ -1,9 +1,10 @@
 import { MEMBERS_PORTAL_URL } from "@/lib/constants";
 
 /**
- * Small asterisk note shown wherever hGH is taught: hGH is the preferred base,
- * but if it is hard to source, CJC-1295 + Ipamorelin can be tried to help wake
- * the pituitary (an awakening aid, not a full substitute). Points to the portal.
+ * Small asterisk note shown wherever hGH is taught: hGH is hard to obtain, so
+ * it is not a required step; regeneration runs without it, and real hGH stays
+ * the base when it is used. CJC-1295 with Ipamorelin is no longer part of the
+ * protocol (ruling of 2026-11-29). Points to the portal.
  */
 export default function HghAccessNote() {
   return (
@@ -19,11 +20,11 @@ export default function HghAccessNote() {
       }}
     >
       <strong style={{ color: "var(--accent-color)" }}>* Can&rsquo;t get hGH?</strong>{" "}
-      Real hGH is the preferred base: it is the actual hormone, so it needs
+      It is hard to obtain, so it is not a required step: regeneration runs on
+      food, rest and time, and a person can regenerate without hGH or T3. When
+      it is used, real hGH is the base: it is the actual hormone, so it needs
       nothing from your body, puts the least strain on the system, and gives the
-      most benefit. If it is truly out of reach, secretagogues like{" "}
-      <strong>CJC-1295 + Ipamorelin</strong> can be tried to help wake up your own
-      pituitary, as an awakening aid rather than a full replacement.{" "}
+      most benefit. CJC-1295 with Ipamorelin is no longer part of the protocol.{" "}
       <a href={MEMBERS_PORTAL_URL} target="_blank" rel="noopener noreferrer">
         Ask Yannick in the portal
       </a>{" "}

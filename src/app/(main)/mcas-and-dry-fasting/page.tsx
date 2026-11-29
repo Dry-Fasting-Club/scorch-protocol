@@ -21,7 +21,7 @@ const mcasFaq = [
   {
     question: "Can you fast with MCAS?",
     answer:
-      "Many people with MCAS do fast, but it requires preparation. During the dry fast itself, autophagy and ketosis create an environment that is generally hostile to the inflammatory cascade mast cells drive. The higher-risk moment is the refeed, when food and mTOR reactivation can trigger a histamine surge. Following a gentle water-then-kompot refeed schedule reduces that risk, and having H1 and H2 blockers in place before you break the fast gives symptom relief if a surge comes.",
+      "Many people with MCAS do fast, but it requires preparation, and severe MCAS is planned with me first. During the dry fast itself, autophagy and ketosis create an environment that is generally hostile to the inflammatory cascade mast cells drive. The higher-risk moment is the refeed, when food and mTOR reactivation can trigger a histamine surge. Following a gentle refeed that brings foods back one at a time (after the water days it starts at kompot), with no fermented or high-histamine foods for two weeks and a slower climb set per case, reduces that risk, and having H1 and H2 blockers in place before you break the fast gives symptom relief if a surge comes.",
   },
   {
     question: "Does fasting help MCAS?",
@@ -189,6 +189,12 @@ export default function MCASAndDryFastingPage() {
           H1 and H2 blockers, it helps reduce the volume of histamine being
           released rather than just blocking its effects.
         </div>
+        <div className="question-item">
+          <span className="question-label">Low-Histamine Diet:</span>
+          Two to four weeks of low-histamine eating alongside the blockers, in
+          my practice: no fermented products, aged cheese, alcohol or the other
+          high-histamine foods while the load comes down.
+        </div>
       </div>
 
       <p>
@@ -243,7 +249,7 @@ export default function MCASAndDryFastingPage() {
           full framing.
         </div>
         <div className="question-item">
-          <span className="question-label">Ketotifen (Second Choice):</span>
+          <span className="question-label">Ketotifen (An Alternative Some Prefer):</span>
           Ketotifen is an antihistamine and mast cell stabilizer with serotonin
           antagonist properties. It produces less next-day sedation than
           cyproheptadine and less of the cognitive blunting some describe as a
@@ -306,7 +312,9 @@ export default function MCASAndDryFastingPage() {
         </div>
         <div className="question-item">
           <span className="question-label">Melatonin:</span>
-          0.5 to 1 mg. Use the lowest effective dose. High doses (5 to 10 mg) are
+          Common in chronic illness, not part of the protocol: I do not
+          prescribe it, though many people arrive already taking it. If you
+          do, 0.5 to 1 mg, the lowest effective dose. High doses (5 to 10 mg) are
           counterproductive and can increase cortisol and cause next-day
           grogginess. Melatonin is a timing signal, not a sedative.
         </div>
@@ -373,9 +381,9 @@ export default function MCASAndDryFastingPage() {
           This is a Herxheimer (die-off) reaction, not a sign that fasting is
           making MCAS worse. It is uncomfortable but expected. My rule for it:
           go on walks, do massages, move the whole system. As long as your
-          heart rate, temperature, blood pressure and urination look fine (the
-          thresholds are in the box below) and the discomfort is bearable, you
-          can continue. If it
+          heart rate, blood pressure and urination look fine (the thresholds
+          are in the box below) and the discomfort is bearable, you can
+          continue. If it
           starts to feel really bad, or the pain is excruciating, break the
           fast. See the{" "}
           <Link href="/symptom-management">Symptom Management</Link> page for the
@@ -386,10 +394,13 @@ export default function MCASAndDryFastingPage() {
           The refeed is the higher-risk moment for mast cell patients specifically.
           When mTOR reactivates and food returns, a temporary immune surge can
           trigger mast cell degranulation. Keep your H1 and H2 blockers active
-          through the refeed. Follow the water-then-kompot, slow-introduction
-          refeed schedule to avoid the high-antigen food load that triggers
-          reactions. Avoid known high-histamine foods (fermented products, aged
-          cheese, alcohol, spinach) during the first two weeks of the refeed. See
+          through the refeed. Follow the slow-introduction refeed schedule
+          (after the water days it starts at kompot) to avoid the high-antigen
+          food load that triggers reactions, with a slower climb set per case
+          with me. Avoid known high-histamine foods (fermented products, aged
+          cheese, alcohol, spinach) during the first two weeks of the refeed;
+          with MCAS, the raw ferments the refeed brings in once cooked food is
+          back wait those two weeks too. See
           the <Link href="/refeeding">Refeed</Link> page for the full schedule.
         </div>
         <div className="question-item">
@@ -397,7 +408,9 @@ export default function MCASAndDryFastingPage() {
           Do not stop cyproheptadine or ketotifen the moment the fast ends. The
           mast cell priming that caused MCAS has not been fully resolved in the
           first cycle. Maintain antihistamine support through the refeed and taper
-          slowly as your symptom load decreases over subsequent cycles.
+          slowly as your symptom load decreases over subsequent cycles; the
+          antihistamines come down over the cycles, they do not stop when a
+          fast ends.
         </div>
       </div>
 
@@ -406,14 +419,16 @@ export default function MCASAndDryFastingPage() {
         <p>
           Break the fast if your resting heart rate stays above 120 bpm or
           falls under 40, your systolic blood pressure stays under 80 or goes
-          over 180 mmHg or drops more than 30 mmHg when you stand, you faint or
-          nearly faint, you become confused or your vision blurs, you lose more
-          than 5 to 7 percent of your weight in 24 hours, your core temperature
-          falls below 35&deg;C, or you have had no urine for 24 hours; a fever
-          around 38.0&deg;C (100.4&deg;F), or waking with no urine at all,
-          means stop and assess (37.5&deg;C is the normal acidotic fire). The
+          over 180 mmHg or drops more than 30 mmHg when you stand, you have
+          had no urine for 24 hours, or you faint or get severely dizzy,
+          become confused, your vision blurs, or you have severe chest pain,
+          new swelling of your legs or face, or strong kidney pain that
+          walking and massage do not ease; waking with no urine at all means
+          stop and assess. Weight and temperature are tracked but are not
+          stop rules (37.5&deg;C is the normal acidotic fire), and a mild
+          viral flare is not a reason to stop. The
           hard stops above are never a Herxheimer reaction or a histamine
-          flare; the fever rule is a stop-and-assess. The full list is on the{" "}
+          flare. The full list is on the{" "}
           <Link href="/symptom-management#stop-rules">Symptom Management</Link> page,
           under Herxheimer vs Warning Sign.
         </p>

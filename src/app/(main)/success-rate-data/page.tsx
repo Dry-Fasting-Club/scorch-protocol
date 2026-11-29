@@ -36,7 +36,7 @@ export default function SuccessRateDataPage() {
       <KeyTakeaways
         points={[
           "Most people who run the full protocol report large improvements in fatigue, brain fog, and insomnia, and a good share report full or near-full resolution.",
-          "The strongest responses cluster in one profile: someone who has already been through heavy metabolic stress (lots of intermittent fasting, starvation, calorie deficits, very long fasts), fixed a lot at first, then found the fasts stopped helping and began to deteriorate, now with a low waking temperature and clear signs of metabolic damage. If that is your picture, this is built for you.",
+          "The strongest responses cluster in one profile: someone who has already been through heavy metabolic stress (lots of intermittent fasting, starvation, calorie deficits, very long fasts), fixed a lot at first, then found the fasts stopped helping, or needed longer and longer fasts to get the same results, and began to deteriorate, now with a low waking temperature and clear signs of metabolic damage. If that is your picture, this is built for you.",
           "I have also taken on cases that were extremely difficult from the first conversation, accepted openly as long shots with no promises attached. Those belong in an honest account too.",
           "These are self-reported symptom scores from people who chose to fill in a questionnaire. This is not a clinical trial, there is no control group, and nothing here was checked against medical records.",
           "Many people who came to me were assessed and told not to attempt this at all. That screening shapes everything else on this page.",
@@ -84,9 +84,10 @@ export default function SuccessRateDataPage() {
         </div>
         <div className="question-item">
           <span className="question-label">The stack does what the pieces cannot</span>
-          For the people who go all the way, dry fasting, the T3 course and,
-          where two cycles were not enough, hGH layered on top of the cycle
-          produce something none of them produce on their own. That
+          For the people who go all the way, dry fasting, the T3 course and
+          then regeneration, with hGH as the optional accelerator where the
+          body could not rebuild on its own, produce something none of them
+          produce on their own. That
           combination, not any single lever, is what the protocol is actually
           about.
         </div>
@@ -107,7 +108,8 @@ export default function SuccessRateDataPage() {
           In my experience the people who respond best have already been
           through a lot of it: lots of intermittent fasting, starvation,
           calorie deficits, very long fasts. Fasting fixed a lot for them at
-          first, then the fasts stopped helping and they began to deteriorate.
+          first, then the fasts stopped helping, or they needed longer and
+          longer fasts to get the same results, and they began to deteriorate.
         </div>
         <div className="question-item">
           <span className="question-label">A low waking temperature</span>
@@ -183,7 +185,7 @@ export default function SuccessRateDataPage() {
         </div>
         <div className="question-item">
           <span className="question-label">Sent to a T3 jump start first</span>
-          The order is fast first, always, with one exception. A few had
+          The order is fast first, with a few exceptions, each set with me. A few had
           already struggled through fasts, pushed on, kept getting worse and
           showed clear signs of metabolic trouble. They were put on a T3 course
           first as a jump start, and came back to the fast afterwards.
@@ -325,7 +327,8 @@ export default function SuccessRateDataPage() {
       <ul>
         <li>
           <strong>Strategic Preparation</strong> (a plant-based taper by
-          default, anti-parasitics, anti-fungals)
+          default, the magnesium citrate cleanse, and medications, antifungals
+          and Lyme herbals tapered off as far as possible)
         </li>
         <li>
           <strong>10-Day Fasting Block (5 Dry + 5 Water):</strong> intense
@@ -338,15 +341,18 @@ export default function SuccessRateDataPage() {
         </li>
         <li>
           <strong>T3 Therapy</strong> (metabolic reset and energy restoration,
-          for those whose refeed shows the slowdown; a cycle is the fast, the
-          refeed and at least a month to recalibrate, the 30-day T3 course,
-          and two weeks before the next fast)
+          for those who come out of the fast with the slowdown; a cycle is the
+          fast, the refeed and at least a month to recalibrate, the 30-day T3
+          course with its taper, and two weeks off after the last dose before
+          the next fast)
         </li>
         <li>
-          <strong>hGH Therapy</strong> (around the third cycle, on top of T3,
-          when two cycles of fasting plus T3 were not enough: directs the
-          released stem cells into tissue rebuilding), plus symptom-specific
-          add-ons where needed
+          <strong>hGH Therapy</strong> (regeneration: three to six months of
+          steady reverse dieting with no fasts, once the urgent problems are
+          fixed or two full cycles were not enough, with hGH as the optional
+          accelerator that directs the released stem cells into tissue
+          rebuilding where the body cannot do it on its own), plus
+          symptom-specific add-ons where needed
         </li>
       </ul>
       <p>

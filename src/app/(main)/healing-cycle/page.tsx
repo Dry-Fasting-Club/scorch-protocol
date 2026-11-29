@@ -98,8 +98,12 @@ export default function HealingCyclePage() {
         after the refeed, a short T3 course.
       </p>
       <p>
-        <strong>Rebuild.</strong> hGH belongs to the last stage of the cycle,
-        which is why it waits until two full cycles have cleared the way.
+        <strong>Rebuild.</strong> The last stage is regeneration: three to six
+        months of steady reverse dieting, rest and long sleep, with no fasts,
+        once the urgent problems are fixed or two full cycles were not
+        enough. hGH is its optional accelerator, hard to obtain and so not
+        required; in my experience it almost always helps when used
+        correctly, and a person can regenerate without it.
       </p>
 
       <h2 id="two-turning-points">The two turning points of the fast</h2>
@@ -131,7 +135,8 @@ export default function HealingCyclePage() {
       <p>
         Not everyone needs T3. It is for the person who comes out of the fast
         and the refeed still cold, with whole-body and brain fatigue that does
-        not lift. For them the 30-day course is a reboot: it brings the
+        not lift. For them the 30-day course, starting at least a month after
+        the fast ends, is a reboot: it brings the
         metabolism up to speed, lets the body use the calories, and then hands
         the job back to your own thyroid. Some people do better on a milder mix
         of T4 and T3; which, and how much, is set case by case. If the course

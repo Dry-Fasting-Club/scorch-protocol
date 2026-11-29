@@ -22,7 +22,7 @@ const faqItems = [
   },
   {
     question: "Many protocols recommend vegetable broth or bone broth. You recommend fruit and rice. Why?",
-    answer: "This reflects the difference between a Clinical Model and a Metabolic/Bio-Energetic Model. The Clinical Model focuses on gentle rehydration and electrolytes using broth or vegetable juice, which is safer for the gut but slower for energy. The Metabolic Model uses simple sugars (fruit and rice) to signal abundance to the hypothalamus immediately, creating a stronger hormonal rebound, but it requires strict avoidance of fat to work safely. The Scorch Protocol now starts the refeed on plain water, then kompot (a weak unsweetened fruit infusion), for the same hydration safety as broth without a mineral load on kidneys that are still holding water. Unsalted broth and small amounts of coconut water join on day 2, and the glucose needed for T3 conversion comes from cooked fruit on day 3 and rice from day 4.",
+    answer: "This reflects the difference between a Clinical Model and a Metabolic/Bio-Energetic Model. The Clinical Model focuses on gentle rehydration and electrolytes using broth or vegetable juice, which is safer for the gut but slower for energy. The Metabolic Model uses simple sugars (fruit and rice) to signal abundance to the hypothalamus immediately, creating a stronger hormonal rebound, but it requires strict avoidance of fat to work safely. After the main fast, the water days have already rehydrated you, so refeed day 1 starts at kompot (a weak unsweetened fruit infusion) and the plant-first pace is the default for the chronically ill. After a practice fast, the refeed ladder starts on plain water, then kompot, for the same hydration safety as broth without a mineral load on kidneys that are still holding water. On the ladder, unsalted broth and small amounts of coconut water join on day 2, and the glucose needed for T3 conversion comes from cooked vegetables first on day 3, then some raw fruit later that day, and rice from day 4.",
   },
   {
     question: "I am craving salt like crazy. Can I have just a pinch?",
@@ -37,8 +37,8 @@ const faqItems = [
     answer: "No. It is physically impossible to gain 5 lbs of fat in 3 days. This is Glycogen Replenishment plus Water Weight. Every gram of carbohydrate stores approximately 3 grams of water. As you refill your muscles, they pull water in. This is healthy intracellular hydration. Do not panic.",
   },
   {
-    question: "Why do I have to wait 5-7 days for meat/eggs?",
-    answer: "Three reasons. First, protein (amino acids) shuts down autophagy instantly; a slow taper preserves more of the healing benefits. Second, your stomach has stopped producing pepsin (the protein-digesting enzyme); if you eat meat too soon, it ferments rather than digests properly. Third, protein and insulin are what switch the body's growth signal (mTOR) back on, and a 2024 mouse study found that the first day of refeeding after a fast is a burst of stem-cell growth in the gut, in which a deleted tumour-suppressor gene produced more tumours. Nobody has measured that in people, but it is why days 1 to 3 carry no protein powders, no leucine or BCAA supplements, and no steak.",
+    question: "Why do I have to wait about 7 days for eggs and fish, and longer for meat?",
+    answer: "On the refeed ladder a soft egg and low-fat fish come back on day 7, chicken about day 12, then red meat. Three reasons. First, protein (amino acids) shuts down autophagy instantly; a slow taper preserves more of the healing benefits. Second, your stomach has stopped producing pepsin (the protein-digesting enzyme); if you eat meat too soon, it ferments rather than digests properly. Third, protein and insulin are what switch the body's growth signal (mTOR) back on, and a 2024 mouse study found that the first day of refeeding after a fast is a burst of stem-cell growth in the gut, in which a deleted tumour-suppressor gene produced more tumours. Nobody has measured that in people, but it is why days 1 to 3 carry no protein powders, no leucine or BCAA supplements, and no steak.",
   },
   {
     question: "I felt great fasting, but now I feel tired and achy after eating. Why?",
@@ -46,11 +46,11 @@ const faqItems = [
   },
   {
     question: "Should I take probiotics or vitamins immediately?",
-    answer: "No. Your gut mucosa is open and sensitive during early refeeding; strong supplements can irritate it. The exception is antivirals: if you carry any of the nine herpesviruses (HSV-1, HSV-2, VZV, EBV, CMV, HHV-6A, HHV-6B, HHV-7, or HHV-8), start L-lysine in your water from day 1 and monolaurin with your first cooked food on day 3, and keep them going across the refeed. You do not wait because the reactivation window is open right now, in the energetic trough between the fasted and fully refed states, and L-lysine and monolaurin are gentle enough for an open gut. Note that T3 is not running at this point. In the current protocol you finish the entire fast with no T3, keep the antiviral coverage going across the refeed, and T3 therapy does not begin until at least a month after the fast ends, so it plays no part in this early-refeed decision. Monolaurin and L-lysine together disrupt viral envelopes and block arginine-dependent replication.",
+    answer: "Mostly no. Your gut mucosa is open and sensitive during early refeeding; strong supplements can irritate it. Two exceptions. Vitamin B1 (benfotiamine) starts on refeed day 1, before the carbohydrates scale up. And the antivirals, whether or not you know you carry one of the nine herpesviruses (HSV-1, HSV-2, VZV, EBV, CMV, HHV-6A, HHV-6B, HHV-7, or HHV-8): L-lysine is already back from water day 1, keeps going, and carries refeed days 1 and 2, for everyone. For the chronically ill, valacyclovir joins on refeed day 3 at the earliest (never during a fast) and runs to day 10 at the least, and for most it keeps running between fasts. Monolaurin and olive leaf are only the much weaker fallback, from the first meal, for anyone who cannot get valacyclovir or will not take it. You do not wait because the reactivation window is open right now, in the energetic trough between the fasted and fully refed states, and L-lysine is gentle enough for an open gut. Probiotics come as raw ferments once cooked food is in, kefir first (with MCAS, ferments wait two weeks; see the MCAS page). Note that T3 is not running at this point. In the current protocol you finish the entire fast with no T3, keep the antiviral coverage going across the refeed, and T3 therapy does not begin until at least a month after the fast ends, so it plays no part in this early-refeed decision. Monolaurin and L-lysine together disrupt viral envelopes and block arginine-dependent replication.",
   },
   {
     question: "When does T3 therapy actually start? I thought it ran during the fast.",
-    answer: "It does not run during the fast anymore. You finish the whole fasting block, dry fast then water fast, with no T3 on board. Across the refeed you keep the antiviral coverage going, and during the first seven days we add mitochondrial support, methylene blue and in some cases ethyl pyruvate, decided case by case with no fixed dose published here. T3 therapy begins only at least a month after the fast ends, and only if the refeed shows you need it. One month is the minimum buffer: in my experience starting T3 early looked worse than waiting, because the body needs that time to recalibrate, and the thyroid system alone can take one to four months. Running hot, holding your weight and feeling great means you skip T3 this cycle, while cold, weight stuck and the old symptoms back means the 30-day course runs on the Wilson's pattern (ramp, hold, taper) described on the T3 Therapy page. Starting T3 on top of a gut and metabolism that are still coming back online is the mistake this sequence is built to prevent.",
+    answer: "It does not run during the fast anymore. You finish the whole fasting block, dry fast then water fast, with no T3 on board. Across the refeed you keep the antiviral coverage going, and during the first seven days, where your case calls for it, we add mitochondrial support, methylene blue and in some cases ethyl pyruvate, decided case by case with no fixed dose published here. T3 therapy begins only at least a month after the fast ends, and only if how you come out of the fast shows you need it. One month is the minimum buffer: in my experience starting T3 early looked worse than waiting, because the body needs that time to recalibrate, and the thyroid system alone can take one to four months. Running hot, holding your weight and feeling great means you skip T3 this cycle, while cold, weight stuck and the old symptoms back means the 30-day course runs on the Wilson's pattern (ramp, hold, taper) described on the T3 Therapy page. Starting T3 on top of a gut and metabolism that are still coming back online is the mistake this sequence is built to prevent.",
   },
   {
     question: "When can I go back to \"normal\" eating?",
@@ -144,13 +144,16 @@ export default function RefeedingFaqPage() {
             <br />
             Khoroshilov&rsquo;s data supports starting with 100-200mL of
             water/broth to avoid &ldquo;washout.&rdquo; The Scorch Protocol
-            follows the same shape: the first fluid is plain water, about a
-            cup an hour for the first four hours, then kompot (a weak
-            unsweetened fruit infusion) once urination is normal. Coconut
+            follows the same shape. After the main fast the water days do
+            that rehydrating, so refeed day 1 starts at kompot (a weak
+            unsweetened fruit infusion) and the plant-first pace is the default
+            for the chronically ill. After a practice fast, on the refeed
+            ladder, the first fluid is plain water, about a cup an hour for the
+            first four hours, then kompot once urination is normal. Coconut
             water comes in on day 2, unsweetened and in small amounts, when
             the kidneys are awake enough to handle its potassium. The glucose
-            that drives T3 conversion comes from the cooked fruit on day 3 and
-            the rice from day 4.
+            that drives T3 conversion comes from cooked vegetables first on day
+            3, then some raw fruit later that day, and the rice from day 4.
           </div>
         </div>
 
@@ -211,10 +214,11 @@ export default function RefeedingFaqPage() {
         </div>
 
         <div className="question-item">
-          <h3>7. Why do I have to wait 5-7 days for meat/eggs?</h3>
+          <h3>7. Why do I have to wait about 7 days for eggs and fish, and longer for meat?</h3>
           <div className="answer-text">
             <p>
-              Three reasons:
+              On the refeed ladder a soft egg and low-fat fish come back on day
+              7, chicken about day 12, then red meat. Three reasons:
               <br />
               1. <strong>Autophagy braking:</strong> Protein (Amino Acids) shuts
               down autophagy instantly. We want a &ldquo;soft landing&rdquo;
@@ -255,19 +259,32 @@ export default function RefeedingFaqPage() {
           <h3>9. Should I take probiotics or vitamins immediately?</h3>
           <div className="answer-text">
             <p>
-              <strong>No.</strong> Your gut mucosa is &ldquo;open&rdquo; and
-              sensitive. Strong supplements can irritate it.
+              <strong>Mostly no.</strong> Your gut mucosa is &ldquo;open&rdquo;
+              and sensitive. Strong supplements can irritate it.
             </p>
             <p>
-              <strong>Exception: antivirals.</strong> If you carry
-              any of the nine herpesviruses (HSV-1, HSV-2, VZV, EBV, CMV,
-              HHV-6A, HHV-6B, HHV-7, or HHV-8), start{" "}
-              <strong>L-lysine</strong> in your water from day 1 and{" "}
-              <strong>monolaurin</strong> with your first cooked food on day 3, and
-              keep them going across the refeed. You do not wait because the
-              reactivation window is open right now, in the energetic trough
-              between the fasted and fully refed states, and L-lysine and
-              monolaurin are gentle enough for an open gut. Note that T3 is not
+              <strong>Exception: vitamin B1.</strong> Benfotiamine starts on
+              refeed day 1, before the carbohydrates scale up.
+            </p>
+            <p>
+              <strong>Exception: antivirals.</strong> Whether or not you know
+              you carry one of the nine herpesviruses (HSV-1, HSV-2, VZV, EBV,
+              CMV, HHV-6A, HHV-6B, HHV-7, or HHV-8),{" "}
+              <strong>L-lysine</strong> is already back from water day 1, keeps
+              going across the refeed, and carries refeed days 1 and 2, for
+              everyone. For the chronically ill,{" "}
+              <strong>valacyclovir</strong> joins on refeed day 3 at the
+              earliest (never during a fast) and runs to day 10 at the least,
+              and for most it keeps running between fasts.{" "}
+              <strong>Monolaurin</strong> and olive leaf are only the much
+              weaker fallback, from the first meal, for anyone who cannot get
+              valacyclovir or will not take it. You do not wait
+              because the reactivation window is open right now, in the
+              energetic trough between the fasted and fully refed states, and
+              L-lysine is gentle enough for an open gut. Probiotics come as raw
+              ferments once cooked food is in, kefir first (with MCAS, ferments
+              wait two weeks; see the{" "}
+              <a href="/mcas-and-dry-fasting">MCAS page</a>). Note that T3 is not
               running at this point. In the current protocol you finish the
               entire fast with no T3, keep the antiviral coverage going across
               the refeed, and T3 therapy does not begin until at least a month
@@ -289,11 +306,11 @@ export default function RefeedingFaqPage() {
               It does not run during the fast anymore. You finish the whole
               fasting block, dry fast then water fast, with no T3 on board.
               Across the refeed you keep the antiviral coverage going, and
-              during the first seven days we add mitochondrial support,
-              methylene blue and in some cases ethyl pyruvate, decided case by
-              case with no fixed dose published here. T3 therapy begins only
-              at least a month after the fast ends, and only if the refeed
-              shows you need it. One month is the minimum buffer: in my
+              during the first seven days, where your case calls for it, we add
+              mitochondrial support, methylene blue and in some cases ethyl
+              pyruvate, decided case by case with no fixed dose published here.
+              T3 therapy begins only at least a month after the fast ends, and
+              only if how you come out of the fast shows you need it. One month is the minimum buffer: in my
               experience starting T3 early looked worse than waiting, because
               the body needs that time to recalibrate, and the thyroid system
               alone can take one to four months. Running hot, holding your weight

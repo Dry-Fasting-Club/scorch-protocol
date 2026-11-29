@@ -84,9 +84,13 @@ export default function StarterKitPage() {
           Track fast loss and the refeed ramp.
         </div>
         <div className="question-item">
-          <span className="question-label">Electrolytes: sodium, potassium, magnesium<Tag>OTC</Tag></span>
-          Enter the fast reloaded, not depleted: a good electrolyte balance
-          going in, not pounding sodium.
+          <span className="question-label">Electrolytes, only if you have POTS<Tag>OTC</Tag></span>
+          With POTS, electrolytes belong in your kit and the sodium is found by
+          trial and error. For everyone else they are not part of the kit: on
+          the water days they are not recommended in general, and if you take
+          them anyway, magnesium and potassium come first with as little
+          sodium as possible. Either way, enter the fast reloaded, not
+          depleted: a good balance going in, not pounding sodium.
         </div>
       </div>
 
@@ -99,15 +103,24 @@ export default function StarterKitPage() {
         </div>
         <div className="question-item">
           <span className="question-label">TUDCA<Tag>OTC</Tag></span>
-          Liver and bile support as fat-soluble junk starts to clear.
+          Only if your liver enzymes are high or you carry a heavy medication
+          history: several weeks of liver and bile support as fat-soluble junk
+          starts to clear. Not for everyone.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Nattokinase<Tag>OTC</Tag></span>
+          The load, through the final week before the fast: highly
+          recommended, not required. My reasoning: it thins the blood and
+          cleans it up a little, and a dry fast lowers blood volume, so you
+          want the blood as thin and clean as possible going in. Not with
+          blood thinners, a bleeding disorder or surgery ahead.
         </div>
         <div className="question-item">
           <span className="question-label">Magnesium citrate<Tag>OTC</Tag></span>
           At a higher dose than a daily supplement, every day through the final
           week, with plenty of water. It keeps the bowel moving as the food gets
-          lighter and lowers the kidney-stone risk going dry. This is the strong
-          end of the colon cleanse everyone does; the gentle end is a few days
-          of pulp-free juice, and I set which end you need. No enemas, no
+          lighter and lowers the kidney-stone risk going dry. This is the colon
+          cleanse everyone does, and I set how strong it runs. No enemas, no
           colonics. A liver flush is case by case, for a long history on
           liver-intensive, fat-soluble medications or motility that has truly
           failed; on few or no medications, skip it.{" "}
@@ -144,16 +157,16 @@ export default function StarterKitPage() {
       <div className="guiding-questions">
         <h3>The fast</h3>
         <div className="question-item">
-          <span className="question-label">Monolaurin and L-lysine<Tag>OTC</Tag></span>
-          The natural antiviral cover: L-lysine from water day 1, monolaurin (with olive leaf) from the first meal, then daily from there.
+          <span className="question-label">L-lysine, with monolaurin as the fallback<Tag>OTC</Tag></span>
+          L-lysine is for everyone: it comes back on water day 1, the first thing back and the start of the antiviral cover, and stays in the daily stack between fasts. Monolaurin and olive leaf are the fallback, from the first meal, only if you cannot get valacyclovir or truly will not take it. They are the much weaker alternative, not an equal one.
         </div>
         <div className="question-item">
           <span className="question-label">Valacyclovir<Tag>Rx</Tag></span>
-          The standing antiviral backbone: never during the fast, dry or water, starts on refeed day 3 at the earliest after two days of eating and heavy rehydration, then runs daily through the months between fasts. Buy it before the fast begins. The loading dose for a cold-sore prodrome goes on top of the standing course, once that course has started.
+          Core for the chronically ill: never during the fast, dry or water, it starts on refeed day 3 at the earliest, after two days of eating and heavy rehydration, and runs to day 10 at the least. For most people with chronic illness or long Covid it then keeps running between fasts, for some up to a year, and it stops before every fast. The healthy person on shorter fasts does not need it. Buy it before the fast begins. If a prodrome shows, the amount goes up, set per case. On it for months, check kidney and liver numbers every few months.
         </div>
         <div className="question-item">
           <span className="question-label">Ivermectin<Tag>Rx</Tag></span>
-          Runs alongside it through the vulnerable window: primary antiparasitic double duty plus supportive antiviral value.
+          An optional add-on, per case: where it is used it runs beside the valacyclovir from refeed day 2 to about day 16, the antiparasitic with supportive antiviral value. Never a water-day item.
         </div>
         <div className="question-item">
           <span className="question-label">Humidifier<Tag>Gear</Tag></span>
@@ -165,24 +178,34 @@ export default function StarterKitPage() {
         <h3>Refeed, the first days back</h3>
         <div className="question-item">
           <span className="question-label">Break the fast gently<Tag>Food</Tag></span>
-          Water, then kompot, then coconut water and broth, then cooked fruit and vegetables, then rice. No T3 yet.
+          After the full fast with its water days, the plant-first pace is the default for the chronically ill: kompot on day 1, then one food family at a time (fruit and vegetable juice, raw fruit and vegetables, steamed vegetables, whole grains, legumes). After a practice fast: water, then kompot, then coconut water and broth, then cooked vegetables first with some raw fruit later in the day, then rice. Always gentle and carbohydrate focused, never keto. No nuts, seeds, chocolate or peanut butter for the first two weeks. No T3 yet.
         </div>
         <div className="question-item">
           <span className="question-label">Methylene blue<Tag>OTC</Tag></span>
-          Mitochondrial support as the cell comes back online, decided per case, no
-          fixed dose. Hard stop: not with SSRIs, SNRIs, or MAOIs, and not if you
+          Mitochondrial support as the cell comes back online, in refeed days 1
+          to 7, decided per case, no fixed dose. Hard stop: not with SSRIs, SNRIs, or MAOIs, and not if you
           are G6PD-deficient.
         </div>
         <div className="question-item">
           <span className="question-label">B1, benfotiamine<Tag>OTC</Tag></span>
-          A refeed requirement, not optional. Replete thiamine before the carbs
-          scale up.
+          A refeed requirement, not optional, from refeed day 1. Replete
+          thiamine before the carbs scale up.
         </div>
         <div className="question-item">
           <span className="question-label">Electrolytes and live ferments<Tag>OTC / Food</Tag></span>
-          Potassium salt, used lightly in place of table salt, to replace what
-          the fast burned (sodium stays low, unless you have POTS), and kefir
-          to start rebuilding the microbiome.
+          Potassium salt, used lightly in place of table salt once food is
+          seasoned again, to replace what the fast burned (sodium stays low,
+          unless you have POTS). Raw ferments once cooked food is in, to start
+          rebuilding the microbiome: kefir first, or water kefir, kombucha or
+          kimchi if dairy is a problem, always raw, never pasteurized. They
+          run for as long as the valacyclovir does.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Low-dose aspirin<Tag>OTC</Tag></span>
+          Only ever with a large meal, never on an empty stomach, because of
+          the ulcer risk. In my view it is a helper for the energy work, and it
+          pairs well with high T3. So it starts once full meals are back, and
+          it pauses for every fast. The amount is set per case.
         </div>
       </div>
 
@@ -204,9 +227,12 @@ export default function StarterKitPage() {
           strike what is not for you and tell you why, add how-to notes, and
           help you source the harder items. Not everyone runs T3: if you come
           out of the fast running hot, holding your weight and feeling great,
-          you skip that cycle. And hGH is not the automatic next step; it enters
-          around the third cycle, on top of T3, only when two cycles of fasting
-          plus T3 were not enough.
+          you skip that cycle. And hGH is not the automatic next step: it is
+          the optional accelerator in regeneration, the three to six months of
+          steady reverse dieting with no fasts that follow once the urgent
+          problems are fixed or two cycles were not enough. It is hard to
+          obtain, so it is not required, and in my experience it almost always
+          helps when used correctly.
         </p>
       </div>
 
@@ -222,22 +248,23 @@ export default function StarterKitPage() {
           title="T3 therapy"
           items={[
             ["SR-T3", "the engine, dosed to your waking temperature"],
-            ["T4/T3 taper bridge", "keeps you from crashing as T3 comes down"],
-            ["Aspirin with vitamin K2", "inflammation, cortisol, and insulin support"],
-            ["Cyproheptadine", "opens the eating window T3 throws wide"],
-            ["Vitamin D3 with K2", "the co-factor that pairs best with T3"],
+            ["T4/T3 taper bridge", "keeps you from crashing as T3 comes down, for anyone who gets shaky on the way down or uses immediate-release T3; slow-release users often need none"],
+            ["Aspirin with vitamin K2", "inflammation, cortisol, and insulin support; aspirin only ever with a large meal, never on an empty stomach"],
+            ["Selenium", "a co-factor beside the K2 and the aspirin"],
+            ["Cyproheptadine", "opens the eating window T3 throws wide, when appetite or gut cannot keep up"],
+            ["Vitamin D3 with K2", "only if a lab shows your vitamin D low"],
           ]}
         />
         <PhaseTease
           title="Rebuild"
           items={[
-            ["hGH", "the rebuild signal and the preferred base, added on top of T3 around the third cycle, for at least three to six months"],
-            ["Thymalin", "rebuilds the immune system after the fast"],
-            ["Fluconazole", "antifungal for specific cases"],
-            ["Testosterone", "experimental, only near the end, for someone most of the way back; not advised for women"],
+            ["hGH", "the rebuild signal and the optional accelerator in regeneration, for three to six months: hard to obtain, so not required, and in my experience it almost always helps when used correctly"],
+            ["Thymalin", "rebuilds the immune system after the fast, never before refeed day 8"],
+            ["Fluconazole", "antifungal for specific cases, never on the fasting days"],
+            ["Testosterone", "experimental, late stage, for men at a plateau who are most of the way back, with blood work first; not advised for women"],
             [
-              "Microdosing psilocybin",
-              "optional, adjacent to the rebuild for neuroplasticity, with a secondary lift to mood and drive. A controlled substance in most places, so legal status varies by location and it is a per-case conversation.",
+              "Psilocybin",
+              "per case with me: in my view an important part of regeneration and the exercise stage, for neuroplasticity and nerve regrowth, with a secondary lift to mood and drive. Never with methylene blue, and no schedule is published. A controlled substance in most places, so legal status varies by location.",
             ],
           ]}
         />
@@ -245,7 +272,7 @@ export default function StarterKitPage() {
           title="Baseline labs"
           items={[
             ["Full thyroid + metabolic panel", "your starting picture, if you have access"],
-            ["Sex-hormone panel", "for the rebuild decision later"],
+            ["Sex-hormone panel", "for a man's testosterone decision later, the one place labs are required"],
           ]}
         />
       </div>
