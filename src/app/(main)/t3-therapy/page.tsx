@@ -788,9 +788,10 @@ export default function T3TherapyPage() {
       <h2>Keeping Your Progress</h2>
       <ul>
         <li>
-          <strong>Supplements:</strong> Take vitamin K2, selenium, and
+          <strong>Supplements:</strong> Take vitamin D with K2, selenium, and
           low-dose aspirin (only ever with a large meal, never on an empty
-          stomach) with the course; add vitamin D3 only if a lab shows it low.
+          stomach) with the course; the higher vitamin D3 amount only if a
+          lab shows it low.
           B-complex, vitamin C and electrolytes are no longer part of the T3
           stack: they are optional, your own call.
         </li>
@@ -831,9 +832,11 @@ export default function T3TherapyPage() {
           going right at the same time: you have to eat enough, you have to
           sleep, and your stress hormones have to come down instead of spiking.
           The protocol uses a small co-factor stack to protect all three. The
-          core is three items: vitamin K2, selenium, and low-dose aspirin (only
-          ever with a large meal). Vitamin D3 joins only if a lab shows it low,
-          and cyproheptadine only if your appetite or gut cannot keep up.
+          core is three items: vitamin D with K2, selenium, and low-dose aspirin
+          (only ever with a large meal). The vitamin D with K2 is there to push
+          the calcium back into the bones while T3 drives hard; the higher D3
+          amount comes in only if a lab shows it low, and cyproheptadine only
+          if your appetite or gut cannot keep up.
         </p>
         <div className="question-item">
           <span className="question-label">Cyproheptadine, only if appetite or gut cannot keep up (appetite, sleep, stress, mitochondria):</span>
@@ -928,11 +931,12 @@ export default function T3TherapyPage() {
           per case.
         </div>
         <div className="question-item">
-          <span className="question-label">Vitamin D3 + K2, only if your vitamin D is low on a lab (immune, bone, mood):</span>
-          Not a core T3 co-factor; it joins the course when a lab shows you
-          low. In my experience
-          chronically ill people often run deficient, and correcting it steadies
-          immune function, protects bone while T3 is driving hard, and lifts mood.
+          <span className="question-label">Vitamin D3 + K2, with the course (bone, immune, mood):</span>
+          I add it while T3 is speeding your metabolism up, and the main job
+          is to push the calcium back into the bones while T3 is driving
+          hard. In my experience
+          chronically ill people often run deficient, and correcting it also
+          steadies immune function and lifts mood.
           Run D3 together with K2 (the same K2 that partners your aspirin above).
           If your vitamin D is below 40 ng/mL, dose 5,000 to 10,000 IU/day of D3
           through this phase.

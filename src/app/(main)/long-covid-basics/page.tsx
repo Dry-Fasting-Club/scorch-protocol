@@ -12,7 +12,7 @@ import RefeedPlanPromo from "@/components/RefeedPlanPromo";
 export const metadata: Metadata = {
   title: "Long Covid Treatment Options: The Foundational Stack",
   description:
-    "Long Covid treatment options: the short foundational stack (nattokinase, magnesium, vitamin D with K2), mast cell (MCAS) and POTS support, lifestyle basics, and the common treatments such as LDN that are not part of the protocol. The floor to hold steady on while building toward the full Scorch Protocol.",
+    "Long Covid treatment options: the short foundational stack (nattokinase and magnesium), mast cell (MCAS) and POTS support, lifestyle basics, and the common treatments such as LDN that are not part of the protocol. The floor to hold steady on while building toward the full Scorch Protocol.",
   alternates: { canonical: "https://scorchprotocol.com/long-covid-basics" },
 };
 
@@ -48,11 +48,11 @@ const cascadeCollapse = `graph TD
 export default function LongCovidBasicsPage() {
   return (
     <>
-      <JsonLd data={medicalWebPageLd({ name: "Long Covid Treatment Options: The Foundational Stack", description: "Long Covid treatment options: the short foundational stack (nattokinase, magnesium, vitamin D with K2), mast cell (MCAS) and POTS support, lifestyle basics, and the common treatments such as LDN that are not part of the protocol. The floor to hold steady on while building toward the full Scorch Protocol.", path: "/long-covid-basics", breadcrumbName: "Long Covid Basics", about: ["Long COVID"] })} />
+      <JsonLd data={medicalWebPageLd({ name: "Long Covid Treatment Options: The Foundational Stack", description: "Long Covid treatment options: the short foundational stack (nattokinase and magnesium), mast cell (MCAS) and POTS support, lifestyle basics, and the common treatments such as LDN that are not part of the protocol. The floor to hold steady on while building toward the full Scorch Protocol.", path: "/long-covid-basics", breadcrumbName: "Long Covid Basics", about: ["Long COVID"] })} />
       <h1>Long Covid Treatment Options: The Foundational Stack</h1>
 
       <KeyTakeaways points={[
-        "This page covers the foundational supportive-care stack most informed clinicians use for Long Covid: anti-inflammatories, micro-clot support, mast cell calming, and lifestyle basics. My own floor is short: nattokinase, magnesium, and vitamin D with K2 daily, plus midday light and movement kept under a heart rate of 110.",
+        "This page covers the foundational supportive-care stack most informed clinicians use for Long Covid: anti-inflammatories, micro-clot support, mast cell calming, and lifestyle basics. My own floor is short: nattokinase and magnesium daily, plus midday light and movement kept under a heart rate of 110.",
         "The basics manage symptoms but do not address the root drivers (viral persistence, mitochondrial damage, suppressed thyroid axis), so stopping the stack usually brings symptoms back.",
         "Several items here, including LDN, ivermectin, and sildenafil, require a prescriber or a pharmacist willing to work off-label. LDN, melatonin and the other common treatments listed below are not part of the protocol: I do not prescribe them.",
         "The Scorch Protocol targets the root cause; use this page as a starting floor while building toward it.",
@@ -121,8 +121,8 @@ export default function LongCovidBasicsPage() {
 
       <h2>First-Line Daily Foundations</h2>
       <p>
-        My floor is short: three supplements daily (nattokinase, magnesium,
-        and vitamin D with K2, with the amounts set per case), midday light,
+        My floor is short: two supplements daily (nattokinase and
+        magnesium, with the amounts set per case), midday light,
         and movement kept under a heart rate of 110. They are
         well-tolerated, broadly anti-inflammatory,
         and address the three main mechanical drivers (immune
@@ -152,10 +152,13 @@ export default function LongCovidBasicsPage() {
           system, supports sleep, reduces muscle tension.
         </div>
         <div className="question-item">
-          <span className="question-label">Vitamin D + K2</span>
-          Vitamin D daily, with K2 (MK-7).
-          Modulates immune function and supports calcium handling. Test
-          25-OH vitamin D every 3 months and target 60 to 80 ng/mL.
+          <span className="question-label">Vitamin D + K2 (not a floor item on its own)</span>
+          I add vitamin D with K2 (MK-7) while something is speeding the
+          metabolism up: a T3 course, hGH, or low-dose aspirin (only ever
+          with a large meal). The main job is to push the calcium back into
+          the bones; it also modulates immune function. If you test 25-OH
+          vitamin D, every 3 months is enough, and 60 to 80 ng/mL is the
+          target I use.
         </div>
         <div className="question-item">
           <span className="question-label">Sunlight / Photobiomodulation</span>

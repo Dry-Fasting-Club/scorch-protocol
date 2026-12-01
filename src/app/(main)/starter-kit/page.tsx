@@ -252,7 +252,7 @@ export default function StarterKitPage() {
             ["Aspirin with vitamin K2", "inflammation, cortisol, and insulin support; aspirin only ever with a large meal, never on an empty stomach"],
             ["Selenium", "a co-factor beside the K2 and the aspirin"],
             ["Cyproheptadine", "opens the eating window T3 throws wide, when appetite or gut cannot keep up"],
-            ["Vitamin D3 with K2", "only if a lab shows your vitamin D low"],
+            ["Vitamin D3 with K2", "with the course, to push the calcium back into the bones; the higher D3 amount only if a lab shows your vitamin D low"],
           ]}
         />
         <PhaseTease

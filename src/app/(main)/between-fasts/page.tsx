@@ -8,7 +8,7 @@ import ReferencesSection from "@/components/ReferencesSection";
 import { medicalWebPageLd, faqPageLd } from "@/lib/structured-data";
 
 const PAGE_DESCRIPTION =
-  "The short standing daily stack you run between protocol cycles (L-lysine, nattokinase, magnesium, vitamin D with K2, and valacyclovir for the chronically ill, never during a fast, refeed day 3 at the earliest), when the next fast opens, the optional and per-case extras, what to reach for during a PEM crash, and the bleeding-risk hard stop.";
+  "The short standing daily stack you run between protocol cycles (L-lysine, nattokinase, magnesium, and valacyclovir for the chronically ill, never during a fast, refeed day 3 at the earliest), when the next fast opens, the optional and per-case extras, what to reach for during a PEM crash, and the bleeding-risk hard stop.";
 
 export const metadata: Metadata = {
   title: "Between Fasts: The Standing Daily Stack Between Protocol Cycles",
@@ -20,7 +20,7 @@ const betweenFastsFaq = [
   {
     question: "What do you take between fasts?",
     answer:
-      "A short standing daily stack, not a pre-fast shopping list: L-lysine, nattokinase, magnesium, and vitamin D with K2. For most people with chronic illness or long Covid, valacyclovir runs beside it (never during a fast, refeed day 3 at the earliest). Nothing else is standing. Everything else on this page is optional or per case: ivermectin (per case, as a supportive antiviral and the antiparasitic), monolaurin and olive leaf (only the much weaker fallback for anyone who cannot get valacyclovir or will not take it), the nervous-system and immune extras (PEA, liposomal apigenin, thymus glandular), the systemic extras (odourless garlic, quercetin, Pyrucet), and artemisinin, an optional extra antiviral added only when stacking against a strongly suspected viral reactivation. Psilocybin is per case with me, in regeneration and the exercise stage.",
+      "A short standing daily stack, not a pre-fast shopping list: L-lysine, nattokinase, and magnesium. For most people with chronic illness or long Covid, valacyclovir runs beside it (never during a fast, refeed day 3 at the earliest). Nothing else is standing. Everything else on this page is optional or per case: ivermectin (per case, as a supportive antiviral and the antiparasitic), monolaurin and olive leaf (only the much weaker fallback for anyone who cannot get valacyclovir or will not take it), the nervous-system and immune extras (PEA, liposomal apigenin, thymus glandular), the systemic extras (odourless garlic, quercetin, Pyrucet), and artemisinin, an optional extra antiviral added only when stacking against a strongly suspected viral reactivation. Psilocybin is per case with me, in regeneration and the exercise stage.",
   },
   {
     question: "Do you stay on antivirals between fasts?",
@@ -69,7 +69,7 @@ export default function BetweenFastsPage() {
       <KeyTakeaways
         points={[
           "A cycle is a fast, the refeed and at least a month to recalibrate, a 30-day T3 course if you need one, and two weeks before the next fast. This is the standing daily stack for the eating weeks inside and between cycles: from the first days of the refeed, through the T3 course, to the two weeks before the next fast, and across any longer rebuild stretch when fasting pauses. It is not a pre-fast shopping list.",
-          "The standing daily stack is four items: L-lysine, nattokinase, magnesium, and vitamin D with K2. Nothing else is standing. Everything else on this page is optional or per case, and each entry keeps its notes for anyone who runs it.",
+          "The standing daily stack is three items: L-lysine, nattokinase, and magnesium. Nothing else is standing. Vitamin D with K2 joins while you are on T3, hGH or low-dose aspirin (only ever with a large meal). Everything else on this page is optional or per case, and each entry keeps its notes for anyone who runs it.",
           "For most people with chronic illness or long Covid, valacyclovir keeps running between fasts, in my experience for some up to a year. It never runs during the fast, dry or water, because it is renally cleared and a water fast still leaves the body dehydrated. It stops before every fast and starts again on refeed day 3 at the earliest, after two days of eating with heavy rehydration. On a course of months, kidney and liver numbers every few months. L-lysine from water day 1 covers the gap; monolaurin with olive leaf is only the much weaker fallback. Ivermectin is per case: a supportive antiviral and the antiparasitic.",
           "The next fast opens two weeks after the last T3 dose. If you skipped T3, allow about a month between fasts of five days or more; after a seven to nine day fast, one month at least and three recommended. In every case your waking temperature is back at your pre-fast baseline and the refeed was quiet.",
           "During a PEM crash, the standing stack keeps running and dosing changes on two items that may already be in your picture: ivermectin, where it is part of your case, raised for its calming effect on the nervous system and inflammation, and, for patients already established on T3 therapy, a temporary acute increase set with a clinician. Artemisinin is not a crash tool.",
@@ -163,8 +163,8 @@ export default function BetweenFastsPage() {
         <h3>What Is Standing, and What Is Not</h3>
         <div className="question-item">
           <span className="question-label">Standing, daily, between fasts</span>
-          L-lysine, nattokinase, magnesium, and vitamin D with K2. Nothing
-          else is standing. Amounts are set per case.
+          L-lysine, nattokinase, and magnesium. Nothing else is standing.
+          Amounts are set per case.
         </div>
         <div className="question-item">
           <span className="question-label">Plus valacyclovir, for most people with chronic illness or long Covid</span>
@@ -502,13 +502,20 @@ export default function BetweenFastsPage() {
       </div>
 
       <div className="guiding-questions box-info">
-        <h3>Magnesium, and Vitamin D with K2 (Daily)</h3>
+        <h3>Magnesium (Daily), and Vitamin D with K2 (With T3, hGH or Aspirin)</h3>
         <div className="question-item">
-          <span className="question-label">The other two standing items</span>
-          With L-lysine and nattokinase, these complete the short daily
-          stack. It is the same core the foundational floor runs for people
-          who cannot fast yet. The forms and amounts are set per case and sit
-          on your sheet in the members portal.
+          <span className="question-label">Magnesium, the third standing item</span>
+          With L-lysine and nattokinase, magnesium completes the short daily
+          stack. Nattokinase and magnesium are the same core the foundational
+          floor runs for people who cannot fast yet. The forms and amounts
+          are set per case and sit on your sheet in the members portal.
+        </div>
+        <div className="question-item">
+          <span className="question-label">Vitamin D with K2, not standing on its own</span>
+          I add vitamin D with K2 while something is speeding your
+          metabolism up: a T3 course, hGH, or low-dose aspirin (only ever
+          with a large meal). The main job is to push the calcium back into
+          the bones. Always the pair: the K2 rides with the D.
         </div>
       </div>
 

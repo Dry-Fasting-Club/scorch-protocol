@@ -445,7 +445,10 @@ export default function RefeedForBmrPage() {
           </li>
           <li>
             <strong>Recovery takes time:</strong> It takes at least 9 months
-            (and up to 2 years) to fully heal.
+            (and up to 2 years) to fully heal. The nine months show how long
+            the full rebuild of your metabolism can take. They are not a
+            waiting period before the next fast: many people rebuild for
+            three to six months and then go into another one.
           </li>
           <li>
             <strong>Fat before muscle:</strong> Your body saves energy in fat

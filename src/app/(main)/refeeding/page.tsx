@@ -109,9 +109,11 @@ export default function RefeedingPage() {
         <h3>Refeed days 1 to 14: keep the alarm off</h3>
         <p>
           Stay warm, sleep long and dark, keep the diary light and the company
-          easy, walk rather than train through the whole fortnight, keep away
+          easy, keep away
           from sick people where you can, and treat any new symptom as a
-          reason to hold at the food you are at, not to push through.
+          reason to hold at the food you are at, not to push through. Walking is
+          the safest movement in these two weeks. Light weights can come back
+          from about day 12; real training waits.
         </p>
       </div>
 
