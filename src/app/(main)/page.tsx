@@ -96,7 +96,7 @@ export default function HomePage() {
           </li>
           <li>
             <strong>Suppressed metabolism</strong>: low morning body
-            temperature (below 37°C / 98.6°F), stubborn weight gain, or
+            temperature (below 36.6°C / 97.8°F), stubborn weight gain, or
             constant cold hands and feet
           </li>
           <li>
@@ -470,7 +470,8 @@ export default function HomePage() {
         each phase in order. Fast first; T3 before the fast is only for a few
         cases set with me: the worn-out faster who gets worse after every fast,
         a waking temperature below 96.0&deg;F, or a woman whose period has
-        stopped or who reads consistently below 97&deg;F. A cycle is a fast, the
+        stopped through illness or under-eating, or who reads consistently
+        below 97&deg;F. A cycle is a fast, the
         refeed and at least a month to recalibrate, a 30-day T3 course with its
         taper, and two weeks off after the last dose before the next fast. Do
         not skip the preparation phase: the

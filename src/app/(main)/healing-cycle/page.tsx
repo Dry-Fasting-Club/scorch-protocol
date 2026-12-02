@@ -100,8 +100,8 @@ export default function HealingCyclePage() {
       <p>
         <strong>Rebuild.</strong> The last stage is regeneration: three to six
         months of steady reverse dieting, rest and long sleep, with no fasts,
-        once the urgent problems are fixed or two full cycles were not
-        enough. hGH is its optional accelerator, hard to obtain and so not
+        once the urgent problems are fixed or the cycles have stopped
+        helping. hGH is its optional accelerator, hard to obtain and so not
         required; in my experience it almost always helps when used
         correctly, and a person can regenerate without it.
       </p>

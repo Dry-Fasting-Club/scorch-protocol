@@ -123,7 +123,8 @@ export default function SymptomManagementPage() {
           If <strong>YES</strong>{" "}
           <span className="action-arrow">&rarr;</span> If you carry insulin
           resistance, the <Link href="/refeeding">Refeed</Link> page covers how
-          it changes the carbohydrate you bring back.
+          it changes the way you eat after the fast: in my experience the
+          plant base leads.
         </div>
         <div className="question-item">
           <span className="question-label">

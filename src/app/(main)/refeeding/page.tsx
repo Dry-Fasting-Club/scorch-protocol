@@ -444,6 +444,8 @@ export default function RefeedingPage() {
           is up and clotting is to be avoided. Never on an empty stomach,
           because of the risk of ulcers. So it starts once full meals are
           back, and it pauses for every fast. The amount is set per case.
+          Whether it keeps running every day between fasts is set with me,
+          case by case.
         </div>
       </div>
 
@@ -541,7 +543,7 @@ export default function RefeedingPage() {
           Begin the climb at about 30 percent below what you were eating to
           maintain your weight before the fast. Do not jump above this yet.
           Your digestive system needs time to handle regular food volumes
-          again.
+          again. The same start repeats after every fast, not only the first.
         </div>
         <div className="question-item">
           <span className="question-label">Then Add About 100 Calories Each Week</span>
@@ -560,7 +562,9 @@ export default function RefeedingPage() {
               <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page
             </li>
           </ul>
-          This takes months, and for some people years.
+          This takes months, and for some people years. On day 1 of a T3
+          course the weekly step stops and your appetite leads; after the
+          course, hold what you reached and do not drop back.
         </div>
         <div className="question-item">
           <span className="question-label">With Any Cancer History: A Week Slower</span>
@@ -621,8 +625,9 @@ export default function RefeedingPage() {
         <div className="question-item">
           <span className="question-label">Gaining Weight Too Fast, Stuck, or Resistant? The Six-Month Plant Base.</span>
           Do not cut the carbohydrates. If your weight is still climbing past
-          refeed day 14, you show the signs of the stuck state, or resistance
-          holds through a T3 course, the answer in my experience is the
+          refeed day 14, you show the signs of the stuck state, resistance
+          holds through a T3 course, or you have known insulin resistance
+          (below), the answer in my experience is the
           six-month plant base, and it is the only answer to gaining too fast:
           a plant diet with no added salt, oil or sugar, eaten to appetite
           with no calorie number, with fish and eggs now and then. It runs for
@@ -641,7 +646,7 @@ export default function RefeedingPage() {
           you start T3 therapy, which raises metabolic demand significantly.
         </div>
         <div className="question-item">
-          <span className="question-label">Insulin Resistance: A Reason to Limit Carbs Further</span>
+          <span className="question-label">Insulin Resistance: The Plant Base Leads</span>
           If you have a known history of insulin resistance (or symptoms like
           fatigue after high-carb meals, neuropathy, blood sugar spikes, or
           difficulty losing fat), be cautious about pushing carbohydrates
@@ -649,13 +654,15 @@ export default function RefeedingPage() {
           insulin resistance does not produce energy; it produces diabetic-type
           symptoms. Peripheral neuropathy, numbness, brain fog after eating,
           and erratic energy are all signs that your carb tolerance is lower
-          than average. In this case, keep carbs closer to the 100g minimum
-          rather than the higher end, and prioritize improving insulin
-          sensitivity first, before ramping carbs higher. The helpers, in my
+          than average. In this case the six-month plant base above leads,
+          eaten to appetite with no carbohydrate number. One thing goes with
+          it: if you are coming from long-term keto or carnivore, bring the
+          carbohydrates back slowly, so your body gains the tolerance for
+          them. The helpers, in my
           practice: T3 with carbohydrates, low-dose aspirin (only ever with a
           large meal, never on an empty stomach), bitter melon, inositol,
-          vitamin B1 and vitamin B3. Tirzepatide or retatrutide are a
-          possibility set with me, case by case, not a default. Ketone salts
+          vitamin B1 and vitamin B3. Tirzepatide or retatrutide are custom
+          advanced strategies, discussed with me, not a default. Ketone salts
           (never esters) are the last resort: optional and very experimental,
           only for someone really struggling to adapt to carbohydrates after
           every other helper has been tried.
@@ -667,7 +674,7 @@ export default function RefeedingPage() {
           energy, but calibrated so fat accumulation stays manageable.
           This balance is what allows the T3 therapy phase to work at its
           best: a well-fueled body on T3 rebuilds tissue; an underfueled
-          body on T3 just burns faster. Because a long-starved appetite fills up fast, the calories have to be dense and carbohydrate led: white rice, ripe fruit, honey, eggs, full-fat dairy and fatty fish, with olive oil and butter welcome in moderation once they are back in the refeed, and meat in small portions, so you actually cover the window instead of leaving it half-filled and wasting muscle. Retatrutide (a per-case add-on, set with me, never before refeed day 8) can further optimize the
+          body on T3 just burns faster. Because a long-starved appetite fills up fast, the calories have to be dense and carbohydrate led: white rice, ripe fruit, honey, eggs, full-fat dairy and fatty fish, with olive oil and butter welcome in moderation once they are back in the refeed, and meat in small portions, so you actually cover the window instead of leaving it half-filled and wasting muscle. Retatrutide (a custom advanced strategy, discussed with me, never before refeed day 8) can further optimize the
           energy-to-composition ratio for people who need additional help here.
           (L-carnitine is no longer used: it works against the peripheral
           thyroid effect the protocol depends on.)

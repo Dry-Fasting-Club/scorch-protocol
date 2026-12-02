@@ -54,7 +54,7 @@ export default function T3TherapyPage() {
 
       <KeyTakeaways points={[
         "T3 is for the post-fast metabolic slowdown, not for everyone. If you come out of the fast cold, with weight that will not move and the old symptoms still there, you run the course. If you run hot, hold your weight and feel great after the fast, you skip it. The long-term sufferer who has done many fasts and seen many doctors runs fast then T3 at least once to test the water, and weans off if it does little.",
-        "How you come out of the fast is the deciding sign, not a checklist. A low waking temperature (below 36.5C / 97.7F) and a slow resting pulse often go with the slowdown. Normal blood tests do not rule it out, because the problem is cells not responding to T3, not T3 being absent.",
+        "How you come out of the fast is the deciding sign, not a checklist. A low waking temperature (below 36.6C / 97.8F) and a slow resting pulse often go with the slowdown. Normal blood tests do not rule it out, because the problem is cells not responding to T3, not T3 being absent.",
         "The 30-day course follows Wilson's Temperature Syndrome cycling: ramp to your temperature target, hold, taper off, and let your own thyroid come back. The 30 days run end to end with the taper included. The steps and the amounts are set case by case. Slow-release T3 is preferred over instant-release.",
         "If you are already on thyroid medication, the taper is much harder: your own thyroid has been asleep, and asking it to reboot as the T3 comes off puts you in a trough that is really rough. Plan that stretch with me.",
         "The antiviral stack runs through the taper. If you are chronically ill, valacyclovir (never during a fast, refeed day 3 at the earliest) is already running between fasts with L-lysine and simply continues. If you stopped it after the refeed, it restarts at the first taper step and runs to a week after the last dose, longer if your waking temperature has not settled. The taper and the trough are where the published cell work points; the ramp is watched too, because I have seen it trigger HSV in many cases.",
@@ -136,7 +136,7 @@ export default function T3TherapyPage() {
         <div className="question-item">
           <span className="question-label">1. Low Waking Temperature:</span>
           Is your temperature consistently{" "}
-          <strong>below 36.5&deg;C (97.7&deg;F)</strong> first thing in the
+          <strong>below 36.6&deg;C (97.8&deg;F)</strong> first thing in the
           morning? This is the main sign your metabolism is slow.
         </div>
         <div className="question-item">
@@ -187,9 +187,9 @@ export default function T3TherapyPage() {
             each set with me: the worn-out faster who gets worse after every
             fast (T3 first as a test, and if you feel worse on the way up you
             taper off and go to regeneration first), a waking temperature below
-            96.0&deg;F (35.6&deg;C), and a woman whose period has stopped or who
-            reads consistently below 97&deg;F. That is a decision to make with
-            me, not from a chart.
+            96.0&deg;F (35.6&deg;C), and a woman whose period has stopped through
+            illness or under-eating, or who reads consistently below 97&deg;F.
+            That is a decision to make with me, not from a chart.
           </em>
         </p>
 
@@ -250,7 +250,7 @@ export default function T3TherapyPage() {
           Log your temperature every morning. You are tracking a trend, not
           a single number. As T3 therapy works, you should see your waking
           temperature gradually climb toward{" "}
-          <strong>36.5 to 37.0°C (97.7 to 98.6°F)</strong> and stabilize there.
+          <strong>36.6 to 37.0°C (97.8 to 98.6°F)</strong> and stabilize there.
           Erratic readings, persistent sub-36°C temperatures, or a
           temperature that rises but then drops again are all meaningful
           signals worth noting.
@@ -648,7 +648,7 @@ export default function T3TherapyPage() {
             <td>
               <strong>The Hike Up:</strong> Raise the total daily dose in
               steps until your waking temperature sits in the{" "}
-              <strong>36.5 to 37.0&deg;C (97.7 to 98.6&deg;F)</strong> band.
+              <strong>36.6 to 37.0&deg;C (97.8 to 98.6&deg;F)</strong> band.
               <br />
               <em>Example only:</em> a slow ramp in small steps, a hold at the
               temperature target, then a taper two to three times as long as
@@ -807,8 +807,11 @@ export default function T3TherapyPage() {
         <li>
           <strong>Success:</strong> When you are finished, your waking
           temperature should stay between{" "}
-          <strong>36.5&deg;C and 37.0&deg;C (97.7&deg;F and 98.6&deg;F)</strong>{" "}
-          without any medicine.
+          <strong>36.6&deg;C and 37.0&deg;C (97.8&deg;F and 98.6&deg;F)</strong>{" "}
+          without any medicine. I read a course twice: the reading at its
+          peak, temperature and pulse, decides the taper, and whether the
+          course helped is decided off treatment, by a week of readings after
+          the last dose that shows whether your waking temperature held.
         </li>
         <li>
           <strong>What comes next:</strong> A cycle is a fast, the refeed and
@@ -817,7 +820,7 @@ export default function T3TherapyPage() {
           course did little for you, wean off and you bounce back; that result
           tells me something too. Keep cycling while the urgent problems remain
           and each cycle helps even slightly. When the urgent problems are
-          fixed, or two full cycles were not enough, the next stage is
+          fixed, or the cycles have stopped helping, the next stage is
           regeneration: three to six months of steady reverse dieting with no
           fasts. hGH is the optional accelerator there, not the next step by
           default, and hGH beside a T3 course is per case with me. See the{" "}
@@ -973,7 +976,7 @@ export default function T3TherapyPage() {
       <div style={{ margin: "2rem 0", textAlign: "center" }}>
         <Image
           src="/assets/images/Thermoregulation%20five%20cycles%20of%20slow%20release%20T3%20in%2051%20year%20old%20woman.png"
-          alt="Thermoregulation across five cycles of slow-release T3 therapy in a 51-year-old woman, showing waking temperature climbing from a sub-36°C baseline toward the healthy 36.5 to 37.0°C range"
+          alt="Thermoregulation across five cycles of slow-release T3 therapy in a 51-year-old woman, showing waking temperature climbing from a sub-36°C baseline toward the healthy 36.6 to 37.0°C range"
           width={900}
           height={500}
           style={{
@@ -987,8 +990,8 @@ export default function T3TherapyPage() {
           <em>
             Figure 2: Real-world thermoregulation data across five cycles of
             slow-release T3 in a 51-year-old woman. Each cycle progressively
-            lifts the waking temperature baseline toward the healthy
-            36.5 to 37.0°C range shown in Figure 1, the shape of a course that
+            lifts the waking temperature baseline toward the healthy waking
+            range, 36.6 to 37.0°C (97.8 to 98.6°F), the shape of a course that
             is working.
           </em>
         </p>
@@ -1006,18 +1009,19 @@ export default function T3TherapyPage() {
           As T3 doses climb, your body burns more energy. If you are not
           eating enough to cover that demand, the body will turn to muscle
           tissue for fuel, the opposite of what you are trying to achieve.
-          Keep calories at or above your target (see the{" "}
-          <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page),
-          eat to the wider appetite, and let carbohydrates lead, with enough
-          protein to give your body something to build with, not just burn.
+          No deficit on T3: from day 1 of the course the weekly step of the
+          calorie climb (see the{" "}
+          <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page) stops
+          and your appetite leads. Eat to the wider appetite, and let
+          carbohydrates lead, with enough protein to give your body something
+          to build with, not just burn.
           After the course, hold what you reached and do not drop back.
         </div>
         <div className="question-item">
           <span className="question-label">Make the Calories Dense: This Is a Must-Do, Not a Preference</span>
           Here is where people quietly fail this phase. T3 throws the eating
           window wide open, and it is on you to actually fill it. A wrecked
-          appetite cannot hit the calorie target on the{" "}
-          <a href="/refeed-for-bmr">Metabolism Repair Plan</a> page with bulky,
+          appetite cannot fill that window with bulky,
           watery, low-calorie food: you get full long before you get enough. So make
           every bite count and go calorie-dense, carbohydrate led: white rice,
           ripe fruit, honey, eggs, full-fat dairy, fatty fish, nut butters.
@@ -1056,8 +1060,9 @@ export default function T3TherapyPage() {
             <li>
               <strong>Retatrutide:</strong> a GLP-1/GIP/glucagon triple
               agonist that improves glucose utilization and raises baseline
-              energy availability (a per-case add-on when the calories cannot
-              be eaten, set with me, never before refeed day 8). The glucagon
+              energy availability (a custom advanced strategy when the
+              calories cannot be eaten, discussed with me, never before refeed
+              day 8). The glucagon
               component is particularly
               useful for people stuck in low-energy states.
             </li>
@@ -1086,8 +1091,9 @@ export default function T3TherapyPage() {
         >
           <strong>Important:</strong> If you do not understand how hGH or
           Retatrutide work, and why I would add them in your case, do not use
-          them. These are not general supplements. They are targeted,
-          per-case tools with specific mechanisms, set with me. Read the hGH
+          them. These are not general supplements. They are targeted tools
+          with specific mechanisms: hGH is set case by case with me, and
+          Retatrutide is a custom advanced strategy, discussed with me. Read the hGH
           Therapy page and understand the protocol before considering them.
         </div>
       </div>

@@ -21,7 +21,7 @@ export default function GeneticPolymorphismsPage() {
       <KeyTakeaways points={[
         "Certain gene variants, especially DIO2 Thr92Ala, reduce your ability to make active thyroid hormone (T3) by 20 to 40%, making the metabolic drop from fasting much more severe.",
         "Up to 45 to 60% of people with European ancestry carry the DIO2 variant. Testing your DNA for it is an optional curiosity if you have the time and money, not a requirement: temperature and symptom tracking, not a lab result, are what actually guide the protocol.",
-        "The gentler start (shorter water fasts first) is set by a low waking temperature, not by the gene; how low is read with me against the temperature bands on the decision tree. DIO2 carriers can check FT3 and TSH if they have lab access, add 200mcg selenium daily, and consider T3 therapy if the temperature stays low and hypothyroid symptoms persist.",
+        "The gentler start (shorter water fasts first) is set by a very low waking temperature, not by the gene; how low is read with me against the temperature bands on the decision tree. DIO2 carriers can check FT3 and TSH if they have lab access, add 200mcg selenium daily, and consider T3 therapy if the temperature stays low and hypothyroid symptoms persist.",
         "Other variants (DIO1, MCT10, TSHR, FTO) can stack with DIO2 to make fasting 2 to 3 times harder, amplifying energy crashes, fat storage, and recovery time.",
       ]} />
       <p>
@@ -86,7 +86,7 @@ export default function GeneticPolymorphismsPage() {
         </li>
         <li>
           <strong>Modify Fasting:</strong> The gentler start is triggered by a
-          low waking temperature, not by the gene test; how low is read with
+          very low waking temperature, not by the gene test; how low is read with
           me against the temperature bands on the{" "}
           <a href="/decision-tree">decision tree</a>. When it applies, water
           fasts of 12 to 16 hours come first, and dry fasts stay under 24

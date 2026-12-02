@@ -160,7 +160,7 @@
        "kind": "question",
        "title": "I am a woman and my period has stopped. Does that change it?",
        "locked": true,
-       "len": 355
+       "len": 482
       }
      ]
     }
@@ -451,7 +451,7 @@
       "kind": "step",
       "title": "Antiviral cover all week",
       "locked": true,
-      "len": 336
+      "len": 354
      },
      "side": [],
      "asks": [
@@ -496,7 +496,7 @@
       "kind": "step",
       "title": "Days 5 to 7, then the ramp",
       "locked": true,
-      "len": 334
+      "len": 404
      },
      "side": [
       {
@@ -569,7 +569,7 @@
        "kind": "question",
        "title": "Nothing has worked for years. Should I try it?",
        "locked": true,
-       "len": 91
+       "len": 177
       }
      ]
     },
@@ -630,7 +630,7 @@
        "kind": "question",
        "title": "How many cycles will I need?",
        "locked": true,
-       "len": 289
+       "len": 300
       }
      ]
     },
@@ -638,7 +638,7 @@
      "main": {
       "id": "e82",
       "kind": "decision",
-      "title": "After two cycles: still problems?"
+      "title": "Urgent problems fixed, or cycles stopped helping?"
      },
      "side": [
       {
@@ -647,7 +647,7 @@
        "title": "Keep the rhythm",
        "branch": "no",
        "locked": true,
-       "len": 69
+       "len": 78
       }
      ],
      "asks": [
@@ -765,7 +765,7 @@
        "id": "e95",
        "kind": "question",
        "title": "How do I know I am ready?",
-       "body": "Four signs: waking temperature near 98.6 °F, you can do more without crashing, recovery takes hours and not days, and nothing shows up 24 hours later."
+       "body": "Four signs: waking temperature at 97.8 °F or above, you can do more without crashing, recovery takes hours and not days, and nothing shows up 24 hours later."
       }
      ]
     },

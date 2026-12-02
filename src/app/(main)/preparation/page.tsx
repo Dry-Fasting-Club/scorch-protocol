@@ -55,7 +55,7 @@ export default function PreparationPage() {
         <div className="question-item">
           <span className="question-label">Body Temperature:</span>
           Is your waking body temperature (taken before getting out of bed)
-          below 36.5&deg;C (97.7&deg;F)? Log it from now on. It is the dial the
+          below 36.6&deg;C (97.8&deg;F)? Log it from now on. It is the dial the
           T3 course is dosed to after the fast, and a low reading is the main
           sign you will come out of the fast needing that course. If it is
           below 36.1&deg;C (97.0&deg;F), bring the numbers to me before you

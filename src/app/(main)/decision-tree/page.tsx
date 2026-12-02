@@ -27,7 +27,7 @@ const chart0 = `graph TD
   Q2 -->|No| Q3{"I have been sick for well over a year,<br />I have tried tons of therapies and only kept
   getting worse.<br />I am not functional."}
 
-  Q3 -->|Yes| Advanced["Advanced Scorch Protocol<br />Phases 1 to 4 as the standing cycle:<br />fast, then T3, at least once to test the water<br />Then regeneration if two cycles were not enough,<br />with Phase 5 (hGH) as its optional accelerator"]
+  Q3 -->|Yes| Advanced["Advanced Scorch Protocol<br />Phases 1 to 4 as the standing cycle:<br />fast, then T3, at least once to test the water<br />Keep cycling while each cycle helps<br />Regeneration once the urgent problems are fixed<br />or the cycles stop helping,<br />with Phase 5 (hGH) as its optional accelerator"]
   Q3 -->|No| Consult["Further Assessment Needed<br />Run your numbers past me"]
 
   style Beginner fill:#14532d,stroke:#22c55e,stroke-width:2px,color:#86efac
@@ -35,7 +35,7 @@ const chart0 = `graph TD
   style Advanced fill:#7f1d1d,stroke:#ef4444,stroke-width:2px,color:#fca5a5`;
 
 const chartTemp = `graph TD
-  Start["Log your waking temperature<br />(before getting out of bed, basal thermometer)<br />It is the dial T3 is dosed to after the fast"] --> History{"Has fasting already failed you?<br />Pushed through fasts, kept getting worse,<br />with signs of metabolic trouble<br />(cold, weight that will not move, worse after each attempt)<br />Or waking below 96.0°F?<br />Or a woman whose period has stopped,<br />or who reads consistently below 97°F?"}
+  Start["Log your waking temperature<br />(before getting out of bed, basal thermometer)<br />It is the dial T3 is dosed to after the fast"] --> History{"Has fasting already failed you?<br />Pushed through fasts, kept getting worse,<br />with signs of metabolic trouble<br />(cold, weight that will not move, worse after each attempt)<br />Or waking below 96.0°F?<br />Or a woman whose period has stopped<br />through illness or under-eating,<br />or who reads consistently below 97°F?"}
 
   History -->|No| FastFirst["Fast First<br />The standard order: prepare, fast, refeed,<br />then judge whether this cycle needs T3"]
   History -->|Yes| T3First["T3 First, as a Jump Start<br />Rebuild the metabolism on a T3 course,<br />then come back to the fast<br />Run your numbers past me before you start"]
@@ -115,8 +115,8 @@ export default function DecisionTreePage() {
 
       <KeyTakeaways points={[
         "Use Part 0 to find your starting level: Beginner, Intermediate, or Advanced, based on how long you have been sick and how much your daily life is affected. Almost everyone fasts first. Whether you run T3 is decided by how the fast leaves you.",
-        "Fast first, always. T3 first is the exception, and it is for the person who has struggled with fasting, pushed through, kept getting worse with signs of metabolic trouble, and needs a jump start. A waking temperature below 96.0°F (35.6°C) also means no fast yet: that comes to me, and usually T3 comes first. So does a woman whose period has stopped, or who reads consistently below 97°F: T3 and high calories first, carbohydrates prioritised. Log your waking temperature from day one because it is the dial T3 is dosed to later.",
-        "T3 is for the post-fast metabolic slowdown, not for everyone. Run hot, hold your weight and feel great after the fast, and you skip it. The long-term sufferer who has tried everything runs fast then T3 at least once to test the water, and weans off if it does little. When two cycles of fasting plus T3 were not enough, the next stage is regeneration, not more fasting.",
+        "Fast first, always. T3 first is the exception, and it is for the person who has struggled with fasting, pushed through, kept getting worse with signs of metabolic trouble, and needs a jump start. A waking temperature below 96.0°F (35.6°C) also means no fast yet: that comes to me, and usually T3 comes first. So does a woman whose period has stopped through illness or under-eating, or who reads consistently below 97°F: T3 and high calories first, carbohydrates prioritised. Log your waking temperature from day one because it is the dial T3 is dosed to later.",
+        "T3 is for the post-fast metabolic slowdown, not for everyone. Run hot, hold your weight and feel great after the fast, and you skip it. The long-term sufferer who has tried everything runs fast then T3 at least once to test the water, and weans off if it does little. Keep cycling while each cycle helps, even slightly. When the urgent problems are fixed, or the cycles have stopped helping, the next stage is regeneration, not more fasting.",
         "Stop the fast immediately if your resting heart rate stays above 120 bpm or falls under 40, your top blood pressure number goes under 80 or over 180 or drops more than 30 on standing, you have had no urine for 24 hours, you faint or nearly faint, you become confused or delirious, your vision blurs, or you have severe chest pain, new swelling of the legs or face, or strong kidney pain that walking and massage do not ease. Weight and temperature are tracked but are not stop rules, and a mild viral flare is not a reason to stop. Short of that, feeling worse is a reason to walk, massage and move the system, and to break the fast if it feels really bad or the pain is excruciating.",
         "Active cancer rules out any multi-day dry fast, and any cancer history is a conversation with me before you start. The full rules are on the contraindications page.",
         "Your diet history (carnivore vs. high-carb) has its own decision branch: follow the path that matches your situation.",
@@ -183,13 +183,16 @@ export default function DecisionTreePage() {
         back to fasting plus T3 later. Two more cases wait before any fast. A
         waking temperature below 96.0&deg;F (35.6&deg;C) is no fast yet,
         whatever your fasting history: it comes to me, and usually T3 comes
-        first. A woman whose period has stopped, or who reads consistently
-        below 97&deg;F, waits too: T3 and high calories come first, and the
-        calories prioritise carbohydrates. If you have not been eating many
-        carbohydrates you cannot jump straight into them; you build the
-        tolerance back gradually, and in my experience the T3 helps a lot
-        here. (A woman with a period fasts in days 1 to 14 of her cycle and
-        stops at ovulation.) Everyone else fasts first.
+        first. A woman whose period has stopped through illness or
+        under-eating, or who reads consistently below 97&deg;F, waits too:
+        T3 and high calories come first, and the calories prioritise
+        carbohydrates. If you have not been eating many carbohydrates you
+        cannot jump straight into them; you build the tolerance back
+        gradually, and in my experience the T3 helps a lot here. (A woman
+        with a period fasts in days 1 to 14 of her cycle and stops at
+        ovulation. After menopause the stopped-period rule does not apply:
+        the temperature bands below decide, as for anyone else.) Everyone else
+        fasts first.
       </p>
       <p>
         <em>
@@ -299,6 +302,10 @@ export default function DecisionTreePage() {
           </p>
         </div>
       </div>
+      <p>
+        Low means a waking temperature below 97.8&deg;F (36.6&deg;C). The bands
+        above say what each reading means for the fast.
+      </p>
 
       <hr style={{ margin: "3rem 0", border: 0, borderTop: "1px solid rgba(255,255,255,0.1)" }} />
 

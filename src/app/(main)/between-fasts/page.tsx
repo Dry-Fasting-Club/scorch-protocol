@@ -35,7 +35,7 @@ const betweenFastsFaq = [
   {
     question: "Can you take aspirin or ibuprofen on this stack?",
     answer:
-      "Low-dose aspirin, yes, when it is part of the plan, and only ever with a large meal, never on an empty stomach: it is a co-factor once full meals are back in the refeed and on a T3 course, and it pauses for every fast. Nattokinase I now run alongside low-dose aspirin (I was overly cautious about that pairing before), and olive leaf is fine with it too. Odourless garlic is no longer standing; if you run it as an optional extra, it is the one item that never overlaps aspirin (see the note on its entry). Ibuprofen and other NSAIDs, no: while the anti-platelet items are running you avoid them, prescription anticoagulants, bromelain, and high-dose omega-3. Valacyclovir is the explicit carve-out: it is not anti-platelet, and for the chronically ill it keeps running through the refeed and the T3 phase (never during a fast, refeed day 3 at the earliest).",
+      "Low-dose aspirin, yes, when it is part of the plan, and only ever with a large meal, never on an empty stomach: it is a co-factor once full meals are back in the refeed and on a T3 course, and it pauses for every fast. Whether it runs every day between fasts is decided case by case; it is not a standing item. Nattokinase I now run alongside low-dose aspirin (I was overly cautious about that pairing before), and olive leaf is fine with it too. Odourless garlic is no longer standing; if you run it as an optional extra, it is the one item that never overlaps aspirin (see the note on its entry). Ibuprofen and other NSAIDs, no: while the anti-platelet items are running you avoid them, prescription anticoagulants, bromelain, and high-dose omega-3. Valacyclovir is the explicit carve-out: it is not anti-platelet, and for the chronically ill it keeps running through the refeed and the T3 phase (never during a fast, refeed day 3 at the earliest).",
   },
   {
     question: "Why are there no doses on this page?",
@@ -184,7 +184,10 @@ export default function BetweenFastsPage() {
           artemisinin are no longer standing items. Their entries stay below,
           with their food timing and their cautions, for anyone who runs them
           as an option or as part of their case. The antiparasitic course
-          (ivermectin based) is an optional add-on, set per case.
+          (ivermectin based) is an optional add-on, set per case. Low-dose
+          aspirin every day between fasts is per case with me too (only ever
+          with a large meal, and it pauses for every fast); it is not a
+          standing item.
         </div>
       </div>
 

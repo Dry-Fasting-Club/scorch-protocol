@@ -114,7 +114,7 @@ export default function SuccessRateDataPage() {
         <div className="question-item">
           <span className="question-label">A low waking temperature</span>
           The single most useful predictor. A basal temperature that sits
-          consistently below the healthy band (roughly 97.7 to 98.6 F) means
+          consistently below the healthy band (roughly 97.8 to 98.6 F) means
           your metabolic engine is running cold. That is precisely the thing
           this protocol is built to restart, which is why temperature, not a
           lab reference range, is the dial the whole T3 phase is titrated to.
@@ -349,7 +349,7 @@ export default function SuccessRateDataPage() {
         <li>
           <strong>hGH Therapy</strong> (regeneration: three to six months of
           steady reverse dieting with no fasts, once the urgent problems are
-          fixed or two full cycles were not enough, with hGH as the optional
+          fixed or the cycles have stopped helping, with hGH as the optional
           accelerator that directs the released stem cells into tissue
           rebuilding where the body cannot do it on its own), plus
           symptom-specific add-ons where needed

@@ -22,7 +22,7 @@ export default function RefeedForBmrPage() {
       <KeyTakeaways points={[
         "Fixing a suppressed metabolism takes 8 to 12 months of deliberate, high-calorie eating. There is no shortcut.",
         "Calories come first. Supplements and protein are largely wasted if your total energy intake is too low.",
-        "The climb is a reverse diet: start about 30 percent below your pre-fast maintenance once normal meals are back, add about 100 calories a week, and aim first for your maintenance, then your healthy maintenance, then as high as you can. As a guide, in my experience about 2,500 calories a day for most people and about 3,000 for larger men; 3,000 is too much for most women.",
+        "The climb is a reverse diet: after every fast, start about 30 percent below your pre-fast maintenance once normal meals are back, add about 100 calories a week, and aim first for your maintenance, then your healthy maintenance, then as high as you can. As a guide, in my experience about 2,500 calories a day for most people and about 3,000 for larger men; 3,000 is too much for most women.",
         "Expect fat gain before muscle returns. The body rebuilds fat reserves as a safety buffer before it allows muscle growth, and this is a sign the plan is working.",
         "Do not ramp calories too fast in the first week: sudden large increases can cause dangerous insulin and electrolyte shifts (refeeding syndrome).",
       ]} />
@@ -149,7 +149,11 @@ export default function RefeedForBmrPage() {
         safe: no calorie counting in the first week of the refeed, then, once
         normal meals are back, start about 30 percent below your pre-fast
         maintenance and add about 100 calories each week. Naturally lean,
-        fast-burning people can climb faster, up to about 200 a week.
+        fast-burning people can climb faster, up to about 200 a week. The
+        same start repeats after every fast, not only the first. On day 1 of
+        a T3 course the weekly step stops and your appetite leads; after the
+        course, hold what you reached and do not drop back, and the next fast
+        restarts the climb.
       </p>
 
       <div className="guiding-questions box-warning">
@@ -250,7 +254,7 @@ export default function RefeedForBmrPage() {
           <text x="740" y="62" textAnchor="end" fill="#86efac" fontSize="11" fontWeight="bold" fontFamily="sans-serif">100% restored</text>
         </svg>
         <p style={{ fontSize: "0.85rem", color: "#888", marginTop: "0.5rem", fontStyle: "italic", maxWidth: "700px", marginLeft: "auto", marginRight: "auto" }}>
-          A typical 9-month BMR reconstruction, drawn from the Minnesota data. The Scorch Protocol can shorten the Survival Phase when applied correctly; the rest of the curve still requires its own biological time. The phase labels are a map, not a timetable for hGH: regeneration (three to six months of steady reverse dieting with no fasts) starts once the urgent problems are fixed or two full cycles were not enough, and hGH is only its optional accelerator. A person can regenerate without hGH or T3.
+          A typical 9-month BMR reconstruction, drawn from the Minnesota data. The Scorch Protocol can shorten the Survival Phase when applied correctly; the rest of the curve still requires its own biological time. The phase labels are a map, not a timetable for hGH: regeneration (three to six months of steady reverse dieting with no fasts) starts once the urgent problems are fixed or the cycles have stopped helping, and hGH is only its optional accelerator. A person can regenerate without hGH or T3.
         </p>
       </div>
 

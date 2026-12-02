@@ -140,8 +140,8 @@ export default function MindfulnessPage() {
           <span className="question-label">Advanced Tools for This Window</span>
           <p>
             For those deep in the recovery process, specific tools can accelerate
-            this metabolic transition. Micro-dosed retatrutide (a per-case
-            add-on, set with me, never before refeed day 8) can be useful at
+            this metabolic transition. Micro-dosed retatrutide (a custom
+            advanced strategy, discussed with me, never before refeed day 8) can be useful at
             the right stage of recovery
             to support metabolic flexibility.
             Ketone salts are a last resort, optional and very experimental:

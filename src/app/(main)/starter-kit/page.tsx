@@ -72,7 +72,7 @@ export default function StarterKitPage() {
         <h3>Start here: your instrument panel</h3>
         <div className="question-item">
           <span className="question-label">Basal thermometer, two decimals<Tag>Gear</Tag></span>
-          Your waking temperature is the dial you titrate T3 to (target 97.7 to
+          Your waking temperature is the dial you titrate T3 to (target 97.8 to
           98.6 F). Buy a good one before anything else.
         </div>
         <div className="question-item">
@@ -205,7 +205,8 @@ export default function StarterKitPage() {
           Only ever with a large meal, never on an empty stomach, because of
           the ulcer risk. In my view it is a helper for the energy work, and it
           pairs well with high T3. So it starts once full meals are back, and
-          it pauses for every fast. The amount is set per case.
+          it pauses for every fast. The amount is set per case. Whether it
+          keeps running every day between fasts is set with me, case by case.
         </div>
       </div>
 
@@ -230,7 +231,7 @@ export default function StarterKitPage() {
           you skip that cycle. And hGH is not the automatic next step: it is
           the optional accelerator in regeneration, the three to six months of
           steady reverse dieting with no fasts that follow once the urgent
-          problems are fixed or two cycles were not enough. It is hard to
+          problems are fixed or the cycles have stopped helping. It is hard to
           obtain, so it is not required, and in my experience it almost always
           helps when used correctly.
         </p>

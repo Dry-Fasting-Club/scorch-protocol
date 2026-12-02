@@ -40,8 +40,8 @@ export default function ProtocolTLDR() {
         </li>
         <li>
           <strong>Rebuild with calories, and hGH only if the body cannot rebuild on its own.</strong>{" "}
-          Feed the system. When the urgent problems are fixed, or two full cycles
-          were not enough, regeneration begins: three to six months of steady
+          Feed the system. When the urgent problems are fixed, or the cycles have
+          stopped helping, regeneration begins: three to six months of steady
           reverse dieting with no fasts, to turn everything the fast freed up into
           new, healthy tissue. hGH is the optional accelerator there: hard to
           obtain, so not required, but in my experience it almost always helps when

@@ -27,7 +27,7 @@ export default function HghTherapyPage() {
       <StarterKitCallout />
 
       <KeyTakeaways points={[
-        "In the regeneration phase the body rebuilds. Dry fasting clears damaged cells, T3 restores metabolic power where it was needed, and the body then builds new muscle and immune tissue from what was freed. Regeneration starts when the urgent problems are fixed, or when two full cycles were not enough, and it is three to six months of steady reverse dieting with no fasts, no deficit, long sleep and rest. A person can go through it without ever using hGH or T3.",
+        "In the regeneration phase the body rebuilds. Dry fasting clears damaged cells, T3 restores metabolic power where it was needed, and the body then builds new muscle and immune tissue from what was freed. Regeneration starts when the urgent problems are fixed, or when the cycles have stopped helping, and it is three to six months of steady reverse dieting with no fasts, no deficit, long sleep and rest. A person can go through it without ever using hGH or T3.",
         "hGH is the optional accelerator, not a standard step, and not a phase everyone reaches. I reach for it when the body cannot enter regeneration on its own: food still not tolerated, extreme muscle loss, really bad sleep. It is hard to obtain, so it is not a required step, but in my experience it almost always improves the situation when used correctly. hGH beside a T3 course is a per-case call with me, not a rule.",
         "If you use it, stay on it three to six months. By default there are no fasts during the hGH months; continuing to fast on hGH is a per-case exception, because exogenous hGH suppresses your own output and the dosing pattern then has to change, set with me, not from this page. At the end you wean off and allow about 30 days for your own production to come back before any fast.",
         "Cyproheptadine and hGH work together. Injected hGH bypasses the pituitary signal cyproheptadine blunts, so you do not need to stop cyproheptadine before starting hGH.",
@@ -273,8 +273,9 @@ export default function HghTherapyPage() {
           A cycle is a fast, the refeed and at least a month to recalibrate, a
           30-day T3 course with its taper, and two weeks off after the last
           dose before the next fast. Regeneration starts when the urgent
-          problems (POTS, fatigue) are fixed, or when two full cycles were not
-          enough. hGH comes in during regeneration, and only for the body that
+          problems (POTS, fatigue) are fixed, or when the cycles have stopped
+          helping; while each cycle still helps, even slightly, you keep
+          cycling. hGH comes in during regeneration, and only for the body that
           cannot enter it on its own. The signs that make it warranted are
           specific: insulin resistance so marked that food is not tolerated,
           muscle loss that is extreme, and sleep that is really bad.
@@ -448,8 +449,9 @@ export default function HghTherapyPage() {
           Add-ons are per case, set with me, never a general pick, and never
           before refeed day 8 (Thymalin from about day 22); the axes below are
           how I think about who gets what. My peptides are BPC-157, Thymalin
-          and hGH only; retatrutide is a separate per-case tool, and anything
-          else is your own experiment.
+          and hGH only. Retatrutide is not on that list; it is a custom
+          advanced strategy, discussed with me. Anything else is your own
+          experiment.
         </p>
         <div className="question-item">
           <span className="question-label">Thymalin (Thymic Peptide):</span>
@@ -473,14 +475,17 @@ export default function HghTherapyPage() {
           A newer triple-agonist peptide that activates glucagon signaling
           alongside GLP-1 and GIP. For people stuck in low-energy states with
           poor glucose utilization, the glucagon component can raise baseline
-          energy availability in a way that nothing else does. Consider this
-          for cases where fatigue persists despite normalized temperatures and
-          adequate caloric intake.
+          energy availability in a way that nothing else does. For cases where
+          fatigue persists despite normalized temperatures and adequate caloric
+          intake, it is a custom advanced strategy, discussed with me, not a
+          default.
         </div>
         <p>
           <em>
-            Not everyone needs all three. Think of them as targeted keys for
-            specific locks (immune, gut, and metabolic energy).
+            Not everyone needs any of them. Thymalin and BPC-157 are targeted
+            keys for specific locks (immune and gut); retatrutide, for
+            metabolic energy, is the custom advanced strategy above, discussed
+            with me.
           </em>
         </p>
       </div>

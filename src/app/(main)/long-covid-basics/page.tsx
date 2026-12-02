@@ -406,8 +406,8 @@ export default function LongCovidBasicsPage() {
           </li>
           <li>
             Regeneration, three to six months of steady reverse dieting with
-            no fasts, rebuilds once the urgent problems are fixed or two
-            cycles were not enough.{" "}
+            no fasts, rebuilds once the urgent problems are fixed or the
+            cycles have stopped helping.{" "}
             <a href="/hgh-therapy">hGH therapy</a> is its optional
             accelerator, rebuilding tissue at the structural level: hard to
             obtain, so not required, and in my experience it almost always
