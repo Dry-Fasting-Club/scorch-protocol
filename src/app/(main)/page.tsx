@@ -46,9 +46,9 @@ export default function HomePage() {
           The Scorch Protocol combines dry fasting, T3 therapy, and
           regeneration bioenergetics to reset your immune system at the root,
           not just manage symptoms.
-          Sometimes the orders change and sometimes fasting may not even be
-          advisable. There is no one identical chronic illness sufferer. I built
-          this protocol after recovering from severe ME/CFS and Long Covid.
+          The core is the same for everyone. The rest is fitted to you: some
+          people skip steps, some need extra ones. I built this protocol after
+          recovering from severe ME/CFS and Long Covid.
         </p>
         <div className="hero-cta-group">
           <Link href="/success-rate-data" className="hero-btn hero-btn-primary">
@@ -68,6 +68,28 @@ export default function HomePage() {
       </section>
 
       <ProtocolTLDR />
+
+      {/* ── ONE CORE, YOUR OWN VERSION ── */}
+      <section id="your-version">
+        <h2>One core. Your own version.</h2>
+        <p>
+          Everyone starts from the same core: prepare, fast, refeed. After
+          that, people split. Some never need T3. Some need a step most people
+          skip. For some the order changes, and for a few a long fast is not
+          the right start at all.
+        </p>
+        <p>
+          Chronic illness is complicated, and no two people I have worked with
+          responded the same way. So I do not guess. I track how you respond to
+          each part (your waking temperature, your weight, your symptoms) and
+          change the protocol to match. In my experience it often takes a few
+          months of tracking before your version is settled.
+        </p>
+        <p>
+          You do not wait for that to begin. You start with the core, and it
+          becomes more yours with every cycle.
+        </p>
+      </section>
 
       {/* ── SOCIAL PROOF BAR ── */}
       <div className="proof-bar">
@@ -288,8 +310,8 @@ export default function HomePage() {
           above still holds: at the root sits a metabolic and immune problem, a
           body that lost the energy or the immune capacity to keep something in
           check. Those conditions may respond to a <em>modified</em> version of
-          the protocol. But these are exactly the cases where a generic template
-          is not enough. The real work is figuring out what went wrong for{" "}
+          the protocol. The protocol is fitted to every person, and these cases
+          need it most. The real work is figuring out what went wrong for{" "}
           <em>you</em> and reshaping the protocol to match.
         </p>
         <p>
@@ -467,7 +489,7 @@ export default function HomePage() {
         level (beginner, intermediate, or advanced) based on your current
         symptoms and history. Then move to{" "}
         <Link href="/preparation">Phase 1: Preparation</Link> and work through
-        each phase in order. Fast first; T3 before the fast is only for a few
+        the phases in the standard order. Fast first; T3 before the fast is only for a few
         cases set with me: the worn-out faster who gets worse after every fast,
         a waking temperature below 96.0&deg;F, or a woman whose period has
         stopped through illness or under-eating, or who reads consistently
