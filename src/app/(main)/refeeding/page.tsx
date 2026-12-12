@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import GuidanceBox from "@/components/GuidanceBox";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import PaidContentBlock from "@/components/PaidContentBlock";
 import InterestingVideoBlock from "@/components/InterestingVideoBlock";
 import KeyTakeaways from "@/components/KeyTakeaways";
@@ -49,6 +50,8 @@ export default function RefeedingPage() {
         "L-lysine runs for everyone from water day 1. For the chronically ill, valacyclovir is core: refeed day 3 at the earliest (never during a fast) to day 10 at the least, and for most it keeps running between fasts. Monolaurin and olive leaf are only the much weaker fallback for anyone who cannot get valacyclovir or will not take it. Mitochondrial support (methylene blue, and in some cases ethyl pyruvate) is added case by case with no fixed dose, and T3 therapy does not begin until at least a month after the fast ends.",
         "Watch for a stuck-cortisol pattern after the fast (puffiness, elevated blood pressure, belly fat rebound) and see the dedicated cortisol section if it appears.",
       ]} />
+      <HealthyFasterNote source="refeeding" />
+
       <p>
         The refeed is the most vulnerable stage of{" "}
         <Link href="/healing-cycle">the whole cycle</Link>. The fast pushed your

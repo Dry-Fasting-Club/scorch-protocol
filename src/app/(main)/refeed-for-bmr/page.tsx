@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import GuidanceBox from "@/components/GuidanceBox";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import PaidContentBlock from "@/components/PaidContentBlock";
 import FaithBlock from "@/components/FaithBlock";
 import KeyTakeaways from "@/components/KeyTakeaways";
@@ -26,6 +27,8 @@ export default function RefeedForBmrPage() {
         "Expect fat gain before muscle returns. The body rebuilds fat reserves as a safety buffer before it allows muscle growth, and this is a sign the plan is working.",
         "Do not ramp calories too fast in the first week: sudden large increases can cause dangerous insulin and electrolyte shifts (refeeding syndrome).",
       ]} />
+      <HealthyFasterNote source="refeed-for-bmr" />
+
       <p>
         This plan uses data from the{" "}
         <strong>Minnesota Starvation Experiment (1944 to 1945)</strong> to help

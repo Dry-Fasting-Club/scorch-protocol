@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GuidanceBox from "@/components/GuidanceBox";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import PaidContentBlock from "@/components/PaidContentBlock";
 import FaithBlock from "@/components/FaithBlock";
 import JsonLd from "@/components/JsonLd";
@@ -69,6 +70,8 @@ export default function RefeedingFaqPage() {
         system. The following questions integrate findings from the Khoroshilov
         Thesis (1994) with the Scorch Protocol&rsquo;s metabolic objectives.
       </p>
+
+      <HealthyFasterNote source="faq-refeeding" />
 
       <div className="guiding-questions">
 

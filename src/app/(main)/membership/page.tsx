@@ -62,6 +62,17 @@ export default function MembershipPage() {
         </div>
       </div>
 
+      <h2 id="not-ill">Not chronically ill? Starter is all you need</h2>
+      <p>
+        You do not need to be ill to use the portal. If you are healthy and
+        fasting to stay that way, your protocol is three steps: prepare, fast,
+        refeed. Starter covers them. It builds your day-by-day refeed plan
+        from your fast length and your maintenance calories, tracks your
+        waking temperature, and gives you one question a month to me. Its plan
+        is food and calories only. The therapy layer (T3, antivirals and the
+        rest) sits in the higher tiers, for the people who need it.
+      </p>
+
       <h2>Three tiers, one way in</h2>
       <p>
         Start at Starter and stay there as long as you like. Upgrade only if you

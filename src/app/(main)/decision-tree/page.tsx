@@ -4,6 +4,7 @@ import PaidContentBlock from "@/components/PaidContentBlock";
 import MermaidCharts from "@/components/MermaidCharts";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import JsonLd from "@/components/JsonLd";
 import ReferencesSection from "@/components/ReferencesSection";
 import { medicalWebPageLd } from "@/lib/structured-data";
@@ -161,6 +162,7 @@ export default function DecisionTreePage() {
         Determine which Scorch Protocol category is path-appropriate for your
         current health status.
       </p>
+      <HealthyFasterNote source="decision-tree" />
       <MermaidCharts charts={[chart0]} />
 
       <hr style={{ margin: "3rem 0", border: 0, borderTop: "1px solid rgba(255,255,255,0.1)" }} />

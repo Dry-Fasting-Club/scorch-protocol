@@ -12,8 +12,9 @@ export default function RefeedPlanPromo({ source }: { source: string }) {
       <h3>Get your own customized refeed plan</h3>
       <p>
         Members build a personalized, day-by-day refeed plan: food choices and a
-        calorie ramp sized to their own fast, plus when to layer in T3 and the
-        rest of the protocol.
+        calorie ramp sized to their own fast. That is the whole plan if you are
+        healthy. If you are ill, it also shows when to layer in T3 and the rest
+        of the protocol.
       </p>
       <Link href={`${MEMBERSHIP_PATH}?ref=${source}`} className="refeed-promo-btn">
         Build your refeed plan →

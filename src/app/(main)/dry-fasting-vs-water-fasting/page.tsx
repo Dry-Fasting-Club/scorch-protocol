@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import GuidanceBox from "@/components/GuidanceBox";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import JsonLd from "@/components/JsonLd";
 import { medicalWebPageLd, faqPageLd } from "@/lib/structured-data";
@@ -59,6 +60,8 @@ export default function DryFastingVsWaterFastingPage() {
           "Your starting body temperature and health history determine which approach is safe for you right now. See the Decision Tree before starting.",
         ]}
       />
+
+      <HealthyFasterNote source="dry-fasting-vs-water-fasting" />
 
       <h2>The Short Answer</h2>
       <p>

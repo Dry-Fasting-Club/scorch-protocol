@@ -7,6 +7,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import StarterKitCallout from "@/components/StarterKitCallout";
 import EmailCapture from "@/components/EmailCapture";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import JsonLd from "@/components/JsonLd";
 import ReferencesSection from "@/components/ReferencesSection";
 import ProtocolFurtherReading from "@/components/ProtocolFurtherReading";
@@ -51,6 +52,8 @@ export default function DryFastingPage() {
         "After the full block (five dry days, then five water days), refeeding starts at kompot, because the water days have already rehydrated you, and the plant-first pace is the default for the chronically ill. After a practice fast with no water days, it starts with plain water, about a cup an hour for the first four hours, then kompot; coconut water waits for day 2. Eating too much too fast is dangerous.",
         "No T3 during the fast. You finish the dry and water fast clean, keep antiviral coverage running through the refeed, and T3 therapy only begins at least a month after the fast ends.",
       ]} />
+
+      <HealthyFasterNote source="dry-fasting" />
 
       <h2>Step 1: Getting Ready</h2>
       <p>Preparing correctly avoids a &ldquo;detox crash&rdquo; and makes the fast easier.</p>

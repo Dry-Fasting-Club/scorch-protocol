@@ -3,6 +3,7 @@ import GuidanceBox from "@/components/GuidanceBox";
 import ProtocolTLDR from "@/components/ProtocolTLDR";
 import PaidContentBlock from "@/components/PaidContentBlock";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import EmailCapture from "@/components/EmailCapture";
 import JsonLd from "@/components/JsonLd";
 import { MEMBERSHIP_PATH } from "@/lib/constants";
@@ -64,6 +65,10 @@ export default function HomePage() {
         <p style={{ marginTop: "1rem", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
           Not sure this is safe for you?{" "}
           <Link href="/contraindications">See who should not do this &rarr;</Link>
+        </p>
+        <p style={{ marginTop: "0.5rem", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
+          Not ill, just here for the fast?{" "}
+          <a href="#not-ill">Your version is three steps &rarr;</a>
         </p>
       </section>
 
@@ -147,6 +152,9 @@ export default function HomePage() {
           your starting point.
         </p>
       </div>
+
+      {/* ── THE HEALTHY FASTER'S LEVEL ── */}
+      <HealthyFasterNote source="home" />
 
       {/* ── THREE PILLARS ── */}
       <h2>The Three Main Pillars</h2>

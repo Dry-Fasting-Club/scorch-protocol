@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import GuidanceBox from "@/components/GuidanceBox";
 import RefeedPlanPromo from "@/components/RefeedPlanPromo";
+import HealthyFasterNote from "@/components/HealthyFasterNote";
 import PaidContentBlock from "@/components/PaidContentBlock";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import EmailCapture from "@/components/EmailCapture";
@@ -31,6 +32,8 @@ export default function PreparationPage() {
         "Fast first, always. T3 before the fast is only for the person who has struggled with fasting, pushed through, kept getting worse with signs of metabolic trouble, and needs a jump start.",
         "Do not change or stop prescription medications on your own; medication tapering is selective and worked out individually, so bring your list to me before you touch anything.",
       ]} />
+
+      <HealthyFasterNote source="preparation" />
 
       <p>
         Before starting the Scorch Protocol, you must get your body ready. Think
